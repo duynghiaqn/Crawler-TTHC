@@ -6,9 +6,9 @@ const {
     getLevelLabel, 
     isInternalProcedure, 
     getProcedureGroup,
-    getServiceLevelLabel,
-    resolveServiceLevel,
-    buildFormalityUrl
+    buildFormalityUrl,
+    getNonTerritorialLabel,
+    resolveNonTerritorial
 } = require('./filter_gia_lai');
 
 const DATA_DIR = path.join(process.cwd(), 'data');
@@ -95,13 +95,13 @@ function exportTTHCExcel(customOutputPath = null) {
             ? item.is_noi_bo
             : isInternalProcedure(fType, item.formalityType, name);
         const group = item.nhom_thu_tuc || getProcedureGroup(fType, item.formalityType, name);
-        const sl = resolveServiceLevel(item, [DETAILS_GL_DIR, DETAILS_DIR]);
+        const nt = resolveNonTerritorial(item, [DETAILS_GL_DIR, DETAILS_DIR]);
         return {
             ...item,
             nhom_thu_tuc: group,
             is_noi_bo: isInternal,
-            isFullProcess: sl.isFullProcess,
-            muc_do_dvc: sl.muc_do_dvc
+            isNonTerritorial: nt.isNonTerritorial,
+            phi_dia_gioi: nt.phi_dia_gioi
         };
     });
 
@@ -146,15 +146,10 @@ function exportTTHCExcel(customOutputPath = null) {
     const bothAdminItems = allItems.filter(x => x.isProvince && x.isWard && !x.is_noi_bo);
     const bothInternalItems = allItems.filter(x => x.isProvince && x.isWard && x.is_noi_bo);
 
-    // Phân loại theo Mức độ DVC (isFullProcess: Toàn trình / Một phần)
-    const fullAllItems = allItems.filter(x => x.isFullProcess === true);
-    const partialAllItems = allItems.filter(x => x.isFullProcess === false);
-    const fullAdminItems = adminItems.filter(x => x.isFullProcess === true);
-    const partialAdminItems = adminItems.filter(x => x.isFullProcess === false);
-    const provinceAdminFullItems = provinceAdminItems.filter(x => x.isFullProcess === true);
-    const provinceAdminPartialItems = provinceAdminItems.filter(x => x.isFullProcess === false);
-    const wardAdminFullItems = wardAdminItems.filter(x => x.isFullProcess === true);
-    const wardAdminPartialItems = wardAdminItems.filter(x => x.isFullProcess === false);
+    const nonTerrAllItems = allItems.filter(x => x.isNonTerritorial === true);
+    const nonTerrAdminItems = adminItems.filter(x => x.isNonTerritorial === true);
+    const provinceAdminNonTerrItems = provinceAdminItems.filter(x => x.isNonTerritorial === true);
+    const wardAdminNonTerrItems = wardAdminItems.filter(x => x.isNonTerritorial === true);
     const pctAdmin = (n) => adminItems.length > 0 ? `${((n / adminItems.length) * 100).toFixed(1)}%` : '0.0%';
 
     // Tao Workbook moi
@@ -183,10 +178,8 @@ function exportTTHCExcel(customOutputPath = null) {
         ['     • Thẩm quyền Cấp Xã (Tổng cộng):', wardItems.length, `${((wardItems.length / allItems.length) * 100).toFixed(1)}%`, 'Bao gồm thủ tục chỉ cấp xã và cả 2 cấp'],
         ['         + TTHC phục vụ công dân, doanh nghiệp (Cấp Xã):', wardAdminItems.length, `${((wardAdminItems.length / allItems.length) * 100).toFixed(1)}%`, 'Đã loại bỏ TTNB (Sheet: TTHC Cấp Xã)'],
         ['         + Thủ tục nội bộ nhà nước (TTNB Cấp Xã):', wardInternalItems.length, `${((wardInternalItems.length / allItems.length) * 100).toFixed(1)}%`, 'Thủ tục nội bộ Cấp Xã (Sheet: TTNB Cấp Xã)'],
-        ['  3. Phân loại theo Mức độ cung cấp Dịch vụ công (isFullProcess):'],
-        ['     • Dịch vụ công trực tuyến Toàn trình (TTHC phục vụ người dân, DN):', fullAdminItems.length, pctAdmin(fullAdminItems.length), `Tỷ lệ trên TTHC (DVC) | Cấp Tỉnh: ${provinceAdminFullItems.length} | Cấp Xã: ${wardAdminFullItems.length} (Lọc cột "Mức độ DVC")`],
-        ['     • Dịch vụ công trực tuyến Một phần (TTHC phục vụ người dân, DN):', partialAdminItems.length, pctAdmin(partialAdminItems.length), `Tỷ lệ trên TTHC (DVC) | Cấp Tỉnh: ${provinceAdminPartialItems.length} | Cấp Xã: ${wardAdminPartialItems.length} (Lọc cột "Mức độ DVC")`],
-        ['     • Tổng hợp Toàn bộ (gồm cả TTNB):', `${fullAllItems.length} Toàn trình / ${partialAllItems.length} Một phần`, '100%', 'Phân loại theo trường isFullProcess từ DVCQG'],
+        ['  3. Phân loại theo Tiếp nhận phi địa giới hành chính (isNonTerritorial):'],
+        ['     • Tiếp nhận phi địa giới hành chính (TTHC phục vụ người dân, DN):', nonTerrAdminItems.length, pctAdmin(nonTerrAdminItems.length), `Tổng gồm TTNB: ${nonTerrAllItems.length} | Cấp Tỉnh: ${provinceAdminNonTerrItems.length} | Cấp Xã: ${wardAdminNonTerrItems.length}`],
         [],
         ['II. THỐNG KÊ BIẾN ĐỘNG SO VỚI KỲ TRƯỚC'],
         ['Chỉ số biến động', 'Số lượng', 'Đánh giá'],
@@ -202,7 +195,6 @@ function exportTTHCExcel(customOutputPath = null) {
             'STT',
             'Loại biến động',
             'Nhóm thủ tục',
-            'Mức độ DVC',
             'Mã TTHC',
             'Tên Thủ tục Hành chính',
             'Cấp thực hiện',
@@ -218,12 +210,10 @@ function exportTTHCExcel(customOutputPath = null) {
     // Them moi
     addedList.forEach(item => {
         const group = item.nhom_thu_tuc || getProcedureGroup(item.formalityType || item.loai_tthc, item.formalityType, item.name || item.ten_tthc);
-        const slLabel = item.muc_do_dvc || getServiceLevelLabel(item);
         s1Rows.push([
             vIndex++,
             'Mới thêm (+)',
             group,
-            slLabel,
             item.code || '',
             item.name || '',
             getLevelLabel(item),
@@ -238,12 +228,10 @@ function exportTTHCExcel(customOutputPath = null) {
     // Bai bo
     removedList.forEach(item => {
         const group = item.nhom_thu_tuc || getProcedureGroup(item.formalityType || item.loai_tthc, item.formalityType, item.name || item.ten_tthc);
-        const slLabel = item.muc_do_dvc || getServiceLevelLabel(item);
         s1Rows.push([
             vIndex++,
             'Bãi bỏ (-)',
             group,
-            slLabel,
             item.code || '',
             item.name || '',
             getLevelLabel(item),
@@ -258,7 +246,6 @@ function exportTTHCExcel(customOutputPath = null) {
     // Thay doi
     modifiedList.forEach(item => {
         const group = item.nhom_thu_tuc || getProcedureGroup(item.formalityType || item.loai_tthc, item.formalityType, item.name || item.ten_tthc);
-        const slLabel = item.new_service_level || item.muc_do_dvc || getServiceLevelLabel(item);
         const changeDesc = [];
         if (item.old_name && item.old_name !== item.new_name) {
             changeDesc.push(`Đổi tên: "${item.old_name}" -> "${item.new_name}"`);
@@ -266,14 +253,13 @@ function exportTTHCExcel(customOutputPath = null) {
         if (item.old_level && item.new_level && item.old_level !== item.new_level) {
             changeDesc.push(`Đổi cấp: ${item.old_level} -> ${item.new_level}`);
         }
-        if (item.old_service_level && item.new_service_level && item.old_service_level !== item.new_service_level) {
-            changeDesc.push(`Đổi mức độ DVC: ${item.old_service_level} -> ${item.new_service_level}`);
+        if (item.old_non_territorial && item.new_non_territorial && item.old_non_territorial !== item.new_non_territorial) {
+            changeDesc.push(`Đổi phi địa giới: ${item.old_non_territorial} -> ${item.new_non_territorial}`);
         }
         s1Rows.push([
             vIndex++,
             'Thay đổi (~)',
             group,
-            slLabel,
             item.code || '',
             item.new_name || item.name || '',
             item.new_level || getLevelLabel(item),
@@ -286,7 +272,7 @@ function exportTTHCExcel(customOutputPath = null) {
     });
 
     if (vIndex === 1) {
-        s1Rows.push(['', 'Không có biến động', '', '', '', 'Không có TTHC nào tăng, giảm hoặc thay đổi so với kỳ trước', '', '', '', '', '', '']);
+        s1Rows.push(['', 'Không có biến động', '', '', 'Không có TTHC nào tăng, giảm hoặc thay đổi so với kỳ trước', '', '', '', '', '', '']);
     }
 
     const ws1 = XLSX.utils.aoa_to_sheet(s1Rows);
@@ -294,7 +280,6 @@ function exportTTHCExcel(customOutputPath = null) {
         { wch: 6 },   // STT
         { wch: 15 },  // Loai bien dong
         { wch: 22 },  // Nhom thu tuc
-        { wch: 16 },  // Muc do DVC
         { wch: 15 },  // Ma TTHC
         { wch: 55 },  // Ten TTHC
         { wch: 22 },  // Cap thuc hien
@@ -317,7 +302,7 @@ function exportTTHCExcel(customOutputPath = null) {
                 'Mã TTHC',
                 'Tên Thủ tục Hành chính',
                 'Nhóm thủ tục',
-                'Mức độ DVC',
+                'Tiếp nhận phi địa giới',
                 'Phân cấp chi tiết',
                 'Lĩnh vực',
                 'Cơ quan ban hành',
@@ -334,7 +319,7 @@ function exportTTHCExcel(customOutputPath = null) {
                 item.code || '',
                 item.name || '',
                 item.nhom_thu_tuc || 'Thủ tục hành chính',
-                item.muc_do_dvc || getServiceLevelLabel(item),
+                item.phi_dia_gioi || getNonTerritorialLabel(item),
                 detailLevel,
                 formatCategory(item.category),
                 item.departmentPromulgate || '',
@@ -350,7 +335,7 @@ function exportTTHCExcel(customOutputPath = null) {
             { wch: 15 },  // Ma TTHC
             { wch: 55 },  // Ten TTHC
             { wch: 22 },  // Nhom thu tuc
-            { wch: 16 },  // Muc do DVC
+            { wch: 24 },  // Tiep nhan phi dia gioi
             { wch: 24 },  // Phan cap chi tiet
             { wch: 25 },  // Linh vuc
             { wch: 28 },  // Co quan ban hanh
@@ -385,64 +370,6 @@ function exportTTHCExcel(customOutputPath = null) {
     const ws7 = createGiaLaiDatasetSheet(internalItems, 'DANH MỤC THỦ TỤC NỘI BỘ GIỮA CÁC CƠ QUAN HÀNH CHÍNH (GIA LAI - TẤT CẢ CÁC CẤP)');
     XLSX.utils.book_append_sheet(wb, ws7, 'Thủ tục nội bộ');
 
-    // SHEET 8: Toàn bộ Cấp Tỉnh & Cấp Xã (allItems)
-    const s8Rows = [
-        ['TOÀN BỘ DANH MỤC THỦ TỤC HÀNH CHÍNH & NỘI BỘ CẤP TỈNH & CẤP XÃ (GIA LAI)'],
-        [`Tổng số lượng: ${allItems.length} TTHC | Thời gian xuất: ${nowStr}`],
-        [],
-        [
-            'STT',
-            'Mã TTHC',
-            'Tên Thủ tục Hành chính',
-            'Nhóm thủ tục',
-            'Mức độ DVC',
-            'Phân cấp thực hiện',
-            'Cấp Tỉnh',
-            'Cấp Xã',
-            'Lĩnh vực',
-            'Cơ quan ban hành',
-            'Cơ quan thực hiện',
-            'Hình thức quy định',
-            'Đường dẫn xem chi tiết TTHC'
-        ]
-    ];
-
-    allItems.forEach((item, idx) => {
-        s8Rows.push([
-            idx + 1,
-            item.code || '',
-            item.name || '',
-            item.nhom_thu_tuc || 'Thủ tục hành chính',
-            item.muc_do_dvc || getServiceLevelLabel(item),
-            getLevelLabel(item),
-            item.isProvince ? 'Có' : 'Không',
-            item.isWard ? 'Có' : 'Không',
-            formatCategory(item.category),
-            item.departmentPromulgate || '',
-            item.executingAgencies || item.agency || '',
-            item.formalityType || 'STANDARD',
-            buildFormalityUrl(item)
-        ]);
-    });
-
-    const ws8 = XLSX.utils.aoa_to_sheet(s8Rows);
-    ws8['!cols'] = [
-        { wch: 6 },   // STT
-        { wch: 15 },  // Ma TTHC
-        { wch: 55 },  // Ten TTHC
-        { wch: 22 },  // Nhom thu tuc
-        { wch: 16 },  // Muc do DVC
-        { wch: 24 },  // Phan cap thuc hien
-        { wch: 10 },  // Cap Tinh
-        { wch: 10 },  // Cap Xa
-        { wch: 25 },  // Linh vuc
-        { wch: 28 },  // Co quan ban hanh
-        { wch: 30 },  // Co quan thuc hien
-        { wch: 20 },  // Hinh thuc
-        { wch: 55 }   // Link chi tiet
-    ];
-    XLSX.utils.book_append_sheet(wb, ws8, 'Toàn bộ Cấp Tỉnh & Xã');
-
     // 4. Ghi file ra dia
     XLSX.writeFile(wb, outputPath);
     console.log(`✅ Xuất thành công file Excel tại: ${outputPath}`);
@@ -453,7 +380,6 @@ function exportTTHCExcel(customOutputPath = null) {
     console.log(`   • Sheet 5: 'TTNB Cấp Xã' (${wardInternalItems.length} TTNB)`);
     console.log(`   • Sheet 6: 'Thủ tục hành chính (DVC)' (${adminItems.length} TTHC)`);
     console.log(`   • Sheet 7: 'Thủ tục nội bộ' (${internalItems.length} TTNB)`);
-    console.log(`   • Sheet 8: 'Toàn bộ Cấp Tỉnh & Xã' (${allItems.length} TTHC & TTNB)`);
 
     return outputPath;
 }
@@ -493,13 +419,13 @@ function exportNationalExcel(customOutputPath = null) {
             ? item.is_noi_bo
             : isInternalProcedure(fType, item.formalityType, name);
         const group = item.nhom_thu_tuc || getProcedureGroup(fType, item.formalityType, name);
-        const sl = resolveServiceLevel(item, [DETAILS_DIR]);
+        const nt = resolveNonTerritorial(item, [DETAILS_DIR]);
         return {
             ...item,
             nhom_thu_tuc: group,
             is_noi_bo: isInternal,
-            isFullProcess: sl.isFullProcess,
-            muc_do_dvc: sl.muc_do_dvc
+            isNonTerritorial: nt.isNonTerritorial,
+            phi_dia_gioi: nt.phi_dia_gioi
         };
     });
 
@@ -537,15 +463,10 @@ function exportNationalExcel(customOutputPath = null) {
     const standardItems = allItems.filter(x => (x.loai_tthc || '').toLowerCase().includes('tiêu chuẩn'));
     const specificItems = allItems.filter(x => (x.loai_tthc || '').toLowerCase().includes('đặc thù'));
 
-    // Phân loại theo Mức độ DVC (isFullProcess: Toàn trình / Một phần)
-    const fullAllItems = allItems.filter(x => x.isFullProcess === true);
-    const partialAllItems = allItems.filter(x => x.isFullProcess === false);
-    const fullAdminItems = adminItems.filter(x => x.isFullProcess === true);
-    const partialAdminItems = adminItems.filter(x => x.isFullProcess === false);
-    const provinceAdminFullItems = provinceAdminItems.filter(x => x.isFullProcess === true);
-    const provinceAdminPartialItems = provinceAdminItems.filter(x => x.isFullProcess === false);
-    const wardAdminFullItems = wardAdminItems.filter(x => x.isFullProcess === true);
-    const wardAdminPartialItems = wardAdminItems.filter(x => x.isFullProcess === false);
+    const nonTerrAllItems = allItems.filter(x => x.isNonTerritorial === true);
+    const nonTerrAdminItems = adminItems.filter(x => x.isNonTerritorial === true);
+    const provinceAdminNonTerrItems = provinceAdminItems.filter(x => x.isNonTerritorial === true);
+    const wardAdminNonTerrItems = wardAdminItems.filter(x => x.isNonTerritorial === true);
     const pctAdmin = (n) => adminItems.length > 0 ? `${((n / adminItems.length) * 100).toFixed(1)}%` : '0.0%';
 
     // Tạo Workbook mới
@@ -575,10 +496,8 @@ function exportNationalExcel(customOutputPath = null) {
         ['         + TTHC phục vụ công dân, doanh nghiệp (Cấp Xã):', wardAdminItems.length, `${((wardAdminItems.length / allItems.length) * 100).toFixed(1)}%`, 'Đã loại bỏ TTNB (Sheet: TTHC Cấp Xã)'],
         ['         + Thủ tục nội bộ nhà nước (TTNB Cấp Xã):', wardInternalItems.length, `${((wardInternalItems.length / allItems.length) * 100).toFixed(1)}%`, 'Sheet: TTNB Cấp Xã'],
         ['     • TTHC Thẩm quyền Cơ quan khác:', otherAgencyItems.length, `${((otherAgencyItems.length / allItems.length) * 100).toFixed(1)}%`, 'Doanh nghiệp, đơn vị sự nghiệp, ngành dọc...'],
-        ['  3. Phân loại theo Mức độ cung cấp Dịch vụ công (isFullProcess):'],
-        ['     • Dịch vụ công trực tuyến Toàn trình (TTHC phục vụ người dân, DN):', fullAdminItems.length, pctAdmin(fullAdminItems.length), `Tỷ lệ trên TTHC (DVC) | Cấp Tỉnh: ${provinceAdminFullItems.length} | Cấp Xã: ${wardAdminFullItems.length} (Lọc cột "Mức độ DVC")`],
-        ['     • Dịch vụ công trực tuyến Một phần (TTHC phục vụ người dân, DN):', partialAdminItems.length, pctAdmin(partialAdminItems.length), `Tỷ lệ trên TTHC (DVC) | Cấp Tỉnh: ${provinceAdminPartialItems.length} | Cấp Xã: ${wardAdminPartialItems.length} (Lọc cột "Mức độ DVC")`],
-        ['     • Tổng hợp Toàn bộ (gồm cả TTNB):', `${fullAllItems.length} Toàn trình / ${partialAllItems.length} Một phần`, '100%', 'Phân loại theo trường isFullProcess từ DVCQG'],
+        ['  3. Phân loại theo Tiếp nhận phi địa giới hành chính (isNonTerritorial):'],
+        ['     • Tiếp nhận phi địa giới hành chính (TTHC phục vụ người dân, DN):', nonTerrAdminItems.length, pctAdmin(nonTerrAdminItems.length), `Tổng gồm TTNB: ${nonTerrAllItems.length} | Cấp Tỉnh: ${provinceAdminNonTerrItems.length} | Cấp Xã: ${wardAdminNonTerrItems.length}`],
         [],
         ['II. THỐNG KÊ BIẾN ĐỘNG TOÀN QUỐC SO VỚI KỲ TRƯỚC'],
         ['Chỉ số biến động', 'Số lượng', 'Đánh giá'],
@@ -594,7 +513,6 @@ function exportNationalExcel(customOutputPath = null) {
             'STT',
             'Loại biến động',
             'Nhóm thủ tục',
-            'Mức độ DVC',
             'Mã TTHC',
             'Tên Thủ tục Hành chính',
             'Cấp thực hiện',
@@ -611,12 +529,10 @@ function exportNationalExcel(customOutputPath = null) {
     addedList.forEach(item => {
         const itemUrl = buildFormalityUrl(item);
         const group = item.nhom_thu_tuc || getProcedureGroup(item.loai_tthc || item.formalityType, item.formalityType, item.ten_tthc || item.name);
-        const slLabel = item.muc_do_dvc || getServiceLevelLabel(item);
         s1Rows.push([
             vIndex++,
             'Mới thêm (+)',
             group,
-            slLabel,
             item.code || item.ma_tthc || '',
             item.name || item.ten_tthc || '',
             item.cap_thuc_hien || '',
@@ -632,12 +548,10 @@ function exportNationalExcel(customOutputPath = null) {
     removedList.forEach(item => {
         const itemUrl = buildFormalityUrl(item);
         const group = item.nhom_thu_tuc || getProcedureGroup(item.loai_tthc || item.formalityType, item.formalityType, item.ten_tthc || item.name);
-        const slLabel = item.muc_do_dvc || getServiceLevelLabel(item);
         s1Rows.push([
             vIndex++,
             'Bãi bỏ (-)',
             group,
-            slLabel,
             item.code || item.ma_tthc || '',
             item.name || item.ten_tthc || '',
             item.cap_thuc_hien || '',
@@ -653,21 +567,19 @@ function exportNationalExcel(customOutputPath = null) {
     modifiedList.forEach(item => {
         const itemUrl = buildFormalityUrl(item);
         const group = item.nhom_thu_tuc || getProcedureGroup(item.loai_tthc || item.formalityType, item.formalityType, item.ten_tthc || item.name);
-        const slLabel = item.new_service_level || item.muc_do_dvc || getServiceLevelLabel(item);
         const changeDesc = [];
         if (Array.isArray(item.changes)) {
             item.changes.forEach(c => changeDesc.push(`${c.field}: "${c.old}" ➔ "${c.new}"`));
         } else {
             if (item.old_name && item.old_name !== item.new_name) changeDesc.push(`Đổi tên: "${item.old_name}" -> "${item.new_name}"`);
             if (item.old_level && item.new_level && item.old_level !== item.new_level) changeDesc.push(`Đổi cấp: ${item.old_level} -> ${item.new_level}`);
-            if (item.old_service_level && item.new_service_level && item.old_service_level !== item.new_service_level) changeDesc.push(`Đổi mức độ DVC: ${item.old_service_level} -> ${item.new_service_level}`);
+            if (item.old_non_territorial && item.new_non_territorial && item.old_non_territorial !== item.new_non_territorial) changeDesc.push(`Đổi phi địa giới: ${item.old_non_territorial} -> ${item.new_non_territorial}`);
         }
 
         s1Rows.push([
             vIndex++,
             'Thay đổi (~)',
             group,
-            slLabel,
             item.code || item.ma_tthc || '',
             item.new_name || item.name || item.ten_tthc || '',
             item.cap_thuc_hien || '',
@@ -680,7 +592,7 @@ function exportNationalExcel(customOutputPath = null) {
     });
 
     if (vIndex === 1) {
-        s1Rows.push(['', 'Không có biến động', '', '', '', 'Không có TTHC nào tăng, giảm hoặc thay đổi so với kỳ trước', '', '', '', '', '', '']);
+        s1Rows.push(['', 'Không có biến động', '', '', 'Không có TTHC nào tăng, giảm hoặc thay đổi so với kỳ trước', '', '', '', '', '', '']);
     }
 
     const ws1 = XLSX.utils.aoa_to_sheet(s1Rows);
@@ -688,7 +600,6 @@ function exportNationalExcel(customOutputPath = null) {
         { wch: 6 },   // STT
         { wch: 16 },  // Loai bien dong
         { wch: 22 },  // Nhom thu tuc
-        { wch: 16 },  // Muc do DVC
         { wch: 15 },  // Ma TTHC
         { wch: 55 },  // Ten TTHC
         { wch: 22 },  // Cap thuc hien
@@ -711,7 +622,7 @@ function exportNationalExcel(customOutputPath = null) {
                 'Mã TTHC',
                 'Tên Thủ tục Hành chính',
                 'Nhóm thủ tục',
-                'Mức độ DVC',
+                'Tiếp nhận phi địa giới',
                 'Cấp thực hiện',
                 'Loại TTHC',
                 'Lĩnh vực',
@@ -727,7 +638,7 @@ function exportNationalExcel(customOutputPath = null) {
                 item.ma_tthc || item.code || '',
                 item.ten_tthc || item.name || '',
                 item.nhom_thu_tuc || 'Thủ tục hành chính',
-                item.muc_do_dvc || getServiceLevelLabel(item),
+                item.phi_dia_gioi || getNonTerritorialLabel(item),
                 item.cap_thuc_hien || '',
                 item.loai_tthc || '',
                 formatCategory(item.linh_vuc || item.category),
@@ -742,7 +653,7 @@ function exportNationalExcel(customOutputPath = null) {
             { wch: 15 },  // Ma TTHC
             { wch: 60 },  // Ten TTHC
             { wch: 22 },  // Nhom thu tuc
-            { wch: 16 },  // Muc do DVC
+            { wch: 24 },  // Tiep nhan phi dia gioi
             { wch: 22 },  // Cap thuc hien
             { wch: 18 },  // Loai TTHC
             { wch: 25 },  // Linh vuc

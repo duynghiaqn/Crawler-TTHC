@@ -7,12 +7,13 @@ const {
     isEligibleGiaLai,
     getLevelLabel,
     isInternalProcedure,
+    isSpecificProcedure,
     getProcedureGroup,
-    parseIsFullProcess,
-    getServiceLevelLabel,
-    resolveServiceLevel,
     buildFormalityUrl,
-    buildSubmitOnlineUrl
+    buildSubmitOnlineUrl,
+    parseIsNonTerritorial,
+    getNonTerritorialLabel,
+    resolveNonTerritorial
 } = require('./filter_gia_lai');
 
 const DATA_DIR = path.join(process.cwd(), 'data');
@@ -52,7 +53,7 @@ function loadUniqueProvinceWardDataset() {
                         ? item.is_noi_bo 
                         : isInternalProcedure(fType, item.formalityType, name);
                     const group = item.nhom_thu_tuc || getProcedureGroup(fType, item.formalityType, name);
-                    const sl = resolveServiceLevel(item, [GL_DETAILS_DIR, NATIONAL_DETAILS_DIR]);
+                    const nt = resolveNonTerritorial(item, [GL_DETAILS_DIR, NATIONAL_DETAILS_DIR]);
 
                     codeMap.set(code, {
                         id: item.id || code,
@@ -67,8 +68,8 @@ function loadUniqueProvinceWardDataset() {
                         departmentPromulgate: item.co_quan_ban_hanh || item.departmentPromulgate || '',
                         nhom_thu_tuc: group,
                         is_noi_bo: isInternal,
-                        isFullProcess: sl.isFullProcess,
-                        muc_do_dvc: sl.muc_do_dvc,
+                        isNonTerritorial: nt.isNonTerritorial,
+                        phi_dia_gioi: nt.phi_dia_gioi,
                         url: buildFormalityUrl(item, code),
                         url_nop_truc_tuyen: buildSubmitOnlineUrl(item, code)
                     });
@@ -100,8 +101,8 @@ function loadUniqueProvinceWardDataset() {
                             ? detail.is_noi_bo
                             : isInternalProcedure(fType, detail.formalityType, name);
                         const group = detail.nhom_thu_tuc || getProcedureGroup(fType, detail.formalityType, name);
-                        const isFullProcess = typeof detail.isFullProcess === 'boolean' ? detail.isFullProcess : null;
-                        const mucDoDvc = getServiceLevelLabel(isFullProcess);
+                        const isNonTerritorial = typeof detail.isNonTerritorial === 'boolean' ? detail.isNonTerritorial : null;
+                        const phiDiaGioi = getNonTerritorialLabel(isNonTerritorial, isSpecificProcedure(fType, detail.formalityType));
 
                         if (!codeMap.has(code)) {
                             codeMap.set(code, {
@@ -117,8 +118,8 @@ function loadUniqueProvinceWardDataset() {
                                 departmentPromulgate: detail.departmentPromulgateName || detail.departmentPromulgate || '',
                                 nhom_thu_tuc: group,
                                 is_noi_bo: isInternal,
-                                isFullProcess,
-                                muc_do_dvc: mucDoDvc,
+                                isNonTerritorial,
+                                phi_dia_gioi: phiDiaGioi,
                                 url: buildFormalityUrl(detail, code),
                                 url_nop_truc_tuyen: buildSubmitOnlineUrl(detail, code)
                             });
@@ -126,13 +127,6 @@ function loadUniqueProvinceWardDataset() {
                             const existing = codeMap.get(code);
                             if (isProvince) existing.isProvince = true;
                             if (isWard) existing.isWard = true;
-                            if (isFullProcess === true) {
-                                existing.isFullProcess = true;
-                                existing.muc_do_dvc = 'Toàn trình';
-                            } else if (existing.isFullProcess === null && isFullProcess === false) {
-                                existing.isFullProcess = false;
-                                existing.muc_do_dvc = 'Một phần';
-                            }
                             if (!existing.category && category) existing.category = category;
                             if (!existing.agency && agency) existing.agency = agency;
                             if (!existing.executingAgencies && (detail.executingAgencies || detail.co_quan_thuc_hien)) {
@@ -188,7 +182,7 @@ async function compareProvinceWard() {
                         ? item.is_noi_bo
                         : isInternalProcedure(fType, item.formalityType, name);
                     const group = item.nhom_thu_tuc || getProcedureGroup(fType, item.formalityType, name);
-                    const prevIsFull = parseIsFullProcess(item);
+                    const prevIsNonTerr = parseIsNonTerritorial(item);
 
                     previousMap.set(code, {
                         id: item.id || code,
@@ -203,8 +197,8 @@ async function compareProvinceWard() {
                         departmentPromulgate: item.departmentPromulgate || item.co_quan_ban_hanh || '',
                         nhom_thu_tuc: group,
                         is_noi_bo: isInternal,
-                        isFullProcess: prevIsFull,
-                        muc_do_dvc: getServiceLevelLabel(prevIsFull),
+                        isNonTerritorial: prevIsNonTerr,
+                        phi_dia_gioi: getNonTerritorialLabel(prevIsNonTerr, isSpecificProcedure(fType, item.formalityType)),
                         level_label: item.level_label || getLevelLabel(item),
                         url: buildFormalityUrl(item, code),
                         url_nop_truc_tuyen: buildSubmitOnlineUrl(item, code)
@@ -241,28 +235,20 @@ async function compareProvinceWard() {
     const adminCurrent = currentItems.filter(x => !x.is_noi_bo).length;
     const internalCurrent = currentItems.filter(x => x.is_noi_bo).length;
 
-    const fullProcessCount = currentItems.filter(x => x.isFullProcess === true).length;
-    const partialProcessCount = currentItems.filter(x => x.isFullProcess === false).length;
-    const adminFullProcessCount = currentItems.filter(x => !x.is_noi_bo && x.isFullProcess === true).length;
-    const adminPartialProcessCount = currentItems.filter(x => !x.is_noi_bo && x.isFullProcess === false).length;
-    const provinceAdminFullCount = currentItems.filter(x => x.isProvince && !x.is_noi_bo && x.isFullProcess === true).length;
-    const provinceAdminPartialCount = currentItems.filter(x => x.isProvince && !x.is_noi_bo && x.isFullProcess === false).length;
-    const wardAdminFullCount = currentItems.filter(x => x.isWard && !x.is_noi_bo && x.isFullProcess === true).length;
-    const wardAdminPartialCount = currentItems.filter(x => x.isWard && !x.is_noi_bo && x.isFullProcess === false).length;
+    const nonTerrCount = currentItems.filter(x => x.isNonTerritorial === true).length;
+    const adminNonTerrCount = currentItems.filter(x => !x.is_noi_bo && x.isNonTerritorial === true).length;
+    const provinceAdminNonTerrCount = currentItems.filter(x => x.isProvince && !x.is_noi_bo && x.isNonTerritorial === true).length;
+    const wardAdminNonTerrCount = currentItems.filter(x => x.isWard && !x.is_noi_bo && x.isNonTerritorial === true).length;
 
     let addedItems = [];
     let removedItems = [];
     let modifiedItems = [];
-    let upgradedToFullCount = 0;
-    let downgradedToPartialCount = 0;
 
     if (!hasSnapshot) {
         console.log(`📸 Khởi tạo Snapshot theo Mã TTHC duy nhất lần đầu tiên.`);
         console.log(`⚡ Tổng số Mã TTHC duy nhất hiện tại: ${currentItems.length}`);
         console.log(`   • Thủ tục hành chính:       ${adminCurrent} TTHC`);
         console.log(`   • Thủ tục nội bộ:           ${internalCurrent} TTHC`);
-        console.log(`   • ⚡ DVC Toàn trình:         ${fullProcessCount} TTHC (DVC không nội bộ: ${adminFullProcessCount})`);
-        console.log(`   • 🧩 DVC Một phần:           ${partialProcessCount} TTHC (DVC không nội bộ: ${adminPartialProcessCount})`);
         console.log(`   • Chỉ Cấp Tỉnh:             ${provinceOnlyCount} TTHC`);
         console.log(`   • Chỉ Cấp Xã:               ${wardOnlyCount} TTHC`);
         console.log(`   • CẢ CẤP TỈNH & CẤP XÃ:     ${bothCount} TTHC\n`);
@@ -277,18 +263,13 @@ async function compareProvinceWard() {
                 const nameChanged = prevItem.name !== currItem.name;
                 const levelChanged = prevItem.level_label !== currItem.level_label;
                 const groupChanged = prevItem.nhom_thu_tuc !== currItem.nhom_thu_tuc;
-                const serviceLevelChanged = Boolean(
-                    prevItem.muc_do_dvc && prevItem.muc_do_dvc !== 'Chưa xác định' &&
-                    currItem.muc_do_dvc && currItem.muc_do_dvc !== 'Chưa xác định' &&
-                    prevItem.muc_do_dvc !== currItem.muc_do_dvc
+                const nonTerrChanged = Boolean(
+                    prevItem.phi_dia_gioi && prevItem.phi_dia_gioi !== 'Chưa xác định' &&
+                    currItem.phi_dia_gioi && currItem.phi_dia_gioi !== 'Chưa xác định' &&
+                    prevItem.phi_dia_gioi !== currItem.phi_dia_gioi
                 );
 
-                if (serviceLevelChanged) {
-                    if (currItem.isFullProcess === true) upgradedToFullCount++;
-                    else if (currItem.isFullProcess === false) downgradedToPartialCount++;
-                }
-
-                if (nameChanged || levelChanged || groupChanged || serviceLevelChanged) {
+                if (nameChanged || levelChanged || groupChanged || nonTerrChanged) {
                     modifiedItems.push({
                         id: currItem.id || code,
                         code,
@@ -297,14 +278,14 @@ async function compareProvinceWard() {
                         agency: currItem.agency || currItem.executingAgencies || '',
                         nhom_thu_tuc: currItem.nhom_thu_tuc,
                         is_noi_bo: currItem.is_noi_bo,
-                        isFullProcess: currItem.isFullProcess,
-                        muc_do_dvc: currItem.muc_do_dvc,
+                        isNonTerritorial: currItem.isNonTerritorial,
+                        phi_dia_gioi: currItem.phi_dia_gioi,
                         old_name: prevItem.name,
                         new_name: currItem.name,
                         old_level: prevItem.level_label || getLevelLabel(prevItem),
                         new_level: currItem.level_label,
-                        old_service_level: prevItem.muc_do_dvc,
-                        new_service_level: currItem.muc_do_dvc,
+                        old_non_territorial: prevItem.phi_dia_gioi,
+                        new_non_territorial: currItem.phi_dia_gioi,
                         executingAgencies: currItem.executingAgencies,
                         departmentPromulgate: currItem.departmentPromulgate,
                         url: currItem.url,
@@ -327,8 +308,8 @@ async function compareProvinceWard() {
                     isWard: prevItem.isWard,
                     nhom_thu_tuc: prevItem.nhom_thu_tuc || getProcedureGroup(prevItem.formalityType, prevItem.formalityType, prevItem.name),
                     is_noi_bo: typeof prevItem.is_noi_bo === 'boolean' ? prevItem.is_noi_bo : isInternalProcedure(prevItem.formalityType, prevItem.formalityType, prevItem.name),
-                    isFullProcess: prevItem.isFullProcess,
-                    muc_do_dvc: prevItem.muc_do_dvc || getServiceLevelLabel(prevItem),
+                    isNonTerritorial: prevItem.isNonTerritorial,
+                    phi_dia_gioi: prevItem.phi_dia_gioi || getNonTerritorialLabel(prevItem),
                     departmentPromulgate: prevItem.departmentPromulgate || '',
                     executingAgencies: prevItem.executingAgencies || '',
                     url: buildFormalityUrl(prevItem, code),
@@ -374,8 +355,7 @@ async function compareProvinceWard() {
     console.log(`📊 PHÂN LOẠI HIỆN TẠI:`);
     console.log(`   • 🌐 Thủ tục hành chính:       ${adminCurrent} TTHC`);
     console.log(`   • 🔒 Thủ tục nội bộ:           ${internalCurrent} TTHC`);
-    console.log(`   • ⚡ DVC Toàn trình:           ${fullProcessCount} TTHC (DVC không nội bộ: ${adminFullProcessCount} | Tỉnh: ${provinceAdminFullCount} | Xã: ${wardAdminFullCount})`);
-    console.log(`   • 🧩 DVC Một phần:             ${partialProcessCount} TTHC (DVC không nội bộ: ${adminPartialProcessCount} | Tỉnh: ${provinceAdminPartialCount} | Xã: ${wardAdminPartialCount})`);
+    console.log(`   • 🌍 Phi địa giới hành chính:  ${nonTerrCount} TTHC (DVC không nội bộ: ${adminNonTerrCount} | Tỉnh: ${provinceAdminNonTerrCount} | Xã: ${wardAdminNonTerrCount})`);
     console.log(`   • 🏢 Cấp Tỉnh (Tổng cộng):     ${provinceAdminCount + provinceInternalCount} (🌐 TTHC: ${provinceAdminCount} | 🔒 TTNB: ${provinceInternalCount})`);
     console.log(`   • 🏡 Cấp Xã (Tổng cộng):       ${wardAdminCount + wardInternalCount} (🌐 TTHC: ${wardAdminCount} | 🔒 TTNB: ${wardInternalCount})`);
     console.log(`   • Phân cấp chi tiết: Chỉ Tỉnh: ${provinceOnlyCount} | Chỉ Xã: ${wardOnlyCount} | Cả 2 cấp: ${bothCount}\n`);
@@ -443,17 +423,11 @@ async function compareProvinceWard() {
                 ward_admin: wardAdminCount,
                 ward_internal: wardInternalCount
             },
-            service_level: {
-                full_process: fullProcessCount,
-                partial_process: partialProcessCount,
-                admin_full_process: adminFullProcessCount,
-                admin_partial_process: adminPartialProcessCount,
-                province_admin_full_process: provinceAdminFullCount,
-                province_admin_partial_process: provinceAdminPartialCount,
-                ward_admin_full_process: wardAdminFullCount,
-                ward_admin_partial_process: wardAdminPartialCount,
-                upgraded_to_full: upgradedToFullCount,
-                downgraded_to_partial: downgradedToPartialCount
+            non_territorial: {
+                total: nonTerrCount,
+                admin_total: adminNonTerrCount,
+                province_admin_total: provinceAdminNonTerrCount,
+                ward_admin_total: wardAdminNonTerrCount
             }
         },
         added: addedItems,
@@ -537,12 +511,6 @@ async function sendAlertNotification(summaryData) {
         `🌐 *PHÂN LOẠI NHÓM THỦ TỤC:*`,
         `  • Thủ tục hành chính: *${admin.current_total ?? (summary.current_total - (intern.current_total || 0))}*`,
         `  • Thủ tục nội bộ: *${intern.current_total ?? 0}*`,
-        ...(summary.service_level ? [
-            ``,
-            `⚡ *MỨC ĐỘ DỊCH VỤ CÔNG (isFullProcess):*`,
-            `  • Toàn trình: *${summary.service_level.admin_full_process ?? summary.service_level.full_process}* (Tỉnh: ${summary.service_level.province_admin_full_process ?? 0} | Xã: ${summary.service_level.ward_admin_full_process ?? 0})`,
-            `  • Một phần: *${summary.service_level.admin_partial_process ?? summary.service_level.partial_process}* (Tỉnh: ${summary.service_level.province_admin_partial_process ?? 0} | Xã: ${summary.service_level.ward_admin_partial_process ?? 0})`
-        ] : []),
         ``,
         `🏢 *PHÂN LOẠI CẤP THỰC HIỆN:*`,
         `  • Cấp Tỉnh: *${summary.level_breakdown?.province_total ?? (summary.level_breakdown?.province_only + summary.level_breakdown?.both_province_and_ward)}* (TTHC: *${summary.level_breakdown?.province_admin ?? 0}* | TTNB: *${summary.level_breakdown?.province_internal ?? 0}*)`,

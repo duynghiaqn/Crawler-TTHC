@@ -203,62 +203,6 @@ function parseFormalityCaseLevel(detail) {
     return arr.length > 0 ? arr.join(', ') : 'Chưa xác định';
 }
 
-/**
- * Chuẩn hóa giá trị boolean isFullProcess từ object TTHC/detail
- * @returns {boolean|null}
- */
-function parseIsFullProcess(item) {
-    if (!item || typeof item !== 'object') return null;
-    if (typeof item.isFullProcess === 'boolean') return item.isFullProcess;
-    if (typeof item.is_full_process === 'boolean') return item.is_full_process;
-    const label = String(item.muc_do_dvc || '').toLowerCase();
-    if (label.includes('toàn trình')) return true;
-    if (label.includes('một phần')) return false;
-    return null;
-}
-
-/**
- * Trả về nhãn hiển thị Mức độ Dịch vụ công từ boolean isFullProcess hoặc object
- * - true  -> 'Toàn trình'
- * - false -> 'Một phần'
- * - khác  -> 'Chưa xác định'
- */
-function getServiceLevelLabel(valOrItem) {
-    const isFull = typeof valOrItem === 'boolean' ? valOrItem : parseIsFullProcess(valOrItem);
-    if (isFull === true) return 'Toàn trình';
-    if (isFull === false) return 'Một phần';
-    return 'Chưa xác định';
-}
-
-/**
- * Hydrate isFullProcess từ thư mục details cục bộ khi bản ghi index/snapshot chưa có
- * @param {object} item
- * @param {string[]} detailsDirs Danh sách thư mục details ưu tiên đọc
- * @returns {{ isFullProcess: boolean|null, muc_do_dvc: string }}
- */
-function resolveServiceLevel(item, detailsDirs = []) {
-    let isFull = parseIsFullProcess(item);
-    if (isFull === null && item && item.id && Array.isArray(detailsDirs)) {
-        for (const dir of detailsDirs) {
-            if (!dir) continue;
-            const filePath = path.join(dir, `${item.id}.json`);
-            if (fs.existsSync(filePath)) {
-                try {
-                    const detail = JSON.parse(fs.readFileSync(filePath, 'utf8'));
-                    if (typeof detail.isFullProcess === 'boolean') {
-                        isFull = detail.isFullProcess;
-                        break;
-                    }
-                } catch (e) {}
-            }
-        }
-    }
-    return {
-        isFullProcess: isFull,
-        muc_do_dvc: getServiceLevelLabel(isFull)
-    };
-}
-
 const UUID_REGEX = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 function extractFormalityIdAndCode(itemOrId, fallbackCode = '') {
@@ -312,6 +256,84 @@ function buildSubmitOnlineUrl(itemOrId, fallbackCode = '') {
     return 'https://dichvucong.gov.vn/tim-kiem-thu-tuc-hanh-chinh';
 }
 
+/**
+ * Chuẩn hóa giá trị boolean isNonTerritorial (Tiếp nhận phi địa giới hành chính)
+ * @returns {boolean|null}
+ */
+function parseIsNonTerritorial(item) {
+    if (!item || typeof item !== 'object') return null;
+    if (typeof item.isNonTerritorial === 'boolean') return item.isNonTerritorial;
+    if (typeof item.is_non_territorial === 'boolean') return item.is_non_territorial;
+    const label = String(item.phi_dia_gioi || '').trim().toLowerCase();
+    if (label === 'toàn quốc' || label === 'địa phương' || label.includes('phi địa giới')) return true;
+    if (label === 'không' || label.includes('theo địa giới')) return false;
+    return null;
+}
+
+function isSpecificProcedure(type, formalityType) {
+    const t = String(type || '').toUpperCase();
+    const ft = String(formalityType || '').toLowerCase();
+    return t === 'SPECIFIC' || t === 'LOCAL_REGULATION' || ft.includes('đặc thù') || ft.includes('địa phương');
+}
+
+/**
+ * Nhãn hiển thị Tiếp nhận phi địa giới hành chính:
+ * - isNonTerritorial === true & TTHC đặc thù      -> 'Địa phương'
+ * - isNonTerritorial === true & TTHC toàn quốc    -> 'Toàn quốc'
+ * - isNonTerritorial === false                    -> 'Không'
+ */
+function getNonTerritorialLabel(valOrItem, isSpecificOverride = null) {
+    let isNonTerr = null;
+    let isSpecific = Boolean(isSpecificOverride);
+
+    if (typeof valOrItem === 'boolean') {
+        isNonTerr = valOrItem;
+    } else if (valOrItem && typeof valOrItem === 'object') {
+        isNonTerr = parseIsNonTerritorial(valOrItem);
+        if (isSpecificOverride === null) {
+            isSpecific = isSpecificProcedure(
+                valOrItem.formalityType || valOrItem.type || valOrItem.loai_tthc,
+                valOrItem.loai_tthc || valOrItem.formalityType
+            );
+        }
+    }
+
+    if (isNonTerr === true) return isSpecific ? 'Địa phương' : 'Toàn quốc';
+    if (isNonTerr === false) return 'Không';
+    return 'Chưa xác định';
+}
+
+/**
+ * Hydrate isNonTerritorial từ thư mục details cục bộ khi bản ghi index/snapshot chưa có
+ */
+function resolveNonTerritorial(item, detailsDirs = []) {
+    let isNonTerr = parseIsNonTerritorial(item);
+    let isSpecific = item
+        ? isSpecificProcedure(item.formalityType || item.type || item.loai_tthc, item.loai_tthc || item.formalityType)
+        : false;
+
+    if (isNonTerr === null && item && item.id && Array.isArray(detailsDirs)) {
+        for (const dir of detailsDirs) {
+            if (!dir) continue;
+            const filePath = path.join(dir, `${item.id}.json`);
+            if (fs.existsSync(filePath)) {
+                try {
+                    const detail = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+                    if (typeof detail.isNonTerritorial === 'boolean') {
+                        isNonTerr = detail.isNonTerritorial;
+                        isSpecific = isSpecificProcedure(detail.formalityType || detail.type, detail.formalityType);
+                        break;
+                    }
+                } catch (e) { }
+            }
+        }
+    }
+    return {
+        isNonTerritorial: isNonTerr,
+        phi_dia_gioi: getNonTerritorialLabel(isNonTerr, isSpecific)
+    };
+}
+
 module.exports = {
     normalizeText,
     isOtherProvince,
@@ -319,12 +341,13 @@ module.exports = {
     isEligibleGiaLai,
     getLevelLabel,
     isInternalProcedure,
+    isSpecificProcedure,
     getProcedureGroup,
     parseFormalityType,
     parseFormalityCaseLevel,
-    parseIsFullProcess,
-    getServiceLevelLabel,
-    resolveServiceLevel,
     buildFormalityUrl,
-    buildSubmitOnlineUrl
+    buildSubmitOnlineUrl,
+    parseIsNonTerritorial,
+    getNonTerritorialLabel,
+    resolveNonTerritorial
 };

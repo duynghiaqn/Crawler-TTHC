@@ -9,12 +9,13 @@ const {
     checkExclusionReason,
     getLevelLabel,
     isInternalProcedure,
+    isSpecificProcedure,
     getProcedureGroup,
     parseFormalityType,
     parseFormalityCaseLevel,
-    getServiceLevelLabel,
-    resolveServiceLevel,
-    buildFormalityUrl
+    buildFormalityUrl,
+    getNonTerritorialLabel,
+    resolveNonTerritorial
 } = require('./scripts/filter_gia_lai');
 
 // ============================================================
@@ -179,7 +180,7 @@ function safeWriteJson(filePath, data) {
         fs.renameSync(tmpPath, filePath);
     } catch (err) {
         if (fs.existsSync(tmpPath)) {
-            try { fs.unlinkSync(tmpPath); } catch (e) {}
+            try { fs.unlinkSync(tmpPath); } catch (e) { }
         }
         fs.writeFileSync(filePath, JSON.stringify(data, null, 2));
     }
@@ -257,7 +258,7 @@ async function fetchVerifiedRequest(url, payload, checkpoint, customTimeout = CO
         } catch (err) {
             const isRejectionSignal = err.statusCode === 429 || err.statusCode === 403 || (err.statusCode >= 500);
             const isNetworkTimeout = err.code === 'ETIMEDOUT' || err.code === 'ECONNRESET' || err.code === 'ENOTFOUND' || err.code === 'ECONNREFUSED' || (err.message && (err.message.includes('timeout') || err.message.includes('ETIMEDOUT')));
-            
+
             if (retry < maxRetries && (!isRejectionSignal || isNetworkTimeout)) {
                 const baseWait = Math.pow(2, retry) * 1000;
                 const jitter = Math.floor(Math.random() * 500);
@@ -269,7 +270,7 @@ async function fetchVerifiedRequest(url, payload, checkpoint, customTimeout = CO
                     checkpoint.consecutiveFailures += 1;
                 }
                 console.error(`   ❌ Request thất bại [Lỗi liên tiếp: ${checkpoint.consecutiveFailures}/${CONFIG.MAX_CONSECUTIVE_FAILURES}]: ${err.message}`);
-                
+
                 if (checkpoint.consecutiveFailures >= CONFIG.MAX_CONSECUTIVE_FAILURES) {
                     checkpoint.status = 'CIRCUIT_BREAKER_TRIPPED';
                     checkpoint.circuitBreakerReason = `Đã dừng chạy an toàn: Phát hiện ${checkpoint.consecutiveFailures} lỗi phản hồi liên tiếp (${err.message}).`;
@@ -327,7 +328,7 @@ async function main() {
             safeWriteJson(CONFIG.INDEX_FILE, indexData);
             saveCheckpoint(checkpoint);
             console.log('✅ Đã lưu tiến độ data-gl thành công trước khi thoát.');
-        } catch (e) {}
+        } catch (e) { }
         process.exit(0);
     };
     process.on('SIGINT', handleShutdown);
@@ -350,7 +351,7 @@ async function main() {
                     rawList = c.items;
                     console.log(`⚡ Nạp nhanh ${rawList.length} TTHC từ cache hợp lệ (< 6h): data-gl/discovery.json`);
                 }
-            } catch (e) {}
+            } catch (e) { }
         }
 
         if (rawList.length === 0 && fs.existsSync(CONFIG.MASTER_DISCOVERY_FILE)) {
@@ -361,7 +362,7 @@ async function main() {
                     rawList = c.items;
                     console.log(`⚡ Kế thừa ${rawList.length} TTHC từ Discovery Cache tổng (< 6h): data/discovery.json`);
                 }
-            } catch (e) {}
+            } catch (e) { }
         }
     }
 
@@ -465,7 +466,7 @@ async function main() {
 
     for (let i = 0; i < rawList.length; i += chunkSize) {
         const chunk = rawList.slice(i, i + chunkSize);
-        
+
         // Với từng item trong chunk:
         // 1. Kiểm tra xem đã có sẵn chi tiết trong data-gl/details chưa (tái thẩm định)
         // 2. Nếu chưa, kiểm tra trong data/details xem có thể Fast-Sync không
@@ -483,7 +484,7 @@ async function main() {
                     const detail = JSON.parse(fs.readFileSync(glDetailPath, 'utf8'));
                     const exReason = checkExclusionReason(detail);
                     if (exReason) {
-                        try { fs.unlinkSync(glDetailPath); } catch (e) {}
+                        try { fs.unlinkSync(glDetailPath); } catch (e) { }
                         delete checkpoint.completedIds[item.id];
                         indexMap.delete(item.id);
                         checkpoint.excludedIds[item.id] = {
@@ -496,10 +497,12 @@ async function main() {
                     } else if (checkpoint.completedIds[item.id]) {
                         if (indexMap.has(item.id)) {
                             const existing = indexMap.get(item.id);
-                            if (typeof existing.isFullProcess !== 'boolean' || !existing.muc_do_dvc) {
-                                const isFullProcess = typeof detail.isFullProcess === 'boolean' ? detail.isFullProcess : null;
-                                existing.isFullProcess = isFullProcess;
-                                existing.muc_do_dvc = getServiceLevelLabel(isFullProcess);
+                            delete existing.isFullProcess;
+                            delete existing.muc_do_dvc;
+                            if (typeof existing.isNonTerritorial !== 'boolean' || !existing.phi_dia_gioi || existing.phi_dia_gioi.includes('địa giới')) {
+                                const isNonTerritorial = typeof detail.isNonTerritorial === 'boolean' ? detail.isNonTerritorial : null;
+                                existing.isNonTerritorial = isNonTerritorial;
+                                existing.phi_dia_gioi = getNonTerritorialLabel(isNonTerritorial, isSpecificProcedure(item.type || detail.formalityType, existing.loai_tthc || detail.formalityType));
                             }
                             existing.url = buildFormalityUrl(item.id || detail.id, existing.ma_tthc || detail.code);
                             delete existing.url_nop_truc_tuyen;
@@ -507,7 +510,7 @@ async function main() {
                         stats.eligibleGiaLai++;
                         continue;
                     }
-                } catch (e) {}
+                } catch (e) { }
             }
 
             // Trường hợp B: Đã được đánh dấu loại trừ trong checkpoint
@@ -541,7 +544,7 @@ async function main() {
                         const isWard = Boolean(detail.isWard || detail.type === 'WARD');
 
                         const isInternal = isInternalProcedure(item.type || detail.formalityType, detail.formalityType, detail.name || item.name);
-                        const isFullProcess = typeof detail.isFullProcess === 'boolean' ? detail.isFullProcess : null;
+                        const isNonTerritorial = typeof detail.isNonTerritorial === 'boolean' ? detail.isNonTerritorial : null;
                         const formalityItem = {
                             id: item.id,
                             ma_tthc: detail.code || detail.codeNotation || item.code || '',
@@ -552,8 +555,8 @@ async function main() {
                             level_label: getLevelLabel(detail),
                             nhom_thu_tuc: isInternal ? 'Thủ tục nội bộ' : 'Thủ tục hành chính',
                             is_noi_bo: isInternal,
-                            isFullProcess,
-                            muc_do_dvc: getServiceLevelLabel(isFullProcess),
+                            isNonTerritorial,
+                            phi_dia_gioi: getNonTerritorialLabel(isNonTerritorial, isSpecificProcedure(item.type || detail.formalityType, detail.formalityType)),
                             loai_tthc: parseFormalityType(item.type || detail.formalityType),
                             linh_vuc: (item.categories && item.categories.length > 0) ? item.categories.join(', ') : (detail.category ? (detail.category.name || detail.category) : ''),
                             co_quan_ban_hanh: detail.departmentPromulgateName || detail.departmentPromulgate || '',
@@ -606,7 +609,6 @@ async function main() {
                         const isProvince = Boolean(detail.isProvince || detail.type === 'PROVINCE');
                         const isWard = Boolean(detail.isWard || detail.type === 'WARD');
                         const isInternal = isInternalProcedure(item.type || detail.formalityType, detail.formalityType, detail.name || item.name);
-                        const isFullProcess = typeof detail.isFullProcess === 'boolean' ? detail.isFullProcess : null;
 
                         const formalityItem = {
                             id: item.id,
@@ -618,8 +620,8 @@ async function main() {
                             level_label: getLevelLabel(detail),
                             nhom_thu_tuc: isInternal ? 'Thủ tục nội bộ' : 'Thủ tục hành chính',
                             is_noi_bo: isInternal,
-                            isFullProcess,
-                            muc_do_dvc: getServiceLevelLabel(isFullProcess),
+                            isNonTerritorial: typeof detail.isNonTerritorial === 'boolean' ? detail.isNonTerritorial : null,
+                            phi_dia_gioi: getNonTerritorialLabel(detail.isNonTerritorial, isSpecificProcedure(item.type || detail.formalityType, detail.formalityType)),
                             loai_tthc: parseFormalityType(item.type || detail.formalityType),
                             linh_vuc: (item.categories && item.categories.length > 0) ? item.categories.join(', ') : (detail.category ? (detail.category.name || detail.category) : ''),
                             co_quan_ban_hanh: detail.departmentPromulgateName || detail.departmentPromulgate || '',
@@ -690,17 +692,19 @@ async function main() {
     // 6. Tổng hợp dữ liệu cuối cùng và phân cấp, loại bỏ TTHC đã bãi bỏ trên DVCQG
     const activeDiscoveryIds = new Set(rawList.map(item => item.id));
     indexData = Array.from(indexMap.values()).filter(item => activeDiscoveryIds.has(item.id));
-    
+
     // Đồng bộ chuẩn hóa nhom_thu_tuc & mức độ DVC (isFullProcess) cho mọi bản ghi trong indexData
     indexData.forEach(item => {
         if (item.is_noi_bo === undefined) {
             item.is_noi_bo = isInternalProcedure(item.loai_tthc, item.loai_tthc, item.ten_tthc);
             item.nhom_thu_tuc = item.is_noi_bo ? 'Thủ tục nội bộ' : 'Thủ tục hành chính';
         }
-        if (typeof item.isFullProcess !== 'boolean' || !item.muc_do_dvc) {
-            const sl = resolveServiceLevel(item, [CONFIG.DETAILS_DIR, CONFIG.MASTER_DETAILS_DIR]);
-            item.isFullProcess = sl.isFullProcess;
-            item.muc_do_dvc = sl.muc_do_dvc;
+        delete item.isFullProcess;
+        delete item.muc_do_dvc;
+        if (typeof item.isNonTerritorial !== 'boolean' || !item.phi_dia_gioi || item.phi_dia_gioi.includes('địa giới')) {
+            const nt = resolveNonTerritorial(item, [CONFIG.DETAILS_DIR, CONFIG.MASTER_DETAILS_DIR]);
+            item.isNonTerritorial = nt.isNonTerritorial;
+            item.phi_dia_gioi = nt.phi_dia_gioi;
         }
         item.url = buildFormalityUrl(item);
         delete item.url_nop_truc_tuyen;
@@ -737,11 +741,6 @@ async function main() {
     checkpoint.status = 'COMPLETED';
     saveCheckpoint(checkpoint);
 
-    const fullProcessItems = indexData.filter(x => x.isFullProcess === true);
-    const partialProcessItems = indexData.filter(x => x.isFullProcess === false);
-    const adminFullProcessItems = indexData.filter(x => !x.is_noi_bo && x.isFullProcess === true);
-    const adminPartialProcessItems = indexData.filter(x => !x.is_noi_bo && x.isFullProcess === false);
-
     // Lưu version info
     const versionInfo = {
         last_updated: new Date().toISOString(),
@@ -750,15 +749,11 @@ async function main() {
         total_eligible_records: indexData.length,
         administrative_records: indexData.filter(x => !x.is_noi_bo).length,
         internal_records: indexData.filter(x => x.is_noi_bo).length,
-        service_level: {
-            full_process: fullProcessItems.length,
-            partial_process: partialProcessItems.length,
-            admin_full_process: adminFullProcessItems.length,
-            admin_partial_process: adminPartialProcessItems.length,
-            province_admin_full_process: indexData.filter(x => x.isProvince && !x.is_noi_bo && x.isFullProcess === true).length,
-            province_admin_partial_process: indexData.filter(x => x.isProvince && !x.is_noi_bo && x.isFullProcess === false).length,
-            ward_admin_full_process: indexData.filter(x => x.isWard && !x.is_noi_bo && x.isFullProcess === true).length,
-            ward_admin_partial_process: indexData.filter(x => x.isWard && !x.is_noi_bo && x.isFullProcess === false).length
+        non_territorial: {
+            total: indexData.filter(x => x.isNonTerritorial === true).length,
+            admin_total: indexData.filter(x => !x.is_noi_bo && x.isNonTerritorial === true).length,
+            province_admin_total: indexData.filter(x => x.isProvince && !x.is_noi_bo && x.isNonTerritorial === true).length,
+            ward_admin_total: indexData.filter(x => x.isWard && !x.is_noi_bo && x.isNonTerritorial === true).length
         },
         province_records: provinceOnlyItems.length + bothItems.length,
         ward_records: wardOnlyItems.length + bothItems.length,
@@ -788,8 +783,7 @@ async function main() {
     console.log(`🏛️ Tổng số TTHC áp dụng tại Tỉnh Gia Lai: ${indexData.length} thủ tục`);
     console.log(`   • 👥 Thủ tục hành chính (DVC): ${versionInfo.administrative_records} TTHC`);
     console.log(`   • 🏢 Thủ tục nội bộ:          ${versionInfo.internal_records} TTHC`);
-    console.log(`   • ⚡ DVC Toàn trình:           ${versionInfo.service_level.full_process} TTHC (DVC không nội bộ: ${versionInfo.service_level.admin_full_process})`);
-    console.log(`   • 🧩 DVC Một phần:             ${versionInfo.service_level.partial_process} TTHC (DVC không nội bộ: ${versionInfo.service_level.admin_partial_process})`);
+    console.log(`   • 🌍 Phi địa giới hành chính:  ${versionInfo.non_territorial.total} TTHC (DVC không nội bộ: ${versionInfo.non_territorial.admin_total})`);
     console.log(`   • Thẩm quyền Cấp Tỉnh:        ${provinceOnlyItems.length + bothItems.length} TTHC (${provinceOnlyItems.length} chỉ tỉnh + ${bothItems.length} cả 2 cấp)`);
     console.log(`   • Thẩm quyền Cấp Xã:          ${wardOnlyItems.length + bothItems.length} TTHC (${wardOnlyItems.length} chỉ xã + ${bothItems.length} cả 2 cấp)`);
     console.log(`\n🚫 Thống kê các TTHC đã được loại trừ tự động:`);

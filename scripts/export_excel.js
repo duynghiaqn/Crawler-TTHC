@@ -303,7 +303,7 @@ function exportTTHCExcel(customOutputPath = null) {
                 'Tên Thủ tục Hành chính',
                 'Nhóm thủ tục',
                 'Tiếp nhận phi địa giới',
-                'Phân cấp chi tiết',
+                'Cấp thực hiện',
                 'Lĩnh vực',
                 'Cơ quan ban hành',
                 'Cơ quan thực hiện',
@@ -313,7 +313,7 @@ function exportTTHCExcel(customOutputPath = null) {
         ];
 
         items.forEach((item, idx) => {
-            const detailLevel = (item.isProvince && item.isWard) ? 'Cả Cấp tỉnh & Cấp xã' : (item.isProvince ? 'Chỉ Cấp tỉnh' : 'Chỉ Cấp xã');
+            const detailLevel = (item.isProvince && item.isWard) ? 'Cả Cấp tỉnh & Cấp xã' : (item.isProvince ? 'Cấp tỉnh' : 'Cấp xã');
             rows.push([
                 idx + 1,
                 item.code || '',

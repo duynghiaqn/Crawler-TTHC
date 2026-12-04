@@ -1,0 +1,37 @@
+{
+  "last_updated": "2026-12-04T23:25:48.105Z",
+  "total_records": 7051,
+  "administrative_records": 6466,
+  "internal_records": 585,
+  "non_territorial": {
+    "total": 1019,
+    "admin_total": 1018
+  },
+  "completed_records": 7051,
+  "failed_records": 0,
+  "circuit_breaker_status": "IN_PROGRESS",
+  "compare_summary": {
+    "previous_total": 6765,
+    "current_total": 7051,
+    "net_change": 286,
+    "added_count": 456,
+    "removed_count": 170,
+    "modified_count": 47,
+    "administrative": {
+      "current_total": 6466,
+      "added_count": 127,
+      "removed_count": 114,
+      "modified_count": 46
+    },
+    "internal": {
+      "current_total": 585,
+      "added_count": 329,
+      "removed_count": 56,
+      "modified_count": 1
+    },
+    "non_territorial": {
+      "total": 1019,
+      "admin_total": 1018
+    }
+  }
+}

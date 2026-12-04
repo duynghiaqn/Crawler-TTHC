@@ -1,0 +1,212 @@
+{
+  "id": "01a235ed-7218-73a8-8969-4491d3b74c23",
+  "code": "1.117179",
+  "codeNotation": "1.117179",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "- Nộp hồ sơ: Chủ đầu tư xây dựng, chủ sở hữu đập, hồ chứa thủy điện nộp 01 bộ hồ sơ bằng hình thức trực tiếp tại Bộ phận một cửa; trực tuyến tại Cổng dịch vụ công quốc gia hoặc qua dịch vụ bưu chính đến cơ quan tiếp nhận hồ sơ theo quy định. \n- Kiểm tra tính đầy đủ của hồ sơ: Cơ quan tiếp nhận hồ sơ trả lời ngay tính đầy đủ của thành phần hồ sơ đối với trường hợp nộp trực tiếp; trả lời bằng văn bản trong thời hạn 01 ngày làm việc nếu hồ sơ chưa đầy đủ đối với trường hợp nộp trực tuyến hoặc qua dịch vụ bưu chính. Trường hợp cơ quan tiếp nhận hồ sơ sau 16 giờ thì văn bản trả lời được gửi trong ngày làm việc tiếp theo.\n- Thẩm định, trình phê duyệt: Trong thời hạn 18 ngày làm việc, kể từ ngày nhận đủ hồ sơ hợp lệ  Ủy ban nhân dân cấp xã có trách nhiệm giao cơ quan chuyên môn giải quyết thủ tục hành chính tổ chức thẩm định. Trường hợp nội dung phương án cắm mốc chỉ giới phù hợp với quy định của pháp luật hiện hành và đặc điểm nơi xây dựng đập, cơ quan thẩm định trình cấp có thẩm quyền xem xét phê duyệt.\n- Quyết định phê duyệt: Cơ quan thẩm quyền phê duyệt có trách nhiệm phê duyệt phương án cắm mốc chỉ giới xác định phạm vi bảo vệ đập thủy điện trong thời hạn 2 ngày làm việc kể từ ngày nhận được hồ sơ trình phê duyệt của cơ quan thẩm định. Trường hợp không phê duyệt thì có ngay văn bản thông báo và nêu rõ lý do cho Chủ đầu tư xây dựng, chủ sở hữu đập, hồ chứa thủy điện điều chỉnh, bổ sung phương án cắm mốc chỉ giới; thời gian bổ sung, hoàn thiện hồ sơ không tính vào thời gian thẩm định."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 20,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "",
+      "fees": []
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 20,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "",
+      "fees": []
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 20,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "",
+      "fees": []
+    }
+  ],
+  "description": "Các trường hợp phải cắm mốc chỉ giới:\nĐập của hồ chứa thủy điện có dung tích từ 500.000 m³ trở lên;\nĐập có chiều cao từ 15 m trở lên.",
+  "name": "Phê duyệt phương án cắm mốc chỉ giới xác định phạm vi bảo vệ đập thủy điện thuộc thẩm quyền của Chủ tịch ủy ban nhân dân cấp xã",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a239ce-cc3a-70ea-97fd-6415dfb8fe6b",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Văn bản đề nghị phê duyệt",
+          "code": "G02.01.3139",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a239cf-ab92-756c-a984-8823adb44ec3",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Phương án cắm mốc chỉ giới",
+          "code": "G02.01.3139.2",
+          "attachments": []
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "ASSIGNED_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": false,
+  "type": "STANDARD",
+  "isWard": true,
+  "isProvince": false,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": false,
+  "isSharedService": false,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "019d2bbb-69ee-7079-a6b1-4611e61d4f9d"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "019d2bb3-5d7e-72d1-afe6-09420464b80c",
+    "01a235f9-204a-74e6-be2d-7e0abbe04ffa"
+  ],
+  "resultIds": [
+    "01a239d3-03d8-75b2-87f9-e0da90bda7c1"
+  ],
+  "subjectTypeIds": [
+    "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+    "019b698e-91f0-7769-93ad-b9a2b156f5f7"
+  ],
+  "departmentExecutingIds": [],
+  "departmentAuthorityIds": [],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "019d2bbb-69ee-7079-a6b1-4611e61d4f9d",
+      "name": "An toàn đập, hồ chứa thuỷ điện",
+      "code": "G02-CT26"
+    }
+  ],
+  "category": {
+    "id": "019d2bbb-69ee-7079-a6b1-4611e61d4f9d",
+    "name": "An toàn đập, hồ chứa thuỷ điện",
+    "code": "G02-CT26"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [],
+  "departmentsAuthority": [],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [
+    "019d9015-9d25-73eb-a102-a33e4fe610da"
+  ],
+  "unitGroupAuthorityIds": [],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [
+    {
+      "id": "019d9015-9d25-73eb-a102-a33e4fe610da",
+      "name": "Ủy ban nhân dân cấp xã"
+    }
+  ],
+  "unitGroupsAuthority": [],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "019d2bb3-5d7e-72d1-afe6-09420464b80c",
+      "name": "Nghị định 114/2018/NĐ-CP",
+      "code": "114/2018/NĐ-CP"
+    },
+    {
+      "id": "01a235f9-204a-74e6-be2d-7e0abbe04ffa",
+      "name": "sửa đổi, bổ sung một số điều của Nghị định số 114/2018/NĐ-CP.\n \n",
+      "code": "- Nghị định số 402/2026/NĐ-CP ngày 06 tháng 11 năm 2026 của Chính phủ"
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a239d3-03d8-75b2-87f9-e0da90bda7c1",
+      "name": "Quyết định phê duyệt phương án phương án cắm mốc chỉ giới xác định phạm vi bảo vệ đập thủy điện",
+      "code": "G02.01.01.3139"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+      "name": "Doanh nghiệp",
+      "code": "ĐT2"
+    },
+    {
+      "id": "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+      "name": "Tổ chức (không bao gồm doanh nghiệp, HTX)",
+      "code": "ĐT9"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a72-700f-a652-b16ccb65a5c0",
+  "departmentPromulgateCode": "G02",
+  "departmentPromulgateName": "Bộ Công thương",
+  "cases": [],
+  "fees": [],
+  "createdAt": 1796355683238,
+  "updatedAt": 1796355683238,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "",
+  "delegatedAgencies": "",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "Các trường hợp phải cắm mốc chỉ giới:\nĐập của hồ chứa thủy điện có dung tích từ 500.000 m³ trở lên;\nĐập có chiều cao từ 15 m trở lên.",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a235ee-aa4b-7558-ba70-369750ac3465",
+    "proposalNumber": "3189/QĐ-BCT",
+    "decisionDate": 1795971600000,
+    "decisionNumber": null,
+    "publicationDate": 1796355683162,
+    "issuingAgency": {
+      "id": "019d2be3-6a72-700f-a652-b16ccb65a5c0",
+      "name": "Bộ Công thương"
+    },
+    "proposalType": "STANDARD"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": false,
+  "returningMethods": [
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    }
+  ]
+}

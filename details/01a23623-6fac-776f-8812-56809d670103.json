@@ -1,0 +1,379 @@
+{
+  "id": "01a23623-6fac-776f-8812-56809d670103",
+  "code": "1.117178",
+  "codeNotation": "1.117178",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "Bước 1: Trước ít nhất 10 ngày làm việc nhưng không quá 90 ngày tính đến\nngày hết hạn giấy phép lao động, người sử dụng lao động nộp hồ sơ đề nghị gia\nhạn giấy phép lao động trực tiếp hoặc thông qua dịch vụ bưu chính hoặc qua\nthuê dịch vụ của doanh nghiệp, cá nhân hoặc qua ủy quyền đến Trung tâm Phục\nvụ hành chính công tại địa phương nơi người lao động nước ngoài đang làm việc\nhoặc trực tuyến tại Cổng dịch vụ công quốc gia;"
+    },
+    {
+      "name": "",
+      "description": "Bước 2: Trung tâm Phục vụ hành chính công tại địa phương hoặc Cổng\ndịch vụ công quốc gia chuyển hồ sơ theo quy định của pháp luật về thực hiện\nthủ tục hành chính theo cơ chế một cửa, một cửa liên thông tại bộ phận một cửa\nvà Cổng dịch vụ công quốc gia đến cơ quan có thẩm quyền gia hạn giấy phép\nlao động;"
+    },
+    {
+      "name": "",
+      "description": "Bước 3: Trong thời hạn 05 ngày làm việc, kể từ ngày nhận đủ hồ sơ đề\nnghị gia hạn giấy phép lao động, cơ quan có thẩm quyền xem xét chấp thuận\nnhu cầu và thực hiện gia hạn giấy phép lao động cho người lao động nước ngoài;\nTrường hợp không chấp thuận nhu cầu sử dụng người lao động nước ngoài\nhoặc không gia hạn giấy phép lao động phải có văn bản trả lời và nêu rõ lý do."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 5,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "05 ngày làm việc, kể từ ngày nhận đủ hồ sơ hợp lệ theo quy định. Trường\nhợp không gia hạn giấy phép lao động phải có văn bản trả lời và nêu rõ lý do.",
+      "fees": []
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 5,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "05 ngày làm việc, kể từ ngày nhận đủ hồ sơ hợp lệ theo quy định. Trường\nhợp không gia hạn giấy phép lao động phải có văn bản trả lời và nêu rõ lý do.",
+      "fees": []
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 5,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "05 ngày làm việc, kể từ ngày nhận đủ hồ sơ hợp lệ theo quy định. Trường\nhợp không gia hạn giấy phép lao động phải có văn bản trả lời và nêu rõ lý do.",
+      "fees": []
+    }
+  ],
+  "description": "a) Trường hợp người lao động nước ngoài đã được cấp giấy phép lao động\ncó nhu cầu làm việc cho người sử dụng lao động đó tại các địa điểm mới hoặc\nthay đổi địa điểm làm việc mang tính ổn định, thường xuyên thì trước ít nhất 03\nngày làm việc, tính từ ngày dự kiến bắt đầu làm việc, người sử dụng lao động\nphải thông báo cho cơ quan có thẩm quyền nơi người lao động nước ngoài dự\nkiến làm việc và nơi cấp.\nThông báo gồm các nội dung cơ bản sau: họ và tên, ngày tháng năm sinh,\nquốc tịch, số hộ chiếu, số giấy phép lao động, địa điểm làm việc, thời hạn làm\nviệc. Thời hạn làm việc không vượt quá thời hạn của giấy phép lao động đã\nđược cấp.\nTrong thời hạn 03 ngày làm việc, kể từ ngày nhận được thông báo, cơ quan\ncó thẩm quyền nơi cấp giấy phép lao động có trách nhiệm cập nhật thông tin về\nngười lao động nước ngoài vào cơ sở dữ liệu người lao động nước ngoài làm\nviệc tại Việt Nam.\nb) Hợp pháp hóa lãnh sự và chứng thực các giấy tờ:\nCác giấy tờ của nước ngoài trừ hộ chiếu trong hồ sơ cấp, cấp lại, gia hạn giấy\nphép lao động và giấy xác nhận không thuộc diện cấp giấy phép lao động phải hợp\npháp hóa lãnh sự trừ trường hợp được miễn hợp pháp hóa lãnh sự theo điều ước\nquốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước ngoài liên quan đều\nlà thành viên hoặc theo nguyên tắc có đi có lại hoặc theo quy định của pháp luật.\nGiấy tờ trên phải được dịch ra tiếng Việt và chứng thực theo quy định của\npháp luật.",
+  "name": "Gia hạn giấy phép lao động đối với người lao động nước ngoài làm\nviệc tại Việt Nam",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a2361f-75db-7512-a9e1-0616d2c91e7b",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "(1) Văn bản báo cáo giải trình nhu cầu sử dụng lao động nước ngoài và đề nghị gia hạn giấy phép lao động theo Mẫu số 03 Phụ lục I ban hành kèm theo Nghị định số 393/2026/NĐ-CP.",
+          "code": "G09-KQ003210420",
+          "attachments": [
+            {
+              "id": "01a23a0d-5faf-74a1-aac0-da6654056711",
+              "fileName": "Mẫu số 03.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a23a0d-5faf-74a1-aac0-da6654056711/Mẫu số 03.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "019e6345-e344-747d-9335-d4f284d9b105",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "(5) Bản sao trang nhân thân hộ chiếu còn thời hạn.  Trường hợp khai thác được thông tin về hộ chiếu còn thời hạn trong cơ sở dữ liệu dùng chung hoặc không có sự thay đổi thông tin về hộ chiếu, người sử dụng lao động không phải nộp thành phần hồ sơ này.(Thay thế thành  phần hồ sơ “Giấy  phép lao động còn  thời hạn” bằng dữ  liệu từ CSDL  người nước ngoài  làm việc tại Việt  Nam khi CSDL  này đủ điều kiện  kết nối, khai thác,  chia sẻ thông tin và  có dữ liệu đáp ứng  yêu cầu giải quyết  TTHC)",
+          "code": "G09-KQ003879",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "019e6344-5356-773e-887a-fe0b1bab7834",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "(3) 02 ảnh màu hoặc file ảnh trong trường hợp nộp trực tuyến (kích thước 4 cm x 6 cm, phông nền trắng, mặt nhìn thẳng, đầu để trần, không đeo kính).  Trường hợp khai thác được thông tin về ảnh trong cơ sở dữ liệu dùng chung, người sử dụng lao động không phải nộp thành phần hồ sơ này.(Thay thế thành  phần hồ sơ “02 ảnh  màu hoặc file ảnh”  bằng dữ liệu từ  khoa dữ liệu điện  tử của tổ chức/cá  nhân trên Hệ thống  thông tin giải quyết  thủ tục hành chính  khi kho này có dữ  liệu đáp ứng yêu  cầu giải quyết  TTHC)",
+          "code": "G09-KQ003880",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a235e0-8adb-7200-b5a3-1f8c02fac344",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "(4) Giấy tờ chứng minh hình thức làm việc của người lao động nước ngoài là bản chính hoặc bản sao được chứng thực từ bản chính hoặc bản sao kèm bản chính để đối chiếu hoặc bản sao chứng thực điện tử của một trong các giấy tờ sau:",
+          "code": "G09-KQ003210405",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a235cd-b680-71df-b194-93d29a2116e1",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "- Văn bản của người sử dụng lao động tại nước ngoài cử người lao động nước ngoài trong đó có nội dung đề nghị cơ quan, tổ chức, doanh nghiệp tại Việt Nam chịu trách nhiệm thực hiện thủ tục cấp giấy phép lao động kèm hợp đồng hoặc thỏa thuận được ký kết đối với trường hợp người lao động nước ngoài thực hiện các loại hợp đồng hoặc thỏa thuận về kinh tế, xã hội giữa cơ quan, tổ chức, doanh nghiệp ở nước ngoài với cơ quan, tổ chức, doanh nghiệp tại Việt Nam;",
+          "code": "G09-KQ003210393",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a235ce-7c06-76ac-a91b-16812823d509",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "- Văn bản của người sử dụng lao động tại nước ngoài cử người lao động nước ngoài trong đó có nội dung đề nghị cơ quan, tổ chức, doanh nghiệp tại Việt Nam chịu trách nhiệm thực hiện thủ tục cấp giấy phép lao động kèm hợp đồng hoặc thỏa thuận được ký kết đối với trường hợp người lao động nước ngoài tham gia thực hiện các gói thầu, dự án tại Việt Nam",
+          "code": "G09-KQ003210394",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a235cf-5303-747d-a864-74dde6498749",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "- Văn bản của nhà cung cấp dịch vụ cử người lao động nước ngoài vào Việt Nam để đàm phán cung cấp dịch vụ đối với trường hợp người lao động nước ngoài vào chào bán dịch vụ;",
+          "code": "G09-KQ003210396",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a235d0-2500-770f-8c9c-4566c3a6fd04",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "- Văn bản của người sử dụng lao động tại nước ngoài cử người lao động nước ngoài sang làm việc tại Việt Nam và phù hợp với vị trí dự kiến làm việc đối với trường hợp người lao động nước ngoài được điều chuyển từ cơ quan, tổ chức, doanh nghiệp ở nước ngoài sang Việt Nam làm việc, trừ trường hợp di chuyển trong nội bộ doanh nghiệp;",
+          "code": "G09-KQ003210397",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a235d0-a77d-768d-a6b8-b6af31bc0816",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "- Giấy tờ chứng minh là nhà quản lý đối với trường hợp người lao động nước ngoài là chủ tịch Hội đồng quản trị, thành viên Hội đồng quản trị của công ty cổ phần, chủ sở hữu, thành viên của công ty trách nhiệm hữu hạn có giá trị góp vốn dưới 3 tỷ đồng là một trong các giấy tờ sau:",
+          "code": "G09-KQ003210398",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "019e5cf7-3efe-7519-aa79-7efe61ab02c6",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "+ Điều lệ công ty và giấy tờ chứng minh là nhà quản lý hoặc văn bản bổ nhiệm, điều động đối với các vị trí là nhà quản lý theo quy định tại khoản 24 Điều 4 Luật Doanh nghiệp;",
+          "code": "G09-KQ003841",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "019e5cf8-6698-70cf-b16f-35331aa9ea4c",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "+ Giấy phép thành lập cơ quan, tổ chức hoặc văn bản bổ nhiệm, điều động đối với người đứng đầu, cấp phó của người đứng đầu cơ quan, tổ chức.",
+          "code": "G09-KQ003842",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a23622-13ce-74ab-953d-38c6a65400b8",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "- Văn bản của người sử dụng lao động tại nước ngoài cử người lao động nước ngoài sang làm việc có thời hạn tại hiện diện thương mại trên lãnh thổ Việt Nam đối với trường hợp người lao động nước ngoài di chuyển trong nội bộ doanh nghiệp;",
+          "code": "G09-KQ003210421",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a23622-9426-75f8-abdc-d9b3a1d307ea",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "- Hợp đồng cung cấp dịch vụ ký kết giữa đối tác Việt Nam và nước ngoài đối với trường hợp người lao động nước ngoài là nhà cung cấp dịch vụ theo hợp đồng.",
+          "code": "G09-KQ003210422",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a23623-06b5-7399-ab2e-ee4754182037",
+          "originalQty": 0,
+          "copyQty": 1,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "(5) Bản sao giấy phép lao động còn thời hạn đã được cấp, trừ trường hợp khai thác được thông tin trong cơ sở dữ liệu người lao động nước ngoài làm việc tại Việt Nam.",
+          "code": "G09-KQ003210423",
+          "attachments": []
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "ASSIGNED_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": false,
+  "type": "STANDARD",
+  "isWard": true,
+  "isProvince": true,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": true,
+  "isSharedService": false,
+  "note": "Người sử dụng\nlao động có nhu cầu sử dụng lao động nước ngoài làm việc tại Việt Nam.\n6.6. Cấp giải quyết thủ tục hành chính:\n- Ủy ban nhân dân cấp tỉnh;\n- Hoặc Ủy ban nhân dân cấp tỉnh nơi người sử dụng lao động có trụ sở\nchính trong trường hợp người lao động nước ngoài làm việc cho một người sử\ndụng lao động tại nhiều tỉnh, thành phố trực thuộc trung ương;\n- Hoặc cơ quan có thẩm quyền do Ủy ban nhân dân cấp tỉnh quyết định\nviệc phân cấp.",
+  "keywords": "",
+  "categoryIds": [
+    "019d2bbb-69ee-7079-a6b2-627a4af700e3"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "019d2bb3-5d84-71c5-b673-3e33a4649d19",
+    "01a234c5-4f7e-70aa-baf8-bc0453134084"
+  ],
+  "resultIds": [
+    "019d2bb2-1c4c-77ab-bf70-1936838f1bec"
+  ],
+  "subjectTypeIds": [
+    "019b698b-07d7-7768-b827-9fcf3b2cbfec"
+  ],
+  "departmentExecutingIds": [],
+  "departmentAuthorityIds": [],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "019d2bbb-69ee-7079-a6b2-627a4af700e3",
+      "name": "Việc làm",
+      "code": "G09.19_CVL"
+    }
+  ],
+  "category": {
+    "id": "019d2bbb-69ee-7079-a6b2-627a4af700e3",
+    "name": "Việc làm",
+    "code": "G09.19_CVL"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [],
+  "departmentsAuthority": [],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [
+    "019d9022-10f8-72ed-a697-2896a786f2b3",
+    "019d9015-9d25-73eb-a102-a33e4fe610da"
+  ],
+  "unitGroupAuthorityIds": [],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [
+    {
+      "id": "019d9022-10f8-72ed-a697-2896a786f2b3",
+      "name": "Ủy ban nhân dân cấp tỉnh"
+    },
+    {
+      "id": "019d9015-9d25-73eb-a102-a33e4fe610da",
+      "name": "Ủy ban nhân dân cấp xã"
+    }
+  ],
+  "unitGroupsAuthority": [],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "019d2bb3-5d84-71c5-b673-3e33a4649d19",
+      "name": "Bộ Luật lao động",
+      "code": "45/2019/QH14"
+    },
+    {
+      "id": "01a234c5-4f7e-70aa-baf8-bc0453134084",
+      "name": "Quy định về người lao động nước ngoài làm việc tại Việt Nam\n",
+      "code": "Nghị định số 393/2026/NĐ-CP"
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "019d2bb2-1c4c-77ab-bf70-1936838f1bec",
+      "name": "- Giấy phép lao động; - Hoặc văn bản trả lời và nêu rõ lý do trong trường hợp không cấp lại giấy phép lao động",
+      "code": "KQ.G09.000381"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+      "name": "Doanh nghiệp",
+      "code": "ĐT2"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a80-747a-9d0b-d22b7584413d",
+  "departmentPromulgateCode": "G09",
+  "departmentPromulgateName": "Bộ Nội vụ",
+  "cases": [
+    {
+      "id": "01a24e57-81ee-731f-aa3c-7a33d2372fc1",
+      "name": "Gia hạn giấy phép lao động đối với người lao động nước ngoài làm việc tại Việt Nam",
+      "code": "1.117178.02",
+      "processingDay": {
+        "qty": 5,
+        "type": "WORKING_DAY"
+      },
+      "profileComponents": []
+    },
+    {
+      "id": "01a24702-db80-7554-89b5-10e2e7e6c125",
+      "name": "Gia hạn giấy phép lao động đối với người lao động nước ngoài làm việc tại Việt Nam",
+      "code": "1.117178.01",
+      "processingDay": {
+        "qty": 5,
+        "type": "WORKING_DAY"
+      },
+      "profileComponents": []
+    }
+  ],
+  "fees": [],
+  "createdAt": 1796385625394,
+  "updatedAt": 1796608895766,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "",
+  "delegatedAgencies": "",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "a) Trường hợp người lao động nước ngoài đã được cấp giấy phép lao động\ncó nhu cầu làm việc cho người sử dụng lao động đó tại các địa điểm mới hoặc\nthay đổi địa điểm làm việc mang tính ổn định, thường xuyên thì trước ít nhất 03\nngày làm việc, tính từ ngày dự kiến bắt đầu làm việc, người sử dụng lao động\nphải thông báo cho cơ quan có thẩm quyền nơi người lao động nước ngoài dự\nkiến làm việc và nơi cấp.\nThông báo gồm các nội dung cơ bản sau: họ và tên, ngày tháng năm sinh,\nquốc tịch, số hộ chiếu, số giấy phép lao động, địa điểm làm việc, thời hạn làm\nviệc. Thời hạn làm việc không vượt quá thời hạn của giấy phép lao động đã\nđược cấp.\nTrong thời hạn 03 ngày làm việc, kể từ ngày nhận được thông báo, cơ quan\ncó thẩm quyền nơi cấp giấy phép lao động có trách nhiệm cập nhật thông tin về\nngười lao động nước ngoài vào cơ sở dữ liệu người lao động nước ngoài làm\nviệc tại Việt Nam.\nb) Hợp pháp hóa lãnh sự và chứng thực các giấy tờ:\nCác giấy tờ của nước ngoài trừ hộ chiếu trong hồ sơ cấp, cấp lại, gia hạn giấy\nphép lao động và giấy xác nhận không thuộc diện cấp giấy phép lao động phải hợp\npháp hóa lãnh sự trừ trường hợp được miễn hợp pháp hóa lãnh sự theo điều ước\nquốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước ngoài liên quan đều\nlà thành viên hoặc theo nguyên tắc có đi có lại hoặc theo quy định của pháp luật.\nGiấy tờ trên phải được dịch ra tiếng Việt và chứng thực theo quy định của\npháp luật.",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a2347c-68cb-771d-8fc0-249ff700a497",
+    "proposalNumber": "1412/QĐ-BNV",
+    "decisionDate": 1794762000000,
+    "decisionNumber": null,
+    "publicationDate": 1796385624787,
+    "issuingAgency": {
+      "id": "019d2be3-6a80-747a-9d0b-d22b7584413d",
+      "name": "Bộ Nội vụ"
+    },
+    "proposalType": "STANDARD"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": false,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    }
+  ]
+}

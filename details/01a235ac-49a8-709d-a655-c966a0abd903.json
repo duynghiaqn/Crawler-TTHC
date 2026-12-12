@@ -1,0 +1,291 @@
+{
+  "id": "01a235ac-49a8-709d-a655-c966a0abd903",
+  "code": "1.117174",
+  "codeNotation": "1.117174",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "Bước 1: Người sử dụng lao động nộp hồ sơ đề nghị cấp lại giấy xác nhận\nkhông thuộc diện cấp giấy phép lao động trực tiếp hoặc thông qua dịch vụ bưu\nchính hoặc qua thuê dịch vụ của doanh nghiệp, cá nhân hoặc qua ủy quyền đến\nTrung tâm Phục vụ hành chính công tại địa phương nơi người lao động nước\nngoài đang làm việc hoặc trực tuyến tại Cổng dịch vụ công quốc gia."
+    },
+    {
+      "name": "",
+      "description": "Bước 2: Trung tâm Phục vụ hành chính công hoặc trực tuyến tại Cổng dịch\nvụ công quốc gia tại địa phương chuyển hồ sơ theo quy định của pháp luật về\nthực hiện thủ tục hành chính theo cơ chế một cửa, một cửa liên thông tại bộ\nphận một cửa và Cổng dịch vụ công quốc gia đến cơ quan có thẩm quyền cấp lại\ngiấy xác nhận không thuộc diện cấp giấy phép lao động."
+    },
+    {
+      "name": "",
+      "description": "Bước 3: Trong thời hạn 03 ngày làm việc, kể từ ngày nhận đủ hồ sơ đề nghị\ncấp lại giấy xác nhận không thuộc diện cấp giấy phép lao động, cơ quan có thẩm\nquyền cấp lại giấy xác nhận không thuộc diện cấp giấy phép lao động và cập nhật\nthông tin vào cơ sở dữ liệu người lao động nước ngoài làm việc tại Việt Nam.\nTrường hợp không cấp lại giấy xác nhận không thuộc diện cấp giấy phép\nlao động phải có văn bản trả lời và nêu rõ lý do."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 3,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "03 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ theo quy định. Trường\nhợp không cấp lại giấy xác nhận không thuộc diện cấp giấy phép lao động phải\ncó văn bản trả lời và nêu rõ lý do. trực tuyến qua Cổng Dịch vụ công quốc gia;\ntrực tiếp hoặc thông qua dịch vụ bưu chính công ích hoặc qua thuê dịch vụ của\ndoanh nghiệp, cá nhân hoặc qua uỷ quyền đến Trung tâm Phục vụ hành chính\ncông tại địa phương.",
+      "fees": []
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 3,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "03 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ theo quy định. Trường\nhợp không cấp lại giấy xác nhận không thuộc diện cấp giấy phép lao động phải\ncó văn bản trả lời và nêu rõ lý do. trực tuyến qua Cổng Dịch vụ công quốc gia;\ntrực tiếp hoặc thông qua dịch vụ bưu chính công ích hoặc qua thuê dịch vụ của\ndoanh nghiệp, cá nhân hoặc qua uỷ quyền đến Trung tâm Phục vụ hành chính\ncông tại địa phương.",
+      "fees": []
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 3,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "03 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ theo quy định. Trường\nhợp không cấp lại giấy xác nhận không thuộc diện cấp giấy phép lao động phải\ncó văn bản trả lời và nêu rõ lý do. trực tuyến qua Cổng Dịch vụ công quốc gia;\ntrực tiếp hoặc thông qua dịch vụ bưu chính công ích hoặc qua thuê dịch vụ của\ndoanh nghiệp, cá nhân hoặc qua uỷ quyền đến Trung tâm Phục vụ hành chính\ncông tại địa phương.",
+      "fees": []
+    }
+  ],
+  "description": "a) Các trường hợp cấp lại giấy xác nhận không thuộc diện cấp giấy phép\nlao động bao gồm:\n- Giấy xác nhận không thuộc diện cấp giấy phép lao động còn thời hạn bị\nmất hoặc bị hư hỏng không sử dụng được;\n- Thay đổi một trong các nội dung sau: họ và tên, quốc tịch, số hộ chiếu,\nđổi tên người sử dụng lao động mà không thay đổi mã số định danh hoặc mã số\nthuế của người sử dụng lao động;\n- Trường hợp có sự thay đổi trụ sở, chi nhánh, văn phòng đại diện, địa điểm\nkinh doanh hoặc văn phòng điều hành của nhà thầu nước ngoài nơi người lao23\nđộng đã được cấp giấy xác nhận không thuộc diện cấp giấy phép lao động thì\nthực hiện thủ tục cấp lại giấy xác nhận không thuộc diện cấp giấy phép lao động.\nb) Trường hợp người lao động nước ngoài đã được cấp giấy xác nhận\nkhông thuộc diện cấp giấy phép lao động có nhu cầu làm việc cho người sử\ndụng lao động đó tại các địa điểm mới hoặc thay đổi địa điểm làm việc mang\ntính ổn định, thường xuyên thì trước ít nhất 03 ngày làm việc, tính từ ngày dự\nkiến bắt đầu làm việc, người sử dụng lao động phải thông báo cho cơ quan có\nthẩm quyền cấp giấy xác nhận không thuộc diện cấp giấy phép lao động nơi\nngười lao động nước ngoài dự kiến làm việc và nơi cấp.\nThông báo gồm các nội dung cơ bản sau: họ và tên, ngày tháng năm sinh,\nquốc tịch, số hộ chiếu, số giấy xác nhận không thuộc diện cấp giấy phép lao động,\nđịa điểm làm việc, thời hạn làm việc. Thời hạn làm việc không vượt quá thời hạn\ncủa giấy xác nhận không thuộc diện cấp giấy phép lao động đã được cấp.\nTrong thời hạn 03 ngày làm việc, kể từ ngày nhận được thông báo, cơ quan\ncó thẩm quyền nơi cấp giấy xác nhận không thuộc diện cấp giấy phép lao động\ncó trách nhiệm cập nhật thông tin về người lao động nước ngoài vào cơ sở dữ\nliệu người lao động nước ngoài làm việc tại Việt Nam.\nc) Hợp pháp hóa lãnh sự và chứng thực các giấy tờ:\nCác giấy tờ của nước ngoài trừ hộ chiếu trong hồ sơ cấp, cấp lại, gia hạn giấy\nphép lao động và giấy xác nhận không thuộc diện cấp giấy phép lao động phải hợp\npháp hóa lãnh sự trừ trường hợp được miễn hợp pháp hóa lãnh sự theo điều ước\nquốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước ngoài liên quan đều\nlà thành viên hoặc theo nguyên tắc có đi có lại hoặc theo quy định của pháp luật.\nGiấy tờ trên phải được dịch ra tiếng Việt và chứng thực theo quy định của\npháp luật.",
+  "name": "Cấp lại giấy xác nhận không thuộc diện cấp giấy phép lao động đối với người lao động nước ngoài làm việc tại Việt Nam",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a235a3-3d73-7266-bee2-11fdbcc325ea",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "(1) Văn bản đề nghị cấp lại giấy xác nhận không thuộc diện cấp giấy phép lao động theo Mẫu số 01 Phụ lục I ban hành kèm theo Nghị định số 393/2026/NĐ-CP.",
+          "code": "G09-KQ003210378",
+          "attachments": [
+            {
+              "id": "01a23a0b-83c6-72d8-aa4f-a9186341e9e8",
+              "fileName": "Mẫu số 01.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a23a0b-83c6-72d8-aa4f-a9186341e9e8/Mẫu số 01.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "019d2bb8-71a4-7771-a051-49f02b9e8e46",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "(2) 02 ảnh màu (kích thước 4 cm x 6 cm phông nền trắng, mặt nhìn thẳng, đầu để trần, không đeo kính)  ,(Thay thế thành phần hồ  sơ “02 ảnh màu hoặc file  ảnh” bằng dữ liệu từ  khoa dữ liệu điện tử của  tổ chức/cá nhân trên Hệ  thống thông tin giải  quyết thủ tục hành chính  khi kho này có dữ liệu  đáp ứng yêu cầu giải  quyết TTHC)",
+          "code": "G09-KQ003083",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a235a6-62fa-7259-ad83-f35af1c36ccc",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "(3) Bản sao giấy tờ chứng minh việc thay đổi một trong các trường hợp:",
+          "code": "G09-KQ003210379",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a235a7-808c-70a4-8844-c9cb14522045",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "- Thay đổi một trong các nội dung sau: họ và tên, quốc tịch, số hộ chiếu, đổi tên người sử dụng lao động mà không thay đổi mã số định danh hoặc mã số thuế của người sử dụng lao động;",
+          "code": "G09-KQ003210349",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a235a8-f77a-7775-a37a-6bd3878d9a81",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "- Trường hợp có sự thay đổi trụ sở, chi nhánh, văn phòng đại diện, địa điểm kinh doanh hoặc văn phòng điều hành của nhà thầu nước ngoài nơi người lao động đã được cấp giấy xác nhận không thuộc diện cấp giấy phép lao động thì thực hiện thủ tục cấp lại giấy xác nhận không thuộc diện cấp giấy phép lao động.",
+          "code": "G09-KQ003210351",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a235a9-faed-749d-8bc3-2b8d00de1f6b",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "(4) Bản sao giấy xác nhận không thuộc diện cấp giấy phép lao động còn thời hạn, trừ trường hợp giấy xác nhận không thuộc diện cấp giấy phép lao động còn thời hạn bị mất hoặc khai thác được thông tin trong cơ sở dữ liệu người lao động nước ngoài làm việc tại Việt Nam.",
+          "code": "G09-KQ00321060",
+          "attachments": []
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "ASSIGNED_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": false,
+  "type": "STANDARD",
+  "isWard": true,
+  "isProvince": true,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": true,
+  "isSharedService": false,
+  "note": "2.5. Đối tượng thực hiện thực hiện thủ tục hành chính: Người sử dụng\nlao động có nhu cầu sử dụng lao động nước ngoài làm việc tại Việt Nam.\n2.6. Cấp giải quyết thủ tục hành chính:\n- Ủy ban nhân dân cấp tỉnh;\n- Hoặc Ủy ban nhân dân cấp tỉnh nơi người sử dụng lao động có trụ sở\nchính trong trường hợp người lao động nước ngoài làm việc cho một người sử\ndụng lao động tại nhiều tỉnh, thành phố trực thuộc trung ương;\n- Hoặc cơ quan có thẩm quyền do Ủy ban nhân dân cấp tỉnh quyết định\nviệc phân cấp.",
+  "keywords": "",
+  "categoryIds": [
+    "019d2bbb-69ee-7079-a6b2-627a4af700e3"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "019d2bb3-5d84-71c5-b673-3e33a4649d19",
+    "01a234c5-4f7e-70aa-baf8-bc0453134084"
+  ],
+  "resultIds": [
+    "019d2bb2-1c4c-77ab-bf70-0a759a742ef0"
+  ],
+  "subjectTypeIds": [
+    "019b698b-07d7-7768-b827-9fcf3b2cbfec"
+  ],
+  "departmentExecutingIds": [],
+  "departmentAuthorityIds": [],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "019d2bbb-69ee-7079-a6b2-627a4af700e3",
+      "name": "Việc làm",
+      "code": "G09.19_CVL"
+    }
+  ],
+  "category": {
+    "id": "019d2bbb-69ee-7079-a6b2-627a4af700e3",
+    "name": "Việc làm",
+    "code": "G09.19_CVL"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [],
+  "departmentsAuthority": [],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [
+    "019d9022-10f8-72ed-a697-2896a786f2b3",
+    "019d9015-9d25-73eb-a102-a33e4fe610da"
+  ],
+  "unitGroupAuthorityIds": [],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [
+    {
+      "id": "019d9022-10f8-72ed-a697-2896a786f2b3",
+      "name": "Ủy ban nhân dân cấp tỉnh"
+    },
+    {
+      "id": "019d9015-9d25-73eb-a102-a33e4fe610da",
+      "name": "Ủy ban nhân dân cấp xã"
+    }
+  ],
+  "unitGroupsAuthority": [],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "019d2bb3-5d84-71c5-b673-3e33a4649d19",
+      "name": "Bộ Luật lao động",
+      "code": "45/2019/QH14"
+    },
+    {
+      "id": "01a234c5-4f7e-70aa-baf8-bc0453134084",
+      "name": "Quy định về người lao động nước ngoài làm việc tại Việt Nam\n",
+      "code": "Nghị định số 393/2026/NĐ-CP"
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "019d2bb2-1c4c-77ab-bf70-0a759a742ef0",
+      "name": "- Giấy xác nhận người lao động nước ngoài không thuộc diện cấp giấy phép lao động; - Hoặc văn bản trả lời trong trường hợp không cấp giấy xác nhận không thuộc diện cấp giấy phép lao động và nêu rõ lý do.",
+      "code": "KQ.G09.000377"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+      "name": "Doanh nghiệp",
+      "code": "ĐT2"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a80-747a-9d0b-d22b7584413d",
+  "departmentPromulgateCode": "G09",
+  "departmentPromulgateName": "Bộ Nội vụ",
+  "cases": [
+    {
+      "id": "01a24e52-605e-743e-8ebd-1c09ad700275",
+      "name": "Cấp lại giấy xác nhận không thuộc diện cấp giấy phép lao động đối với người lao động nước ngoài làm việc tại Việt Nam",
+      "code": "1.117174.02",
+      "processingDay": {
+        "qty": 3,
+        "type": "WORKING_DAY"
+      },
+      "profileComponents": []
+    },
+    {
+      "id": "01a246f0-f506-7774-a38a-4aceab8be471",
+      "name": "Cấp lại giấy xác nhận không thuộc diện cấp giấy phép lao động đối với người lao động nước ngoài làm việc tại Việt Nam",
+      "code": "1.117174.01",
+      "processingDay": {
+        "qty": 3,
+        "type": "WORKING_DAY"
+      },
+      "profileComponents": []
+    }
+  ],
+  "fees": [],
+  "createdAt": 1796385625135,
+  "updatedAt": 1796608739360,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "",
+  "delegatedAgencies": "",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "a) Các trường hợp cấp lại giấy xác nhận không thuộc diện cấp giấy phép\nlao động bao gồm:\n- Giấy xác nhận không thuộc diện cấp giấy phép lao động còn thời hạn bị\nmất hoặc bị hư hỏng không sử dụng được;\n- Thay đổi một trong các nội dung sau: họ và tên, quốc tịch, số hộ chiếu,\nđổi tên người sử dụng lao động mà không thay đổi mã số định danh hoặc mã số\nthuế của người sử dụng lao động;\n- Trường hợp có sự thay đổi trụ sở, chi nhánh, văn phòng đại diện, địa điểm\nkinh doanh hoặc văn phòng điều hành của nhà thầu nước ngoài nơi người lao23\nđộng đã được cấp giấy xác nhận không thuộc diện cấp giấy phép lao động thì\nthực hiện thủ tục cấp lại giấy xác nhận không thuộc diện cấp giấy phép lao động.\nb) Trường hợp người lao động nước ngoài đã được cấp giấy xác nhận\nkhông thuộc diện cấp giấy phép lao động có nhu cầu làm việc cho người sử\ndụng lao động đó tại các địa điểm mới hoặc thay đổi địa điểm làm việc mang\ntính ổn định, thường xuyên thì trước ít nhất 03 ngày làm việc, tính từ ngày dự\nkiến bắt đầu làm việc, người sử dụng lao động phải thông báo cho cơ quan có\nthẩm quyền cấp giấy xác nhận không thuộc diện cấp giấy phép lao động nơi\nngười lao động nước ngoài dự kiến làm việc và nơi cấp.\nThông báo gồm các nội dung cơ bản sau: họ và tên, ngày tháng năm sinh,\nquốc tịch, số hộ chiếu, số giấy xác nhận không thuộc diện cấp giấy phép lao động,\nđịa điểm làm việc, thời hạn làm việc. Thời hạn làm việc không vượt quá thời hạn\ncủa giấy xác nhận không thuộc diện cấp giấy phép lao động đã được cấp.\nTrong thời hạn 03 ngày làm việc, kể từ ngày nhận được thông báo, cơ quan\ncó thẩm quyền nơi cấp giấy xác nhận không thuộc diện cấp giấy phép lao động\ncó trách nhiệm cập nhật thông tin về người lao động nước ngoài vào cơ sở dữ\nliệu người lao động nước ngoài làm việc tại Việt Nam.\nc) Hợp pháp hóa lãnh sự và chứng thực các giấy tờ:\nCác giấy tờ của nước ngoài trừ hộ chiếu trong hồ sơ cấp, cấp lại, gia hạn giấy\nphép lao động và giấy xác nhận không thuộc diện cấp giấy phép lao động phải hợp\npháp hóa lãnh sự trừ trường hợp được miễn hợp pháp hóa lãnh sự theo điều ước\nquốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước ngoài liên quan đều\nlà thành viên hoặc theo nguyên tắc có đi có lại hoặc theo quy định của pháp luật.\nGiấy tờ trên phải được dịch ra tiếng Việt và chứng thực theo quy định của\npháp luật.",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a2347c-68cb-771d-8fc0-249ff700a497",
+    "proposalNumber": "1412/QĐ-BNV",
+    "decisionDate": 1794762000000,
+    "decisionNumber": null,
+    "publicationDate": 1796385624787,
+    "issuingAgency": {
+      "id": "019d2be3-6a80-747a-9d0b-d22b7584413d",
+      "name": "Bộ Nội vụ"
+    },
+    "proposalType": "STANDARD"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": false,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    }
+  ]
+}

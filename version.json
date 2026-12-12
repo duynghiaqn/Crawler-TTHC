@@ -1,0 +1,33 @@
+{
+  "last_updated": "2026-12-12T08:22:20.485Z",
+  "total_records": 2029,
+  "completed_records": 2029,
+  "failed_records": 1,
+  "status": "COMPLETED",
+  "sharding_summary": {
+    "schema": "qdcb-sharded-index-v2",
+    "part_target_mb": 10,
+    "total_parts": 1,
+    "index_size_kb": 421.1
+  },
+  "compare_summary": {
+    "previous_total": 1974,
+    "current_total": 2029,
+    "net_change": 55,
+    "added_count": 55,
+    "removed_count": 0,
+    "modified_count": 13,
+    "is_initial_snapshot": false
+  },
+  "monthly_summary": {
+    "month": "2026-12",
+    "total_monthly_new": 33,
+    "departments_count": 18
+  },
+  "details_summary": {
+    "total": 2029,
+    "cached": 1968,
+    "fetched": 60,
+    "failed": 1
+  }
+}

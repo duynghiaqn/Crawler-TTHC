@@ -1,0 +1,309 @@
+{
+  "id": "01a22a72-7ae3-7138-8f67-7ca9abaa89b2",
+  "code": "1.117169",
+  "codeNotation": "1.117169",
+  "executionSteps": [
+    {
+      "name": "Trình tự thực hiện",
+      "description": "1. Chủ đầu tư dự án xây dựng nút giao đấu nối vào đường địa phương đang khai thác gửi 01 (một) bộ hồ sơ đề nghị chấp thuận thiết kế nút giao đấu nối vào đường địa phương đang khai thác bằng một trong các cách thức: trực tiếp tại Bộ phận Một cửa; thông qua dịch vụ bưu chính công ích; trực tuyến tại Cổng Dịch vụ công quốc gia hoặc ứng dụng định danh quốc gia đến cơ quan có thẩm quyền quy định.\nỦy ban nhân dân cấp xã tiếp nhận, kiểm tra hồ sơ theo quy định về thực hiện thủ tục hành chính theo cơ chế một cửa, một cửa liên thông.\n2. Đối với hồ sơ nộp trực tiếp tại Bộ phận Một cửa, cơ quan có thẩm quyền thực hiện kiểm tra hồ sơ, nếu đủ thành phần theo quy định thì tiếp nhận và viết phiếu hẹn trả kết quả, nếu không đủ thành phần thì hướng dẫn chủ đầu tư hoàn thiện hồ sơ theo quy định.\n3. Trong thời hạn 05 ngày làm việc kể từ khi nhận đủ hồ sơ theo quy định, cơ quan có thẩm quyền tiến hành xem xét hồ sơ, nếu đủ điều kiện thì có văn bản chấp thuận thiết kế nút giao đấu nối vào đường địa phương đang khai thác theo quy định, trường hợp không chấp thuận thì phải có văn bản trả lời và nêu rõ lý do."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 5,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "- Nộp hồ sơ trực tiếp tại Trung tâm Phục vụ hành chính công thành phố/xã, phường.\n- Nộp hồ sơ trực tuyến qua hệ thống dịch vụ công trực tuyến: Cổng Dịch vụ công quốc gia (https://dichvucong.gov.vn) \n- Nộp hồ sơ qua dịch vụ bưu chính.\nTrong thời hạn 05 ngày làm việc kể từ ngày nhận đủ hồ sơ theo quy định.\nPhí, lệ phí\n (nếu có)\tKhông có.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "",
+          "attachment": null,
+          "description": "Phí, lệ phí  (nếu có)\tKhông có."
+        }
+      ]
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 5,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "- Nộp hồ sơ trực tiếp tại Trung tâm Phục vụ hành chính công thành phố/xã, phường.\n- Nộp hồ sơ trực tuyến qua hệ thống dịch vụ công trực tuyến: Cổng Dịch vụ công quốc gia (https://dichvucong.gov.vn) \n- Nộp hồ sơ qua dịch vụ bưu chính.\nTrong thời hạn 05 ngày làm việc kể từ ngày nhận đủ hồ sơ theo quy định.\nPhí, lệ phí\n (nếu có)\tKhông có.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "",
+          "attachment": null,
+          "description": "Phí, lệ phí  (nếu có)\tKhông có."
+        }
+      ]
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 5,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "- Nộp hồ sơ trực tiếp tại Trung tâm Phục vụ hành chính công thành phố/xã, phường.\n- Nộp hồ sơ trực tuyến qua hệ thống dịch vụ công trực tuyến: Cổng Dịch vụ công quốc gia (https://dichvucong.gov.vn) \n- Nộp hồ sơ qua dịch vụ bưu chính.\nTrong thời hạn 05 ngày làm việc kể từ ngày nhận đủ hồ sơ theo quy định.\nPhí, lệ phí\n (nếu có)\tKhông có.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "",
+          "attachment": null,
+          "description": "Phí, lệ phí  (nếu có)\tKhông có."
+        }
+      ]
+    }
+  ],
+  "description": "Không có",
+  "name": "Chấp thuận thiết kế nút giao đấu nối vào đường địa phương đang khai thác (xã)",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a22a48-5694-7719-93c3-7432fe539e73",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Đơn đề nghị chấp thuận thiết kế nút giao đấu nối vào đường địa phương đang khai thác",
+          "code": "SXD_TTHC_mau01",
+          "attachments": [
+            {
+              "id": "01a22a47-3255-70ff-b3fb-c2607d598300",
+              "fileName": "Mẫu số 01.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a22a47-3255-70ff-b3fb-c2607d598300/Mẫu số 01.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a22a4b-bca3-725b-8962-849e838728e1",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Bản chính, bản sao có chứng thực, bản sao điện tử được cấp từ sổ gốc, bản sao điện tử được chứng thực từ bản chính, bản sao kèm theo bản chính để đối chiếu hồ sơ thiết kế nút giao đấu nối vào đường địa phương đang khai thác, bao gồm: thuyết minh thiết kế, bản vẽ thiết kế nút giao đấu nối và bản vẽ hoàn trả kết cấu hạ tầng đường địa phương; văn bản hoặc quyết định chấp thuận vị trí đấu nối vào đường địa phương đang khai thác, trừ vị trí đấu nối không phải chấp thuận theo quy định tại Nghị định số 165/2024/NĐ-CP ngày 26 tháng 12 năm 2024 của Chính phủ quy định chi tiết, hướng dẫn thi hành một số điều của Luật Đường bộ và Điều 77 Luật Trật tự, an toàn giao thông đường bộ (được sửa đổi, bổ sung bởi Nghị định số 243/2025/NĐ-CP, Nghị định số 16/2026/NĐ-CP và Nghị định số 241/2026/NĐ-CP)",
+          "code": "SXD_TPHS_01",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a22a4c-35f4-703f-821d-a0ad6bcbaee9",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Bản chính, bản sao có chứng thực, bản sao điện tử được cấp từ sổ gốc, bản sao điện tử được chứng thực từ bản chính, bản sao kèm theo bản chính để đối chiếu một trong các văn bản sau để xác định chủ đầu tư đấu nối: văn bản giao làm chủ đầu tư nút giao đấu nối, hoặc quyết định chủ trương đầu tư hoặc quyết định duyệt dự án đầu tư đường nhánh đấu nối vào đường địa phương đang khai thác",
+          "code": "SXD_TPHS_02",
+          "attachments": []
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "ASSIGNED_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": false,
+  "type": "SPECIFIC",
+  "isWard": true,
+  "isProvince": false,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": true,
+  "isSharedService": false,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "019d2bbb-69ee-7079-a6b1-b96b6387bf1b"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "019d2bb3-5d87-7195-a43f-93bce5b79e49",
+    "019d2bb3-5d7e-72d1-afec-3d554727c630",
+    "019d2bb3-5d7c-71ab-9efe-861fc61c691f",
+    "01a22a51-dff3-739b-8a4b-5e72d7e72084"
+  ],
+  "resultIds": [
+    "01a22a4d-a844-70e3-a865-df48b9861064"
+  ],
+  "subjectTypeIds": [
+    "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+    "019b6990-a906-76be-90f0-08d93db85329",
+    "01a161a7-d391-76b8-ab6a-f1c2942af478",
+    "019b698a-6087-75ab-84ce-69f9a05c4feb",
+    "019b6990-6a92-7166-a335-f87bf9f53428",
+    "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+    "019b6991-aa01-772c-8759-c76bb73c83cc",
+    "019b6992-72d8-7737-b634-a4a57284e881"
+  ],
+  "departmentExecutingIds": [],
+  "departmentAuthorityIds": [],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "019d2bbb-69ee-7079-a6b1-b96b6387bf1b",
+      "name": "Đường bộ",
+      "code": "G04-GT02"
+    }
+  ],
+  "category": {
+    "id": "019d2bbb-69ee-7079-a6b1-b96b6387bf1b",
+    "name": "Đường bộ",
+    "code": "G04-GT02"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [],
+  "departmentsAuthority": [],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [
+    "019d9015-9d25-73eb-a102-a33e4fe610da"
+  ],
+  "unitGroupAuthorityIds": [
+    "019d9015-9d25-73eb-a102-a33e4fe610da"
+  ],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [
+    {
+      "id": "019d9015-9d25-73eb-a102-a33e4fe610da",
+      "name": "Ủy ban nhân dân cấp xã"
+    }
+  ],
+  "unitGroupsAuthority": [
+    {
+      "id": "019d9015-9d25-73eb-a102-a33e4fe610da",
+      "name": "Ủy ban nhân dân cấp xã"
+    }
+  ],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "019d2bb3-5d7c-71ab-9efe-861fc61c691f",
+      "name": "Quy định về quản lý, vận hành, khai thác và bảo trì kết cấu hạ tầng đường bộ",
+      "code": "41/2024/TT-BGTVT"
+    },
+    {
+      "id": "01a22a51-dff3-739b-8a4b-5e72d7e72084",
+      "name": "Ban hành quy định quản lý đường đô thị, đường xã, đường thôn (ấp); trình tự, thủ tục chấp thuận thiết kế và trình tự, thủ tục cấp phép thi công nút giao đối với đường địa phương đang khai thác trên địa bàn thành phố Cần Thơ",
+      "code": "110/2026/QĐ-UBND "
+    },
+    {
+      "id": "019d2bb3-5d7e-72d1-afec-3d554727c630",
+      "name": "Quy định chi tiết, hướng dẫn thi hành một số điều của Luật Đường bộ và Điều 77 Luật Trật tự, an toàn giao thông đường bộ.",
+      "code": "165/2024/NĐ-CP"
+    },
+    {
+      "id": "019d2bb3-5d87-7195-a43f-93bce5b79e49",
+      "name": "Luật số 35/2024/QH15 của Quốc hội: Luật Đường bộ",
+      "code": "35/2024/QH15"
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a22a4d-a844-70e3-a865-df48b9861064",
+      "name": "Văn bản chấp thuận thiết kế nút giao đấu nối vào đường địa phương đang khai thác",
+      "code": "KQ.H13.160000001"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+      "name": "Tổ chức (không bao gồm doanh nghiệp, HTX)",
+      "code": "ĐT9"
+    },
+    {
+      "id": "019b6990-a906-76be-90f0-08d93db85329",
+      "name": "Doanh nghiệp Việt Nam",
+      "code": "ĐT8"
+    },
+    {
+      "id": "019b6991-aa01-772c-8759-c76bb73c83cc",
+      "name": "Doanh nghiệp có vốn đầu tư nước ngoài",
+      "code": "ĐT10"
+    },
+    {
+      "id": "019b6990-6a92-7166-a335-f87bf9f53428",
+      "name": "Tổ chức nước ngoài",
+      "code": "ĐT7"
+    },
+    {
+      "id": "019b6992-72d8-7737-b634-a4a57284e881",
+      "name": "Hợp tác xã",
+      "code": "DT11"
+    },
+    {
+      "id": "019b698a-6087-75ab-84ce-69f9a05c4feb",
+      "name": "Công dân Việt Nam",
+      "code": "ĐT1"
+    },
+    {
+      "id": "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+      "name": "Doanh nghiệp",
+      "code": "ĐT2"
+    },
+    {
+      "id": "01a161a7-d391-76b8-ab6a-f1c2942af478",
+      "name": "Cơ quan, tổ chức, chức danh nhà nước theo quy định tại Nghị định số 99/2016/NĐ-CP ngày 01/07/2016 của Chính Phủ về quản lý và sử dụng con dấu được sửa đổi, bổ sung bởi Nghị định số 56/2023/NĐ-CP và Nghị định số 58/2026/NĐ-CP.",
+      "code": "ĐT17"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a85-74ec-a339-9985e7aba649",
+  "departmentPromulgateCode": "H13",
+  "departmentPromulgateName": "UBND Thành phố Cần Thơ",
+  "cases": [],
+  "fees": [],
+  "createdAt": 1796008826030,
+  "updatedAt": 1796008826030,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "Chủ đầu tư dự án xây dựng nút giao đấu nối vào đường địa phương đang khai thác gửi 01 (một) bộ hồ sơ đề nghị chấp thuận thiết kế nút giao đấu nối vào đường địa phương đang khai thác bằng một trong các cách thức: trực tiếp tại Bộ phận Một cửa; thông qua dịch vụ bưu chính công ích; trực tuyến tại Cổng Dịch vụ công quốc gia hoặc ứng dụng định danh quốc gia đến cơ quan có thẩm quyền quy định",
+  "delegatedAgencies": "",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "Không có",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a22a2a-eaaf-714b-aba1-03c7904ff184",
+    "proposalNumber": "5997/QĐ-UBND",
+    "decisionDate": 1795712400000,
+    "decisionNumber": null,
+    "publicationDate": 1796008825983,
+    "issuingAgency": {
+      "id": "019d2be3-6a85-74ec-a339-9985e7aba649",
+      "name": "UBND Thành phố Cần Thơ"
+    },
+    "proposalType": "SPECIFIC"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": true,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    }
+  ]
+}

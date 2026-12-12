@@ -1,0 +1,384 @@
+{
+  "id": "01a241be-dd8a-75bc-9688-01d7014e9152",
+  "code": "1.117227",
+  "codeNotation": "1.117227",
+  "executionSteps": [
+    {
+      "name": "Bước 1: Người yêu cầu đăng ký nộp hồ sơ đến một trong các địa điểm trên địa bàn cấp tỉnh:",
+      "description": "- Trường hợp tổ chức trong nước, tổ chức tôn giáo, tổ chức tôn giáo trực\nthuộc, tổ chức nước ngoài có chức năng ngoại giao, tổ chức kinh tế có vốn đầu tư\nnước ngoài, tổ chức nước ngoài, cá nhân nước ngoài nộp hồ sơ đến Trung tâm\nPhục vụ hành chính công tỉnh hoặc Văn phòng đăng ký đất đai.\n- Trường hợp cá nhân, cộng đồng dân cư, người gốc Việt Nam định cư ở\nnước ngoài nộp hồ sơ đến Trung tâm Phục vụ hành chính công tỉnh, cấp xã hoặc\nVăn phòng đăng ký đất đai hoặc Chi nhánh Văn phòng đăng ký đất đai.\nKhi nộp hồ sơ, người nộp hồ sơ được lựa chọn nộp bản sao giấy tờ và xuất\ntrình bản chính để cán bộ tiếp nhận hồ sơ kiểm tra, đối chiếu hoặc nộp bản chính\ngiấy tờ hoặc nộp bản sao giấy tờ đã có công chứng hoặc chứng thực theo quy định\ncủa pháp luật về công chứng, chứng thực. Trường hợp nộp hồ sơ theo hình thức\ntrực tuyến thì hồ sơ nộp phải được số hóa từ bản chính hoặc bản sao giấy tờ đã\nđược công chứng, chứng thực\nCơ quan tiếp nhận hồ sơ thực hiện kiểm tra tính đầy đủ, hợp lệ của hồ sơ;\nnếu hồ sơ hợp lệ thì chuyển hồ sơ đến Văn phòng đăng ký đất đai hoặc Chi nhánh\nVăn phòng đăng ký đất đai."
+    },
+    {
+      "name": "Bước 2: Văn phòng đăng ký đất đai hoặc Chi nhánh Văn phòng đăng ký đất đai thực hiện:",
+      "description": "- Kiểm tra hồ sơ.\n- Xác nhận thời hạn được tiếp tục sử dụng đất vào Giấy chứng nhận đã cấp\nhoặc cấp mới Giấy chứng nhận nếu người sử dụng đất có nhu cầu.\n- Cập nhật, chỉnh lý cơ sở dữ liệu đất đai, hồ sơ địa chính.\n- Trao Giấy chứng nhận hoặc gửi cơ quan tiếp nhận hồ sơ để trao cho người\nđược cấp"
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 7,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "07 ngày làm việc.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "",
+          "attachment": null,
+          "description": "Áp dụng theo nghị quyết số 155/2025/NQ-HĐND"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 7,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "07 ngày làm việc.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "",
+          "attachment": null,
+          "description": "Áp dụng theo nghị quyết số 155/2025/NQ-HĐND"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 7,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "07 ngày làm việc.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "",
+          "attachment": null,
+          "description": "Áp dụng theo nghị quyết số 155/2025/NQ-HĐND"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 17,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Đối với các xã thuộc khu vực III theo Quyết định của Ủy ban nhân dân tỉnh\nvề phê danh sách thôn vùng đồng bào dân tộc thiểu số và miền núi, thôn đặc biệt\nkhó khăn; xã vùng đồng bào dân tộc thiểu số và miền núi, xã khu vực I, II, III,\ngiai đoạn 2026 - 2030 trên địa bàn tỉnh Sơn La thì thời gian thực hiện được cộng\nthêm 10 ngày làm việc.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "",
+          "attachment": null,
+          "description": "Áp dụng theo nghị quyết số 155/2025/NQ-HĐND"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 17,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Đối với các xã thuộc khu vực III theo Quyết định của Ủy ban nhân dân tỉnh\nvề phê danh sách thôn vùng đồng bào dân tộc thiểu số và miền núi, thôn đặc biệt\nkhó khăn; xã vùng đồng bào dân tộc thiểu số và miền núi, xã khu vực I, II, III,\ngiai đoạn 2026 - 2030 trên địa bàn tỉnh Sơn La thì thời gian thực hiện được cộng\nthêm 10 ngày làm việc.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "",
+          "attachment": null,
+          "description": "Áp dụng theo nghị quyết số 155/2025/NQ-HĐND"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 17,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Đối với các xã thuộc khu vực III theo Quyết định của Ủy ban nhân dân tỉnh\nvề phê danh sách thôn vùng đồng bào dân tộc thiểu số và miền núi, thôn đặc biệt\nkhó khăn; xã vùng đồng bào dân tộc thiểu số và miền núi, xã khu vực I, II, III,\ngiai đoạn 2026 - 2030 trên địa bàn tỉnh Sơn La thì thời gian thực hiện được cộng\nthêm 10 ngày làm việc.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "",
+          "attachment": null,
+          "description": "Áp dụng theo nghị quyết số 155/2025/NQ-HĐND"
+        }
+      ]
+    }
+  ],
+  "description": "Người sử dụng đất nông nghiệp đã được cấp Giấy chứng nhận nhưng hết\nthời hạn trên Giấy chứng nhận đã cấp.",
+  "name": "Xác nhận tiếp tục sử dụng đất nông nghiệp",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a240fd-81f3-74c6-8dde-c0e5e07e1d67",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Đơn xin xác nhận tiếp tục sử dụng đất nông nghiệp theo mẫu 09 ban hành kèm theo Quyết định này",
+          "code": "H52-KQ000232",
+          "attachments": [
+            {
+              "id": "01a240fd-7cce-71fd-a510-6f486bc61e84",
+              "fileName": "Mẫu số 09. Đơn xin xác nhận lại thời hạn sử dụng đất nông nghiệp.pdf",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a240fd-7cce-71fd-a510-6f486bc61e84/Mẫu số 09. Đơn xin xác nhận lại thời hạn sử dụng đất nông nghiệp.pdf"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a24088-db91-70cb-9dbd-e9fdc64637ed",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Giấy chứng nhận đã cấp, trừ trường hợp thực hiện quyết định hoặc bản án của Toà án nhân dân, quyết định thi hành án của cơ quan thi hành án đã có hiệu lực thi hành hoặc trường hợp đấu giá, giao quyền sử dụng đất, tài sản gắn liền với đất theo yêu cầu của Toà án, cơ quan thi hành án mà không thu hồi được Giấy chứng nhận đã cấp.",
+          "code": "H52-KQ000179",
+          "attachments": []
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "ASSIGNED_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": false,
+  "type": "SPECIFIC",
+  "isWard": false,
+  "isProvince": true,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": true,
+  "isSharedService": true,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "01a241cd-e9a1-7208-a314-1cf279fcb06e"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "019d2bb3-5d7e-72d1-afea-45ea9b37796c",
+    "019d2bb3-5d7f-719e-b474-5b26d5617eae",
+    "019f5e7c-a767-7358-99f5-82ca0ea21583",
+    "019fb0eb-7629-732a-ae85-4507d8b9cbc8",
+    "01a08ac2-2345-715f-aeb7-0fa77d09e513",
+    "01a08ac6-c63a-74bd-81ef-a293f1bed433",
+    "01a08ac7-9f69-714f-b73a-7159f239f942",
+    "01a08ac8-be3c-71ad-9995-7ca9081fabfc",
+    "01a08ac9-e89b-7591-bb03-d553234b1d79",
+    "01a1e70a-adbf-7316-ba78-b35dbb5bbeac",
+    "01a230dd-e100-77ac-9eb7-999f9ba1c215",
+    "01a235d5-cc61-7208-9703-c7a32e874c7f",
+    "01a235db-74d4-7436-b708-c6a881e7473b"
+  ],
+  "resultIds": [
+    "01a23616-8ff1-7119-ac55-3263288bd278"
+  ],
+  "subjectTypeIds": [
+    "019b698a-6087-75ab-84ce-69f9a05c4feb",
+    "019b698b-07d7-7768-b827-9fcf3b2cbfec"
+  ],
+  "departmentExecutingIds": [
+    "019d2be3-6a88-732b-8b23-f2ba81e2492c"
+  ],
+  "departmentAuthorityIds": [
+    "019d2be3-6a86-70a8-a0ae-6eb1f5ec76fd",
+    "019d2be3-6a88-732b-8b23-f2ba81e2492c"
+  ],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "01a241cd-e9a1-7208-a314-1cf279fcb06e",
+      "name": "Đất đai",
+      "code": "H52-KQ000404"
+    }
+  ],
+  "category": {
+    "id": "01a241cd-e9a1-7208-a314-1cf279fcb06e",
+    "name": "Đất đai",
+    "code": "H52-KQ000404"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [
+    {
+      "id": "019d2be3-6a88-732b-8b23-f2ba81e2492c",
+      "name": "Sở Nông nghiệp và Môi trường tỉnh Sơn La",
+      "code": "H52.21"
+    }
+  ],
+  "departmentsAuthority": [
+    {
+      "id": "019d2be3-6a88-732b-8b23-f2ba81e2492c",
+      "name": "Sở Nông nghiệp và Môi trường tỉnh Sơn La",
+      "code": "H52.21"
+    },
+    {
+      "id": "019d2be3-6a86-70a8-a0ae-6eb1f5ec76fd",
+      "name": "Văn phòng Đăng ký đất đai",
+      "code": "H24.60.4"
+    }
+  ],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [],
+  "unitGroupAuthorityIds": [],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [],
+  "unitGroupsAuthority": [],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "01a08ac2-2345-715f-aeb7-0fa77d09e513",
+      "name": "Quy định một số cơ chế, chính sách tháo gỡ khó khăn, vướng mắc trong tổ chức thi hành Luật Đất đai",
+      "code": "Nghị quyết số 254/2025/QH15"
+    },
+    {
+      "id": "01a08ac9-e89b-7591-bb03-d553234b1d79",
+      "name": "- Quyết định số 2418/QĐ-BTNMT ngày 28/6/2025 của Bộ trưởng Bộ\nNông nghiệp và Môi trường về việc đính chính Nghị định số 151/2025/NĐ-CP",
+      "code": "Quyết định số 2418/QĐ-BTNMT"
+    },
+    {
+      "id": "019d2bb3-5d7f-719e-b474-5b26d5617eae",
+      "name": "quy định phân quyền, phân cấp trong lĩnh vực nông nghiệp và môi trường",
+      "code": "Nghị định số 136/2025/NĐ-CP"
+    },
+    {
+      "id": "01a08ac8-be3c-71ad-9995-7ca9081fabfc",
+      "name": "Quy định chi tiết và hướng dẫn một số điều của Nghị quyết số 254/2025/QH15 của Quốc hội quy định một số cơ chế, chính sách tháo gỡ khó khăn, vướng mắc trong tổ chức thi hành Luật Đất đai",
+      "code": "Nghị định số 49/2026/NĐ-CP"
+    },
+    {
+      "id": "01a230dd-e100-77ac-9eb7-999f9ba1c215",
+      "name": "Quy định mức thu, miễn, giảm, thu, nộp, quản lý và sử dụng các khoản phí, lệ phí thuộc thẩm quyền quyết định của Hội đồng nhân dân tỉnh",
+      "code": "155/2025/NQ-HĐND"
+    },
+    {
+      "id": "01a235d5-cc61-7208-9703-c7a32e874c7f",
+      "name": "Quyết định số 27/2026/QĐ-UBND ngày 30/6/2026 về phân cấp, uỷ quyền thực hiện một số nhiệm vụ thuộc thẩm quyền của Ủy ban nhân dân tỉnh trong lĩnh vực quản lý đất đai trên địa bàn tỉnh Sơn La;",
+      "code": "27/2026/QĐ-UBND"
+    },
+    {
+      "id": "01a235db-74d4-7436-b708-c6a881e7473b",
+      "name": "Quyết định số 75/2026/QĐ-UBND ngày 22/10/2026 của UBND tỉnh Sơn La Ban hành Quy định về trình tự, thủ tục hành chính về đất đai và quy trình luân chuyển hồ sơ xác định nghĩa vụ tài chính về đất đai áp dụng trên địa bàn tỉnh Sơn La;\t",
+      "code": "75/2026/QĐ-UBND"
+    },
+    {
+      "id": "01a08ac7-9f69-714f-b73a-7159f239f942",
+      "name": "Sửa đổi, bổ sung một số điều của các nghị định quy định chi tiết thi hành Luật Đất đai",
+      "code": "Nghị định số 226/2025/NĐ-CP"
+    },
+    {
+      "id": "01a1e70a-adbf-7316-ba78-b35dbb5bbeac",
+      "name": "Luật Đất đai số 31/2024/QH15 ngày 18/01/2024 được sửa đổi bổ sung một số điều bởi Luật số 43/2024/QH15, Luật số 47/2024/QH15 và Luật số 58/2024/QH15 của Quốc hội",
+      "code": "Luật Đất đai số 31/2024/QH15"
+    },
+    {
+      "id": "019d2bb3-5d7e-72d1-afea-45ea9b37796c",
+      "name": "Quy định phân định thẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực quản lý nhà nước của Bộ Nông nghiệp và Môi trường",
+      "code": "Nghị định số 131/2025/NĐ-CP"
+    },
+    {
+      "id": "019f5e7c-a767-7358-99f5-82ca0ea21583",
+      "name": "Luật Lâm nghiệp số 16/2017/QH14 ngày 15/11/2017 được sửa đổi, bổ sung một số điều bởi Luật số 16/2023/QH15",
+      "code": "16/2017/QH14 "
+    },
+    {
+      "id": "019fb0eb-7629-732a-ae85-4507d8b9cbc8",
+      "name": "Nghị định số 102/2024/NĐ-CP ngày 30/7/2024 của Chính phủ quy định chi tiết thi hành một số điều của Luật Đất đai",
+      "code": "102/2024/NĐ-CP "
+    },
+    {
+      "id": "01a08ac6-c63a-74bd-81ef-a293f1bed433",
+      "name": "Quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp, phân quyền, phân cấp trong lĩnh vực đất đai",
+      "code": "Nghị định số 151/2025/NĐ-CP"
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a23616-8ff1-7119-ac55-3263288bd278",
+      "name": "Giấy chứng nhận",
+      "code": "KQ.H32.1117013"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698a-6087-75ab-84ce-69f9a05c4feb",
+      "name": "Công dân Việt Nam",
+      "code": "ĐT1"
+    },
+    {
+      "id": "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+      "name": "Doanh nghiệp",
+      "code": "ĐT2"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a88-732b-8b23-90f0216d78e2",
+  "departmentPromulgateCode": "H52",
+  "departmentPromulgateName": "UBND tỉnh Sơn La",
+  "cases": [
+    {
+      "id": "01a25e03-d654-73f7-a403-d271345f29a5",
+      "name": "Xác nhận tiếp tục sử dụng đất nông nghiệp",
+      "code": "1.117227.01",
+      "processingDay": {
+        "qty": 17,
+        "type": "WORKING_DAY"
+      },
+      "profileComponents": []
+    }
+  ],
+  "fees": [],
+  "createdAt": 1796573871364,
+  "updatedAt": 1796573871364,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "Sở Nông nghiệp và Môi trường tỉnh Sơn La",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "Bộ phận tiếp nhận và trả kết quả của Sở nông nghiệp và môi trường tại Trung tâm PVHCC tỉnh",
+  "delegatedAgencies": "Sở Nông nghiệp và Môi trường tỉnh Sơn La, Văn phòng Đăng ký đất đai",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "Người sử dụng đất nông nghiệp đã được cấp Giấy chứng nhận nhưng hết\nthời hạn trên Giấy chứng nhận đã cấp.",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a2358b-f688-714b-a456-0ee66842ef3d",
+    "proposalNumber": "3010/QĐ-UBND",
+    "decisionDate": 1796230800000,
+    "decisionNumber": null,
+    "publicationDate": 1796573870999,
+    "issuingAgency": {
+      "id": "019d2be3-6a88-732b-8b23-90f0216d78e2",
+      "name": "UBND tỉnh Sơn La"
+    },
+    "proposalType": "SPECIFIC"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": true,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_SUBMISSION_PLACE",
+        "AT_HOME",
+        "ONLINE"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "id": "01a2352f-1323-72a7-a328-4fd5bf46a1cf",
+  "code": "1.117172",
+  "codeNotation": "1.117172",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "- Trường hợp có yêu cầu điều chỉnh nội dung nghiên cứu, nghiên cứu sinh gửi 01 bộ hồ sơ (nộp trực tiếp, qua dịch vụ bưu chính hoặc nộp trực tuyến) để được xem xét.\n- Trong vòng 10 ngày làm việc kể từ ngày nhận được hồ sơ hợp lệ, Sở Khoa học và Công nghệ xem xét hồ sơ về khả năng đáp ứng điều kiện, tiêu chuẩn quy định tại khoản 3 Điều 11 Nghị quyết số 57/2026/NQ-HĐND.\n- Trường hợp cần thiết, Sở Khoa học và Công nghệ thành lập hội đồng tư vấn hoặc xin ý kiến chuyên gia tư vấn, tổ chức tư vấn độc lập để đánh giá hồ sơ trong vòng 10 ngày làm việc kể từ ngày nhận được hồ sơ hợp lệ. Trong vòng 10 ngày làm việc kể từ ngày nhận được kết quả đánh giá, Sở thông báo kết quả cho nghiên cứu sinh, cơ sở đào tạo.\nLưu ý: Hồ sơ, tài liệu có nội dung chứa bí mật nhà nước không thực hiện thông qua phương thức trực tuyến."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 20,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "- 10 ngày làm việc kể từ ngày nhận được hồ sơ hợp lệ. \n- Trường hợp cần thành lập hội đồng tư vấn hoặc xin ý kiến chuyên gia tư vấn, tổ chức tư vấn độc lập: đánh giá trong vòng 10 ngày làm việc kể từ ngày nhận được hồ sơ hợp lệ; thông báo kết quả trong vòng 10 ngày làm việc kể từ ngày nhận được kết quả đánh giá.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "",
+          "attachment": null,
+          "description": ""
+        }
+      ]
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 20,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "- 10 ngày làm việc kể từ ngày nhận được hồ sơ hợp lệ. \n- Trường hợp cần thành lập hội đồng tư vấn hoặc xin ý kiến chuyên gia tư vấn, tổ chức tư vấn độc lập: đánh giá trong vòng 10 ngày làm việc kể từ ngày nhận được hồ sơ hợp lệ; thông báo kết quả trong vòng 10 ngày làm việc kể từ ngày nhận được kết quả đánh giá.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "",
+          "attachment": null,
+          "description": ""
+        }
+      ]
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 20,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "- 10 ngày làm việc kể từ ngày nhận được hồ sơ hợp lệ. \n- Trường hợp cần thành lập hội đồng tư vấn hoặc xin ý kiến chuyên gia tư vấn, tổ chức tư vấn độc lập: đánh giá trong vòng 10 ngày làm việc kể từ ngày nhận được hồ sơ hợp lệ; thông báo kết quả trong vòng 10 ngày làm việc kể từ ngày nhận được kết quả đánh giá.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "",
+          "attachment": null,
+          "description": ""
+        }
+      ]
+    }
+  ],
+  "description": "- Nội dung nghiên cứu sau điều chỉnh đáp ứng điều kiện, tiêu chuẩn quy định tại khoản 3 Điều 11 Nghị quyết số 57/2026/NQ-HĐND ngày 15/6/2026 của Hội đồng nhân dân thành phố Hà Nội quy định một số chính sách phát triển nguồn nhân lực chất lượng cao của thành phố Hà Nội (khoản 3 Điều 23).",
+  "name": "Thủ tục điều chỉnh nội dung nghiên cứu của nghiên cứu sinh được hỗ trợ",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a23479-a0f8-7660-850b-911d8848709e",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Đơn đề nghị điều chỉnh nội dung nghiên cứu.",
+          "code": "NCS01122026.2.1",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a23479-fb49-72cd-a526-70159701fb2b",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Thuyết minh nội dung nghiên cứu phục vụ giải quyết bài toán lớn của Thành phố sau khi điều chỉnh.",
+          "code": "NCS01122026.2.2",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a2347b-95c6-732f-80fa-baa6ed01c42f",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Các tài liệu liên quan khác (nếu có).",
+          "code": "NCS01122026.2.3",
+          "attachments": []
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "ASSIGNED_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": false,
+  "type": "SPECIFIC",
+  "isWard": false,
+  "isProvince": true,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": true,
+  "isSharedService": false,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "019d2bbb-69ee-7079-a6b2-14f00d4f0a62"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "01a2352a-be02-7268-a914-d441535bc60d",
+    "01a2352b-5ff9-775b-b2c6-46501196dc39"
+  ],
+  "resultIds": [
+    "01a2352e-5554-76df-b9ca-6549c0e7323e"
+  ],
+  "subjectTypeIds": [
+    "019b698a-6087-75ab-84ce-69f9a05c4feb"
+  ],
+  "departmentExecutingIds": [],
+  "departmentAuthorityIds": [],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "019d2bbb-69ee-7079-a6b2-14f00d4f0a62",
+      "name": "Hoạt động khoa học và công nghệ",
+      "code": "G06-KC02"
+    }
+  ],
+  "category": {
+    "id": "019d2bbb-69ee-7079-a6b2-14f00d4f0a62",
+    "name": "Hoạt động khoa học và công nghệ",
+    "code": "G06-KC02"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [],
+  "departmentsAuthority": [],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [
+    "019d951d-8d60-76f9-ba48-27dcc889b494"
+  ],
+  "unitGroupAuthorityIds": [
+    "019d951d-8d60-76f9-ba48-27dcc889b494"
+  ],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [
+    {
+      "id": "019d951d-8d60-76f9-ba48-27dcc889b494",
+      "name": "Sở Khoa học và Công nghệ"
+    }
+  ],
+  "unitGroupsAuthority": [
+    {
+      "id": "019d951d-8d60-76f9-ba48-27dcc889b494",
+      "name": "Sở Khoa học và Công nghệ"
+    }
+  ],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "01a2352a-be02-7268-a914-d441535bc60d",
+      "name": "- Nghị quyết số 57/2026/NQ-HĐND ngày 15/6/2026 của Hội đồng nhân dân thành phố Hà Nội quy định một số chính sách phát triển nguồn nhân lực chất lượng cao của thành phố Hà Nội;",
+      "code": "57/2026/NQ-HĐND "
+    },
+    {
+      "id": "01a2352b-5ff9-775b-b2c6-46501196dc39",
+      "name": "Quyết định số 145/2026/QĐ-UBND ngày 17/10/2026 của Ủy ban nhân dân thành phố Hà Nội quy định quản lý hoạt động hỗ trợ đào tạo nghiên cứu sinh phục vụ giải quyết bài toán lớn của Thành phố.",
+      "code": "145/2026/QĐ-UBND "
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a2352e-5554-76df-b9ca-6549c0e7323e",
+      "name": "Văn bản thông báo kết quả xem xét đề nghị điều chỉnh nội dung nghiên cứu (chấp thuận hoặc không chấp thuận, nêu rõ lý do) gửi nghiên cứu sinh, cơ sở đào tạo.",
+      "code": "VBTBNCS0112"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698a-6087-75ab-84ce-69f9a05c4feb",
+      "name": "Công dân Việt Nam",
+      "code": "ĐT1"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a86-70a8-a0af-76e986804225",
+  "departmentPromulgateCode": "H26",
+  "departmentPromulgateName": "UBND Thành phố Hà Nội",
+  "cases": [],
+  "fees": [],
+  "createdAt": 1796264264728,
+  "updatedAt": 1796264264728,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "",
+  "delegatedAgencies": "",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "- Nội dung nghiên cứu sau điều chỉnh đáp ứng điều kiện, tiêu chuẩn quy định tại khoản 3 Điều 11 Nghị quyết số 57/2026/NQ-HĐND ngày 15/6/2026 của Hội đồng nhân dân thành phố Hà Nội quy định một số chính sách phát triển nguồn nhân lực chất lượng cao của thành phố Hà Nội (khoản 3 Điều 23).",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a234c9-7b2a-7682-9a5b-ecff7d112e90",
+    "proposalNumber": "1370/QĐ-TTPVHCC",
+    "decisionDate": 1796058000000,
+    "decisionNumber": null,
+    "publicationDate": 1796264264643,
+    "issuingAgency": {
+      "id": "019d2be3-6a86-70a8-a0af-76e986804225",
+      "name": "UBND Thành phố Hà Nội"
+    },
+    "proposalType": "SPECIFIC"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": true,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    }
+  ]
+}

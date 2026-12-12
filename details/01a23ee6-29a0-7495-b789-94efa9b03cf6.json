@@ -1,0 +1,459 @@
+{
+  "id": "01a23ee6-29a0-7495-b789-94efa9b03cf6",
+  "code": "1.117206",
+  "codeNotation": "1.117206",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "Bước 1: Người đề nghị nộp hồ sơ đến Trung tâm Phục vụ hành chính công cấp xã. Khi nộp hồ sơ, người nộp hồ sơ được lựa chọn nộp bản sao giấy tờ và xuất trình bản chính để cán bộ tiếp nhận hồ sơ kiểm tra, đối chiếu hoặc nộp bản chính giấy tờ hoặc nộp bản sao giấy tờ đã có công chứng hoặc chứng thực theo quy định của pháp luật về công chứng, chứng thực. Trường hợp nộp hồ sơ theo hình thức trực tuyến thì hồ sơ nộp phải được số hóa từ bản chính hoặc bản sao giấy tờ đã được công chứng, chứng thực. Bộ phận tiếp nhận và trả kết quả tại Trung tâm phục vụ hành chính công kiểm tra tính đầy đủ, hợp lệ của hồ sơ và chuyển hồ sơ đến Cơ quan có chức năng quản lý đất đai cấp xã."
+    },
+    {
+      "name": "",
+      "description": "Bước 2: Cơ quan có chức năng quản lý đất đai cấp xã tổ chức thẩm định hồ sơ, kiểm tra thực địa (nếu cần thiết). Trong quá trình thẩm định, trường hợp hồ sơ không đáp ứng các điều kiện thì làm văn bản trả lại hồ sơ đồng thời hướng dẫn người nộp hồ sơ làm lại hồ sơ hoặc bổ sung hồ sơ. Hoàn thiện hồ sơ trình Chủ tịch Ủy ban nhân dân cấp xã."
+    },
+    {
+      "name": "",
+      "description": "Bước 3: Chủ tịch Ủy ban nhân dân cấp xã xem xét chấp thuận hoặc không chấp thuận phương án sử dụng đất kết hợp; gửi cơ quan tiếp nhận hồ sơ để trả cho người có yêu cầu; trường hợp không chấp thuận thì có văn bản trả lời và nêu rõ lý do."
+    },
+    {
+      "name": "",
+      "description": "Bước 4: Cơ quan có chức năng quản lý đất đai cấp xã chuyển kết quả cho Trung tâm hành chính công để trả kết quả cho người sử dụng đất."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 10,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Thời gian thẩm định, phê duyệt phương án sử dụng đất kết hợp không quá 10 ngày làm việc; trường hợp đất kết hợp phát sinh nghĩa vụ tài chính thì tăng thêm 03 ngày làm việc. Thời gian gia hạn phương án sử dụng đất kết hợp không quá 07 ngày làm việc.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "Nghị quyết số 155/2025/NQ-HĐND ngày 29/12/2025 của HĐND tỉnh Sơn La quy định mức thu, miễn, giảm, thu, nộp, quản lý và sử dụng các khoản phí, lệ phí thuộc thẩm quyền quyết định của Hội đồng nhân dân tỉnh.",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 10,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Thời gian thẩm định, phê duyệt phương án sử dụng đất kết hợp không quá 10 ngày làm việc; trường hợp đất kết hợp phát sinh nghĩa vụ tài chính thì tăng thêm 03 ngày làm việc. Thời gian gia hạn phương án sử dụng đất kết hợp không quá 07 ngày làm việc.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "Nghị quyết số 155/2025/NQ-HĐND ngày 29/12/2025 của HĐND tỉnh Sơn La quy định mức thu, miễn, giảm, thu, nộp, quản lý và sử dụng các khoản phí, lệ phí thuộc thẩm quyền quyết định của Hội đồng nhân dân tỉnh.",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 10,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Thời gian thẩm định, phê duyệt phương án sử dụng đất kết hợp không quá 10 ngày làm việc; trường hợp đất kết hợp phát sinh nghĩa vụ tài chính thì tăng thêm 03 ngày làm việc. Thời gian gia hạn phương án sử dụng đất kết hợp không quá 07 ngày làm việc.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "Nghị quyết số 155/2025/NQ-HĐND ngày 29/12/2025 của HĐND tỉnh Sơn La quy định mức thu, miễn, giảm, thu, nộp, quản lý và sử dụng các khoản phí, lệ phí thuộc thẩm quyền quyết định của Hội đồng nhân dân tỉnh.",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 20,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Đối với các xã thuộc khu vực III theo Quyết định của UBND tỉnh về phê duyệt danh sách thôn vùng đồng bào dân tộc thiểu số và miền núi, thôn đặc biệt khó khăn; xã vùng đồng bào dân tộc thiểu số và miền núi, xã khu vực I, II, III giai đoạn 2026-2030 trên địa bàn tỉnh Sơn La thì thời gian thực hiện được tăng thêm không quá 10 ngày làm việc (thời gian thẩm định, phê duyệt không quá 10 ngày làm việc cộng thêm không quá 10 ngày làm việc; trường hợp phát sinh nghĩa vụ tài chính tăng thêm 03 ngày làm việc).",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "Nghị quyết số 155/2025/NQ-HĐND ngày 29/12/2025 của HĐND tỉnh Sơn La quy định mức thu, miễn, giảm, thu, nộp, quản lý và sử dụng các khoản phí, lệ phí thuộc thẩm quyền quyết định của Hội đồng nhân dân tỉnh.",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 20,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Đối với các xã thuộc khu vực III theo Quyết định của UBND tỉnh về phê duyệt danh sách thôn vùng đồng bào dân tộc thiểu số và miền núi, thôn đặc biệt khó khăn; xã vùng đồng bào dân tộc thiểu số và miền núi, xã khu vực I, II, III giai đoạn 2026-2030 trên địa bàn tỉnh Sơn La thì thời gian thực hiện được tăng thêm không quá 10 ngày làm việc (thời gian thẩm định, phê duyệt không quá 10 ngày làm việc cộng thêm không quá 10 ngày làm việc; trường hợp phát sinh nghĩa vụ tài chính tăng thêm 03 ngày làm việc).",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "Nghị quyết số 155/2025/NQ-HĐND ngày 29/12/2025 của HĐND tỉnh Sơn La quy định mức thu, miễn, giảm, thu, nộp, quản lý và sử dụng các khoản phí, lệ phí thuộc thẩm quyền quyết định của Hội đồng nhân dân tỉnh.",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 20,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Đối với các xã thuộc khu vực III theo Quyết định của UBND tỉnh về phê duyệt danh sách thôn vùng đồng bào dân tộc thiểu số và miền núi, thôn đặc biệt khó khăn; xã vùng đồng bào dân tộc thiểu số và miền núi, xã khu vực I, II, III giai đoạn 2026-2030 trên địa bàn tỉnh Sơn La thì thời gian thực hiện được tăng thêm không quá 10 ngày làm việc (thời gian thẩm định, phê duyệt không quá 10 ngày làm việc cộng thêm không quá 10 ngày làm việc; trường hợp phát sinh nghĩa vụ tài chính tăng thêm 03 ngày làm việc).",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "Nghị quyết số 155/2025/NQ-HĐND ngày 29/12/2025 của HĐND tỉnh Sơn La quy định mức thu, miễn, giảm, thu, nộp, quản lý và sử dụng các khoản phí, lệ phí thuộc thẩm quyền quyết định của Hội đồng nhân dân tỉnh.",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    }
+  ],
+  "description": "a) Điều kiện về các loại đất được sử dụng kết hợp đa mục đích: - Đất nông nghiệp được sử dụng kết hợp với mục đích thương mại, dịch vụ, chăn nuôi, trồng cây dược liệu. - Đất sử dụng vào mục đích công cộng được kết hợp với mục đích thương mại, dịch vụ. - Đất xây dựng công trình sự nghiệp được sử dụng kết hợp với mục đích thương mại, dịch vụ. - Đất ở được sử dụng kết hợp với mục đích nông nghiệp, thương mại, dịch vụ, công trình sự nghiệp có mục đích kinh doanh. - Đất có mặt nước là ao, hồ, đầm; đất có mặt nước chuyên dùng và đất sông ngòi, kênh, rạch, suối được sử dụng kết hợp đa mục đích. - Đất tôn giáo, đất tín ngưỡng được sử dụng kết hợp với mục đích thương mại, dịch vụ. - Đất thuộc nhóm đất nông nghiệp, đất thuộc nhóm đất phi nông nghiệp được sử dụng kết hợp mục đích nông nghiệp, xây dựng công trình hạ tầng bưu chính, viễn thông, công nghệ, thông tin, quảng cáo ngoài trời, điện mặt trời. b) Yêu cầu về việc sử dụng đất kết hợp đa mục đích: - Không làm thay đổi loại đất theo phân loại đất quy định và đã được xác định loại đất tại giấy tờ về quyền sử dụng đất theo quy định. - Không làm mất đi điều kiện cần thiết để trở lại sử dụng đất vào mục đích chính. - Không ảnh hưởng đến quốc phòng, an ninh. - Hạn chế ảnh hưởng đến bảo tồn hệ sinh thái tự nhiên, đa dạng sinh học, cảnh quan môi trường. - Không làm ảnh hưởng đến việc sử dụng đất của các thửa đất liền kề. - Thực hiện đầy đủ nghĩa vụ tài chính theo quy định. - Tuân thủ pháp luật có liên quan. c) Yêu cầu về phạm vi sử dụng đất kết hợp đa mục đích: - Sử dụng đất vào mục đích kết hợp không thuộc trường hợp chuyển mục đích sử dụng đất. - Diện tích đất sử dụng vào mục đích kết hợp không quá 50% diện tích đất sử dụng vào mục đích chính. Điều kiện này không áp dụng đối với đất ở sử dụng kết hợp đa mục đích, các loại đất kết hợp mục đích hoạt động khoáng sản. - Công trình xây dựng trên đất nông nghiệp để sử dụng đất kết hợp đa mục đích phải có quy mô, tính chất phù hợp, dễ dàng tháo dỡ. Diện tích đất xây dựng công trình để sử dụng vào mục đích kết hợp trên đất trồng lúa, đất lâm nghiệp thực hiện theo quy định của Nghị định quy định chi tiết về đất trồng lúa và pháp luật về lâm nghiệp. Đất có mặt nước không được san lấp làm thay đổi dòng chảy, diện tích bề mặt nước, chiều sâu tầng nước. - Việc xây dựng, cải tạo công trình để sử dụng vào mục đích kết hợp phải phù hợp với quy định của pháp luật về xây dựng hoặc quy định của pháp luật khác có liên quan. - Thời gian sử dụng đất vào mục đích kết hợp không vượt quá thời hạn sử dụng đất còn lại của mục đích chính. d) Điều kiện đối với đơn vị sự nghiệp công lập: Đơn vị sự nghiệp công lập sử dụng đất xây dựng công trình sự nghiệp kết hợp với thương mại, dịch vụ thì phải chuyển sang thuê đất trả tiền thuê đất hằng năm đối với phần diện tích kết hợp đó.",
+  "name": "Sử dụng đất kết hợp đa mục đích, gia hạn phương án sử dụng đất kết hợp đa mục đích (cấp xã)",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "Hồ sơ đề nghị phê duyệt phương án sử dụng đất kết hợp đa mục đích",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a239c3-850c-7185-a230-d382dd84a021",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Mẫu số 24. Đơn đề nghị sử dụng đất kết hợp đa mục đích",
+          "code": "H52-KQ000154",
+          "attachments": [
+            {
+              "id": "01a239c3-7b28-71be-9736-fc17359af649",
+              "fileName": "Mẫu số 24. Đơn đề nghị sử dụng đất kết hợp đa mục đích.pdf",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a239c3-7b28-71be-9736-fc17359af649/Mẫu số 24. Đơn đề nghị sử dụng đất kết hợp đa mục đích.pdf"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a239c4-cd58-746a-909c-aee2dfb56e81",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Phương án sử dụng đất kết hợp.",
+          "code": "H52-KQ000155",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a239ca-ba4c-75b8-b0b4-d9ff43a75bbf",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Trường hợp sử dụng đất kết hợp phát sinh nghĩa vụ nộp tiền thuê đất (theo khoản 5 Điều 99 Nghị định 102/2024/NĐ-CP) hoặc thuộc đối tượng chưa ký hợp đồng thuê đất cho phần diện tích kết hợp: Mẫu số 01/TMĐ; Mẫu số 02/TK-SDDPNN (nếu diện tích kết hợp chuyển sang mục đích thương mại, dịch vụ, phi nông nghiệp) kèm theo Thông tư 89/2026/TT-BTC ngày 30/6/2026 của Bộ trưởng Bộ Tài chính",
+          "code": "H52-KQ000157",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a239c6-724c-727f-9c40-55ad6d25a950",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Giấy chứng nhận đã cấp hoặc một trong các loại giấy tờ về quyền sử dụng đất theo quy định của pháp luật (nếu có).",
+          "code": "H52-KQ000156",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "name": "Hồ sơ gia hạn phương án sử dụng đất kết hợp đa mục đích",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a239cc-bbb7-745a-b00a-5454733274fc",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Văn bản đề nghị gia hạn phương án sử dụng đất kết hợp",
+          "code": "H52-KQ000158",
+          "attachments": []
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "ASSIGNED_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": false,
+  "type": "SPECIFIC",
+  "isWard": true,
+  "isProvince": false,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": true,
+  "isSharedService": true,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "01a241cd-e9a1-7208-a314-1cf279fcb06e"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "019d2bb3-5d7e-72d1-afea-45ea9b37796c",
+    "019d2bb3-5d7f-719e-b474-5b26d5617eae",
+    "019f5e7c-a767-7358-99f5-82ca0ea21583",
+    "019fb0eb-7629-732a-ae85-4507d8b9cbc8",
+    "01a08ac2-2345-715f-aeb7-0fa77d09e513",
+    "01a08ac6-c63a-74bd-81ef-a293f1bed433",
+    "01a08ac8-be3c-71ad-9995-7ca9081fabfc",
+    "01a08ac9-e89b-7591-bb03-d553234b1d79",
+    "01a0d26b-97c7-75ea-92ea-4a6239f0625b",
+    "01a1e70a-adbf-7316-ba78-b35dbb5bbeac",
+    "01a235d5-cc61-7208-9703-c7a32e874c7f",
+    "01a235db-74d4-7436-b708-c6a881e7473b"
+  ],
+  "resultIds": [
+    "01a239de-eeee-73ea-9a69-8d0c0b57e782",
+    "01a239e0-60ad-714a-b572-cb8ec3aa7b56",
+    "01a239e1-7596-71b9-8525-c885e5965aad",
+    "01a239e2-108a-72dd-a1d0-2ad29cb752e0"
+  ],
+  "subjectTypeIds": [
+    "019b698a-6087-75ab-84ce-69f9a05c4feb",
+    "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+    "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+    "019b6990-6a92-7166-a335-f87bf9f53428",
+    "019b6991-aa01-772c-8759-c76bb73c83cc"
+  ],
+  "departmentExecutingIds": [],
+  "departmentAuthorityIds": [
+    "019d2be3-6a90-761e-acd7-834542e7ef44"
+  ],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "01a241cd-e9a1-7208-a314-1cf279fcb06e",
+      "name": "Đất đai",
+      "code": "H52-KQ000404"
+    }
+  ],
+  "category": {
+    "id": "01a241cd-e9a1-7208-a314-1cf279fcb06e",
+    "name": "Đất đai",
+    "code": "H52-KQ000404"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [],
+  "departmentsAuthority": [
+    {
+      "id": "019d2be3-6a90-761e-acd7-834542e7ef44",
+      "name": "Chủ tịch UBND cấp xã",
+      "code": "CTUBNDXA"
+    }
+  ],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [
+    "019d9015-9d25-73eb-a102-a33e4fe610da"
+  ],
+  "unitGroupAuthorityIds": [],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [
+    {
+      "id": "019d9015-9d25-73eb-a102-a33e4fe610da",
+      "name": "Ủy ban nhân dân cấp xã"
+    }
+  ],
+  "unitGroupsAuthority": [],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "019d2bb3-5d7f-719e-b474-5b26d5617eae",
+      "name": "quy định phân quyền, phân cấp trong lĩnh vực nông nghiệp và môi trường",
+      "code": "Nghị định số 136/2025/NĐ-CP"
+    },
+    {
+      "id": "01a08ac9-e89b-7591-bb03-d553234b1d79",
+      "name": "- Quyết định số 2418/QĐ-BTNMT ngày 28/6/2025 của Bộ trưởng Bộ\nNông nghiệp và Môi trường về việc đính chính Nghị định số 151/2025/NĐ-CP",
+      "code": "Quyết định số 2418/QĐ-BTNMT"
+    },
+    {
+      "id": "01a235d5-cc61-7208-9703-c7a32e874c7f",
+      "name": "Quyết định số 27/2026/QĐ-UBND ngày 30/6/2026 về phân cấp, uỷ quyền thực hiện một số nhiệm vụ thuộc thẩm quyền của Ủy ban nhân dân tỉnh trong lĩnh vực quản lý đất đai trên địa bàn tỉnh Sơn La;",
+      "code": "27/2026/QĐ-UBND"
+    },
+    {
+      "id": "01a235db-74d4-7436-b708-c6a881e7473b",
+      "name": "Quyết định số 75/2026/QĐ-UBND ngày 22/10/2026 của UBND tỉnh Sơn La Ban hành Quy định về trình tự, thủ tục hành chính về đất đai và quy trình luân chuyển hồ sơ xác định nghĩa vụ tài chính về đất đai áp dụng trên địa bàn tỉnh Sơn La;\t",
+      "code": "75/2026/QĐ-UBND"
+    },
+    {
+      "id": "01a08ac8-be3c-71ad-9995-7ca9081fabfc",
+      "name": "Quy định chi tiết và hướng dẫn một số điều của Nghị quyết số 254/2025/QH15 của Quốc hội quy định một số cơ chế, chính sách tháo gỡ khó khăn, vướng mắc trong tổ chức thi hành Luật Đất đai",
+      "code": "Nghị định số 49/2026/NĐ-CP"
+    },
+    {
+      "id": "01a0d26b-97c7-75ea-92ea-4a6239f0625b",
+      "name": "sửa đổi, bổ sung một số điều của các nghị định quy định chi tiết thi hành Luật Đất đai.",
+      "code": "226/2025/NĐ-CP "
+    },
+    {
+      "id": "019d2bb3-5d7e-72d1-afea-45ea9b37796c",
+      "name": "Quy định phân định thẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực quản lý nhà nước của Bộ Nông nghiệp và Môi trường",
+      "code": "Nghị định số 131/2025/NĐ-CP"
+    },
+    {
+      "id": "019f5e7c-a767-7358-99f5-82ca0ea21583",
+      "name": "Luật Lâm nghiệp số 16/2017/QH14 ngày 15/11/2017 được sửa đổi, bổ sung một số điều bởi Luật số 16/2023/QH15",
+      "code": "16/2017/QH14 "
+    },
+    {
+      "id": "019fb0eb-7629-732a-ae85-4507d8b9cbc8",
+      "name": "Nghị định số 102/2024/NĐ-CP ngày 30/7/2024 của Chính phủ quy định chi tiết thi hành một số điều của Luật Đất đai",
+      "code": "102/2024/NĐ-CP "
+    },
+    {
+      "id": "01a08ac6-c63a-74bd-81ef-a293f1bed433",
+      "name": "Quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp, phân quyền, phân cấp trong lĩnh vực đất đai",
+      "code": "Nghị định số 151/2025/NĐ-CP"
+    },
+    {
+      "id": "01a1e70a-adbf-7316-ba78-b35dbb5bbeac",
+      "name": "Luật Đất đai số 31/2024/QH15 ngày 18/01/2024 được sửa đổi bổ sung một số điều bởi Luật số 43/2024/QH15, Luật số 47/2024/QH15 và Luật số 58/2024/QH15 của Quốc hội",
+      "code": "Luật Đất đai số 31/2024/QH15"
+    },
+    {
+      "id": "01a08ac2-2345-715f-aeb7-0fa77d09e513",
+      "name": "Quy định một số cơ chế, chính sách tháo gỡ khó khăn, vướng mắc trong tổ chức thi hành Luật Đất đai",
+      "code": "Nghị quyết số 254/2025/QH15"
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a239de-eeee-73ea-9a69-8d0c0b57e782",
+      "name": "Văn bản chấp thuận Phương án sử dụng đất kết hợp đa mục đích",
+      "code": "H52-KQ000159"
+    },
+    {
+      "id": "01a239e0-60ad-714a-b572-cb8ec3aa7b56",
+      "name": "Văn bản không chấp thuận phương án sử dụng đất kết hợp",
+      "code": "H52-KQ000160"
+    },
+    {
+      "id": "01a239e1-7596-71b9-8525-c885e5965aad",
+      "name": "Văn bản chấp thuận gia hạn Phương án sử dụng đất kết hợp đa mục đích",
+      "code": "H52-KQ000161"
+    },
+    {
+      "id": "01a239e2-108a-72dd-a1d0-2ad29cb752e0",
+      "name": "Văn bản không chấp thuận gia hạn Phương án sử dụng đất kết hợp",
+      "code": "H52-KQ000162"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b6991-aa01-772c-8759-c76bb73c83cc",
+      "name": "Doanh nghiệp có vốn đầu tư nước ngoài",
+      "code": "ĐT10"
+    },
+    {
+      "id": "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+      "name": "Tổ chức (không bao gồm doanh nghiệp, HTX)",
+      "code": "ĐT9"
+    },
+    {
+      "id": "019b698a-6087-75ab-84ce-69f9a05c4feb",
+      "name": "Công dân Việt Nam",
+      "code": "ĐT1"
+    },
+    {
+      "id": "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+      "name": "Doanh nghiệp",
+      "code": "ĐT2"
+    },
+    {
+      "id": "019b6990-6a92-7166-a335-f87bf9f53428",
+      "name": "Tổ chức nước ngoài",
+      "code": "ĐT7"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a88-732b-8b23-90f0216d78e2",
+  "departmentPromulgateCode": "H52",
+  "departmentPromulgateName": "UBND tỉnh Sơn La",
+  "cases": [
+    {
+      "id": "01a2636d-233a-748c-a7a1-6143634ff94e",
+      "name": "Sử dụng đất kết hợp đa mục đích, gia hạn phương án sử dụng đất kết hợp đa mục đích (cấp xã)",
+      "code": "1.117206.01",
+      "processingDay": {
+        "qty": 20,
+        "type": "WORKING_DAY"
+      },
+      "profileComponents": []
+    }
+  ],
+  "fees": [],
+  "createdAt": 1796573871338,
+  "updatedAt": 1796573871338,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "Trung tâm Phục vụ hành chính công cấp xã.",
+  "delegatedAgencies": "Chủ tịch UBND cấp xã",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "a) Điều kiện về các loại đất được sử dụng kết hợp đa mục đích: - Đất nông nghiệp được sử dụng kết hợp với mục đích thương mại, dịch vụ, chăn nuôi, trồng cây dược liệu. - Đất sử dụng vào mục đích công cộng được kết hợp với mục đích thương mại, dịch vụ. - Đất xây dựng công trình sự nghiệp được sử dụng kết hợp với mục đích thương mại, dịch vụ. - Đất ở được sử dụng kết hợp với mục đích nông nghiệp, thương mại, dịch vụ, công trình sự nghiệp có mục đích kinh doanh. - Đất có mặt nước là ao, hồ, đầm; đất có mặt nước chuyên dùng và đất sông ngòi, kênh, rạch, suối được sử dụng kết hợp đa mục đích. - Đất tôn giáo, đất tín ngưỡng được sử dụng kết hợp với mục đích thương mại, dịch vụ. - Đất thuộc nhóm đất nông nghiệp, đất thuộc nhóm đất phi nông nghiệp được sử dụng kết hợp mục đích nông nghiệp, xây dựng công trình hạ tầng bưu chính, viễn thông, công nghệ, thông tin, quảng cáo ngoài trời, điện mặt trời. b) Yêu cầu về việc sử dụng đất kết hợp đa mục đích: - Không làm thay đổi loại đất theo phân loại đất quy định và đã được xác định loại đất tại giấy tờ về quyền sử dụng đất theo quy định. - Không làm mất đi điều kiện cần thiết để trở lại sử dụng đất vào mục đích chính. - Không ảnh hưởng đến quốc phòng, an ninh. - Hạn chế ảnh hưởng đến bảo tồn hệ sinh thái tự nhiên, đa dạng sinh học, cảnh quan môi trường. - Không làm ảnh hưởng đến việc sử dụng đất của các thửa đất liền kề. - Thực hiện đầy đủ nghĩa vụ tài chính theo quy định. - Tuân thủ pháp luật có liên quan. c) Yêu cầu về phạm vi sử dụng đất kết hợp đa mục đích: - Sử dụng đất vào mục đích kết hợp không thuộc trường hợp chuyển mục đích sử dụng đất. - Diện tích đất sử dụng vào mục đích kết hợp không quá 50% diện tích đất sử dụng vào mục đích chính. Điều kiện này không áp dụng đối với đất ở sử dụng kết hợp đa mục đích, các loại đất kết hợp mục đích hoạt động khoáng sản. - Công trình xây dựng trên đất nông nghiệp để sử dụng đất kết hợp đa mục đích phải có quy mô, tính chất phù hợp, dễ dàng tháo dỡ. Diện tích đất xây dựng công trình để sử dụng vào mục đích kết hợp trên đất trồng lúa, đất lâm nghiệp thực hiện theo quy định của Nghị định quy định chi tiết về đất trồng lúa và pháp luật về lâm nghiệp. Đất có mặt nước không được san lấp làm thay đổi dòng chảy, diện tích bề mặt nước, chiều sâu tầng nước. - Việc xây dựng, cải tạo công trình để sử dụng vào mục đích kết hợp phải phù hợp với quy định của pháp luật về xây dựng hoặc quy định của pháp luật khác có liên quan. - Thời gian sử dụng đất vào mục đích kết hợp không vượt quá thời hạn sử dụng đất còn lại của mục đích chính. d) Điều kiện đối với đơn vị sự nghiệp công lập: Đơn vị sự nghiệp công lập sử dụng đất xây dựng công trình sự nghiệp kết hợp với thương mại, dịch vụ thì phải chuyển sang thuê đất trả tiền thuê đất hằng năm đối với phần diện tích kết hợp đó.",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a2358b-f688-714b-a456-0ee66842ef3d",
+    "proposalNumber": "3010/QĐ-UBND",
+    "decisionDate": 1796230800000,
+    "decisionNumber": null,
+    "publicationDate": 1796573870999,
+    "issuingAgency": {
+      "id": "019d2be3-6a88-732b-8b23-90f0216d78e2",
+      "name": "UBND tỉnh Sơn La"
+    },
+    "proposalType": "SPECIFIC"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": true,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "ONLINE",
+        "AT_SUBMISSION_PLACE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_SUBMISSION_PLACE",
+        "ONLINE",
+        "AT_HOME"
+      ]
+    }
+  ]
+}

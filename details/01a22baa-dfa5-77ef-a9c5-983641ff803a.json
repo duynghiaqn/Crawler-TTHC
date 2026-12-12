@@ -1,0 +1,269 @@
+{
+  "id": "01a22baa-dfa5-77ef-a9c5-983641ff803a",
+  "code": "1.117241",
+  "codeNotation": "1.117241",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "a) Nộp hồ sơ TTHC: \nChủ đầu tư dự án xây dựng nút giao đấu nối vào đường bộ địa phương đang khai thác gửi 01 bộ hồ sơ đề nghị chấp thuận thiết kế nút giao đấu nối vào đường bộ địa phương đang khai thác theo hình thức trực tiếp hoặc gián tiếp (qua hệ thống bưu điện hoặc qua cổng dịch vụ công trực tuyến) đến cơ quan có thẩm quyền: Sở Xây dựng (đối với đường tỉnh), UBND cấp xã quản lý (đối với đường xã, đường đô thị, đường thôn). \nb) Giải quyết TTHC: \n- Đối với hồ sơ nộp trực tiếp, cơ quan có thẩm quyền thực hiện kiểm tra thành phần hồ sơ, nếu đủ thì tiếp nhận và viết phiếu hẹn trả kết quả, nếu chưa đủ thì hướng dẫn chủ đầu tư hoàn thiện hồ sơ theo quy định.\n- Đối với hồ sơ nộp gián tiếp, trong thời hạn 02 ngày làm việc kể từ ngày nhận được hồ sơ, cơ quan có thẩm quyền kiểm tra thành phần hồ sơ, nếu đủ thì tiếp nhận, nếu chưa đủ thì có văn bản thông báo đến tổ chức, cá nhân để bổ sung, hoàn thiện.\n- Trong thời hạn 07 ngày làm việc kể từ khi nhận đủ hồ sơ theo quy định, cơ quan có thẩm quyền tiến hành xem xét hồ sơ, nếu đủ điều kiện thì có văn bản chấp thuận thiết kế nút giao đấu nối vào đường bộ địa phương đang khai thác theo Mẫu số 08 Phụ lục ban hành kèm theo 56/2025/QĐ-UBND ngày 31/12/2025, trường hợp không chấp thuận thì phải có văn bản trả lời và nêu rõ lý do.\n- Trả kết quả giải quyết thủ tục hành chính cho tổ chức, cá nhân bằng bản giấy và bản điện tử hợp lệ; đồng thời tích hợp trên VneID."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 7,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Trong thời hạn 07 ngày làm việc kể từ khi nhận đủ hồ sơ theo quy định",
+      "fees": []
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 7,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Trong thời hạn 07 ngày làm việc kể từ khi nhận đủ hồ sơ theo quy định",
+      "fees": []
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 7,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Trong thời hạn 07 ngày làm việc kể từ khi nhận đủ hồ sơ theo quy định",
+      "fees": []
+    }
+  ],
+  "description": "Vị trí đấu nối được thiết kế, xây dựng tuân thủ quy chuẩn, tiêu chuẩn kỹ thuật; phù hợp với cấp đường và bảo đảm an toàn giao thông, năng lực thông hành của tuyến đường;",
+  "name": "Chấp thuận thiết kế nút giao đấu nối vào đường bộ địa phương đang khai thác",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a25395-20b1-72ca-9928-d51c89a97966",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Đơn đề nghị theo Mẫu số 07 Phụ lục ban hành kèm theo 56/2025/QĐ-UBND ngày 31/12/2025",
+          "code": "TPHS.H50.1003",
+          "attachments": [
+            {
+              "id": "01a253a9-8a7b-744e-aed0-d5a345494cc9",
+              "fileName": "Mấu số 7_56_2025_QD-UBND_689376.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a253a9-8a7b-744e-aed0-d5a345494cc9/Mấu số 7_56_2025_QD-UBND_689376.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a25395-af27-702c-ac3c-af526c4d5bc8",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Hồ sơ khảo sát, thiết kế bản vẽ thi công nút giao đấu nối vào đường bộ địa phương đang khai thác, bao gồm: thuyết minh thiết kế, bản vẽ thiết kế nút giao đấu nối và bản vẽ hoàn trả kết cấu hạ tầng đường bộ, bản vẽ tổ chức giao thông tại nút giao đấu nối.",
+          "code": "TPHS.H50.1004",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a25398-4935-7553-bfdc-bead83a963fb",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Văn bản giao làm chủ đầu tư nút giao hoặc quyết định phê duyệt, chấp thuận chủ trương đầu tư dự án có hạng mục nút giao đấu nối vào đường bộ địa phương đang khai thác",
+          "code": "TPHS.H50.1005",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "name": "Trường hợp điểm đấu nối chưa có quy hoạch được cơ quan có thẩm quyền duyệt",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a22b96-0ed0-73bc-9adb-30567a4fa622",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": true,
+          "name": "",
+          "code": "",
+          "attachments": []
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "ASSIGNED_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": false,
+  "type": "SPECIFIC",
+  "isWard": true,
+  "isProvince": true,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": true,
+  "isSharedService": false,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "019d2bbb-69ee-7079-a6b1-b96b6387bf1b"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "01a22b9e-8423-708e-905b-c2215ef5c61b"
+  ],
+  "resultIds": [
+    "01a2539c-79e0-7341-8086-9b3f845763b1"
+  ],
+  "subjectTypeIds": [
+    "019b698a-6087-75ab-84ce-69f9a05c4feb",
+    "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+    "019b698e-91f0-7769-93ad-b9a2b156f5f7"
+  ],
+  "departmentExecutingIds": [
+    "019d2be3-6a88-732b-8b20-7a1f9314cd82"
+  ],
+  "departmentAuthorityIds": [
+    "019d2be3-6a88-732b-8b20-7a1f9314cd82"
+  ],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "019d2bbb-69ee-7079-a6b1-b96b6387bf1b",
+      "name": "Đường bộ",
+      "code": "G04-GT02"
+    }
+  ],
+  "category": {
+    "id": "019d2bbb-69ee-7079-a6b1-b96b6387bf1b",
+    "name": "Đường bộ",
+    "code": "G04-GT02"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [
+    {
+      "id": "019d2be3-6a88-732b-8b20-7a1f9314cd82",
+      "name": "Sở Xây dựng - tỉnh Quảng Trị",
+      "code": "H50.09"
+    }
+  ],
+  "departmentsAuthority": [
+    {
+      "id": "019d2be3-6a88-732b-8b20-7a1f9314cd82",
+      "name": "Sở Xây dựng - tỉnh Quảng Trị",
+      "code": "H50.09"
+    }
+  ],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [
+    "019d9015-9d25-73eb-a102-a33e4fe610da"
+  ],
+  "unitGroupAuthorityIds": [
+    "019d9015-9d25-73eb-a102-a33e4fe610da"
+  ],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [
+    {
+      "id": "019d9015-9d25-73eb-a102-a33e4fe610da",
+      "name": "Ủy ban nhân dân cấp xã"
+    }
+  ],
+  "unitGroupsAuthority": [
+    {
+      "id": "019d9015-9d25-73eb-a102-a33e4fe610da",
+      "name": "Ủy ban nhân dân cấp xã"
+    }
+  ],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "01a22b9e-8423-708e-905b-c2215ef5c61b",
+      "name": "Quyết định về việc ban hành Quy định một số nội dung về quản lý đường bộ thuộc phạm vi quản lý của Ủy ban nhân dân tỉnh Quảng Trị.",
+      "code": "56/2026/QĐ-UBND "
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a2539c-79e0-7341-8086-9b3f845763b1",
+      "name": "Văn bản chấp thuận thiết kế nút giao đấu nối vào đường bộ đang khai thác.",
+      "code": "KQ.H50.00033"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698a-6087-75ab-84ce-69f9a05c4feb",
+      "name": "Công dân Việt Nam",
+      "code": "ĐT1"
+    },
+    {
+      "id": "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+      "name": "Tổ chức (không bao gồm doanh nghiệp, HTX)",
+      "code": "ĐT9"
+    },
+    {
+      "id": "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+      "name": "Doanh nghiệp",
+      "code": "ĐT2"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a88-732b-8b20-29251b1ac762",
+  "departmentPromulgateCode": "H50",
+  "departmentPromulgateName": "UBND tỉnh Quảng Trị",
+  "cases": [],
+  "fees": [],
+  "createdAt": 1796700726887,
+  "updatedAt": 1796700726887,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "Sở Xây dựng - tỉnh Quảng Trị",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "Trung tâm phục vụ hành chính công tỉnh/ cấp xã",
+  "delegatedAgencies": "Sở Xây dựng - tỉnh Quảng Trị",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "Vị trí đấu nối được thiết kế, xây dựng tuân thủ quy chuẩn, tiêu chuẩn kỹ thuật; phù hợp với cấp đường và bảo đảm an toàn giao thông, năng lực thông hành của tuyến đường;",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a22aa0-21ba-722f-8ca6-00d0bc4aafe6",
+    "proposalNumber": "5003/QĐ-UBND",
+    "decisionDate": 1796662800000,
+    "decisionNumber": null,
+    "publicationDate": 1796700726839,
+    "issuingAgency": {
+      "id": "019d2be3-6a88-732b-8b20-29251b1ac762",
+      "name": "UBND tỉnh Quảng Trị"
+    },
+    "proposalType": "SPECIFIC"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": false,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,498 @@
+{
+  "id": "01a24070-5475-74c3-a4f1-73a29d9abab1",
+  "code": "1.117209",
+  "codeNotation": "1.117209",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "Bước 1: Người đề nghị nộp hồ sơ đến Trung tâm Phục vụ hành chính công cấp tỉnh\nKhi nộp hồ sơ, người nộp hồ sơ được lựa chọn nộp bản sao giấy tờ và xuất trình bản chính để cán bộ tiếp nhận hồ sơ kiểm tra, đối chiếu hoặc nộp bản chính giấy tờ hoặc nộp bản sao giấy tờ đã có công chứng hoặc chứng thực theo quy định của pháp luật về công chứng, chứng thực. Trường hợp nộp hồ sơ theo hình thức trực tuyến thì hồ sơ nộp phải được số hóa từ bản chính hoặc bản sao giấy tờ đã được công chứng, chứng thực.\nBộ phận tiếp nhận và trả kết quả tại Trung tâm phục vụ hành chính công tỉnh kiểm tra tính đầy đủ, hợp lệ của hồ sơ và chuyển hồ sơ đến Sở Nông nghiệp và Môi trường\nBước 2: Sở Nông nghiệp và Môi trường thực hiện:\n- Thông báo cho Văn phòng đăng ký đất đai, chuyển hồ sơ cấp Giấy chứng nhận lần đầu để kiểm tra, xem xét và trình Giám đốc sở quyết định thu hồi Giấy chứng nhận đã cấp không đúng quy định của pháp luật đất đai.\n- Kiểm tra hồ sơ, xác định lại thông tin quy định tại điểm d khoản 2 Điều 152 Luật Đất đai theo đúng quy định của pháp luật đất đai tại thời điểm cấp Giấy chứng nhận.\n- Trình Giám đốc Sở cấp Giấy chứng nhận (đối với trường hợp đủ điều kiện cấp lại Giấy chứng nhận quyền sử dụng đất).\n- Chuyển hồ sơ đã giải quyết đến Văn phòng đăng ký đất đai để thực hiện chỉnh lý hồ sơ địa chính, cơ sở dữ liệu đất đai; chuyển Giấy chứng nhận đến Trung tâm phục vụ hành chính công để trả kết quả cho người sử dụng đất."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 25,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Thời gian thu hồi Giấy chứng nhận đã cấp",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "Nghị quyết số 155/2025/NQ-HĐND ngày 29/12/2025 của HĐND tỉnh Sơn La quy định mức thu, miễn, giảm, thu, nộp, quản lý và sử dụng các khoản phí, lệ phí thuộc thẩm quyền quyết định của Hội đồng nhân dân tỉnh.",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 25,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Thời gian thu hồi Giấy chứng nhận đã cấp",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "Nghị quyết số 155/2025/NQ-HĐND ngày 29/12/2025 của HĐND tỉnh Sơn La quy định mức thu, miễn, giảm, thu, nộp, quản lý và sử dụng các khoản phí, lệ phí thuộc thẩm quyền quyết định của Hội đồng nhân dân tỉnh.",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 25,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Thời gian thu hồi Giấy chứng nhận đã cấp",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "Nghị quyết số 155/2025/NQ-HĐND ngày 29/12/2025 của HĐND tỉnh Sơn La quy định mức thu, miễn, giảm, thu, nộp, quản lý và sử dụng các khoản phí, lệ phí thuộc thẩm quyền quyết định của Hội đồng nhân dân tỉnh.",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 20,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Thời gian thực hiện đăng ký, cấp lại Giấy chứng nhận sau thu hồi\nTrưởng hợp phát sinh nghĩa vụ tài chính thì tăng thêm 03 ngày làm việc đối với thời gian cơ quan thuế xác định nghĩa vụ tài chính",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "Nghị quyết số 155/2025/NQ-HĐND ngày 29/12/2025 của HĐND tỉnh Sơn La quy định mức thu, miễn, giảm, thu, nộp, quản lý và sử dụng các khoản phí, lệ phí thuộc thẩm quyền quyết định của Hội đồng nhân dân tỉnh.",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 20,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Thời gian thực hiện đăng ký, cấp lại Giấy chứng nhận sau thu hồi\nTrưởng hợp phát sinh nghĩa vụ tài chính thì tăng thêm 03 ngày làm việc đối với thời gian cơ quan thuế xác định nghĩa vụ tài chính",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "Nghị quyết số 155/2025/NQ-HĐND ngày 29/12/2025 của HĐND tỉnh Sơn La quy định mức thu, miễn, giảm, thu, nộp, quản lý và sử dụng các khoản phí, lệ phí thuộc thẩm quyền quyết định của Hội đồng nhân dân tỉnh.",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 20,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Thời gian thực hiện đăng ký, cấp lại Giấy chứng nhận sau thu hồi\nTrưởng hợp phát sinh nghĩa vụ tài chính thì tăng thêm 03 ngày làm việc đối với thời gian cơ quan thuế xác định nghĩa vụ tài chính",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "Nghị quyết số 155/2025/NQ-HĐND ngày 29/12/2025 của HĐND tỉnh Sơn La quy định mức thu, miễn, giảm, thu, nộp, quản lý và sử dụng các khoản phí, lệ phí thuộc thẩm quyền quyết định của Hội đồng nhân dân tỉnh.",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 35,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Đối với các xã thuộc khu vực III theo Quyết định của UBND tỉnh về phê duyệt danh sách thôn vùng đồng bào dân tộc thiểu số và miền núi, thôn đặc biệt khó khăn; xã vùng đồng bào dân tộc thiểu số và miền núi, xã khu vực I, II, III giai đoạn 2026-2030 trên địa bàn tỉnh Sơn La",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "Nghị quyết số 155/2025/NQ-HĐND ngày 29/12/2025 của HĐND tỉnh Sơn La quy định mức thu, miễn, giảm, thu, nộp, quản lý và sử dụng các khoản phí, lệ phí thuộc thẩm quyền quyết định của Hội đồng nhân dân tỉnh.",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 35,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Đối với các xã thuộc khu vực III theo Quyết định của UBND tỉnh về phê duyệt danh sách thôn vùng đồng bào dân tộc thiểu số và miền núi, thôn đặc biệt khó khăn; xã vùng đồng bào dân tộc thiểu số và miền núi, xã khu vực I, II, III giai đoạn 2026-2030 trên địa bàn tỉnh Sơn La",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "Nghị quyết số 155/2025/NQ-HĐND ngày 29/12/2025 của HĐND tỉnh Sơn La quy định mức thu, miễn, giảm, thu, nộp, quản lý và sử dụng các khoản phí, lệ phí thuộc thẩm quyền quyết định của Hội đồng nhân dân tỉnh.",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 35,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Đối với các xã thuộc khu vực III theo Quyết định của UBND tỉnh về phê duyệt danh sách thôn vùng đồng bào dân tộc thiểu số và miền núi, thôn đặc biệt khó khăn; xã vùng đồng bào dân tộc thiểu số và miền núi, xã khu vực I, II, III giai đoạn 2026-2030 trên địa bàn tỉnh Sơn La",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "Nghị quyết số 155/2025/NQ-HĐND ngày 29/12/2025 của HĐND tỉnh Sơn La quy định mức thu, miễn, giảm, thu, nộp, quản lý và sử dụng các khoản phí, lệ phí thuộc thẩm quyền quyết định của Hội đồng nhân dân tỉnh.",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    }
+  ],
+  "description": "Không quy định.",
+  "name": "Thu hồi Giấy chứng nhận đã cấp không đúng quy định của pháp luật đất đai do người sử dụng đất, chủ sở hữu tài sản gắn liền với đất phát hiện và cấp lại Giấy chứng nhận sau khi thu hồi (trường hợp thu hồi Giấy chứng nhận đã cấp lần đầu)",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a24146-c0a7-7498-989f-d38f47b95056",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Văn bản kiến nghị việc cấp Giấy chứng nhận không đúng quy định của pháp luật đất đai (bản chính).",
+          "code": "H52-KQ000414",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a24147-7759-712d-995f-a1b651a5287f",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Giấy Chứng nhận đã cấp (bản gốc)",
+          "code": "H52-KQ000415",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a24148-182d-7210-9a4d-f5b48448614d",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Khi cấp lại Giấy chứng nhận mà có sự thay đổi về thông tin nghĩa vụ tài chính hoặc xác định lại diện tích/loại đất Mẫu số 02/TK-SDDPNN; Mẫu số 01/TMĐN kèm theo Thông tư 89/2026/TT-BTC ngày 30/6/2026 của Bộ trưởng Bộ Tài chính",
+          "code": "H52-KQ000416",
+          "attachments": []
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "ASSIGNED_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": false,
+  "type": "SPECIFIC",
+  "isWard": false,
+  "isProvince": true,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": true,
+  "isSharedService": true,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "01a241cd-e9a1-7208-a314-1cf279fcb06e"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "019d2bb3-5d7e-72d1-afea-45ea9b37796c",
+    "019d2bb3-5d7f-719e-b474-5b26d5617eae",
+    "019f5e7c-a767-7358-99f5-82ca0ea21583",
+    "019fb0eb-7629-732a-ae85-4507d8b9cbc8",
+    "01a08ac6-c63a-74bd-81ef-a293f1bed433",
+    "01a08ac8-be3c-71ad-9995-7ca9081fabfc",
+    "01a08ac9-e89b-7591-bb03-d553234b1d79",
+    "01a0d26b-97c7-75ea-92ea-4a6239f0625b",
+    "01a1e70a-adbf-7316-ba78-b35dbb5bbeac",
+    "01a230dd-e100-77ac-9eb7-999f9ba1c215",
+    "01a235d5-cc61-7208-9703-c7a32e874c7f",
+    "01a235db-74d4-7436-b708-c6a881e7473b",
+    "01a239e4-bd0e-76ee-a971-dca92599e7d9"
+  ],
+  "resultIds": [
+    "01a2448b-fcfb-775f-ad3d-cc87bf68a4e3"
+  ],
+  "subjectTypeIds": [
+    "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+    "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+    "019b698f-1081-74cf-8c3b-3602b5a3ecad",
+    "019b6990-6a92-7166-a335-f87bf9f53428",
+    "019b6990-a906-76be-90f0-08d93db85329",
+    "019b6991-aa01-772c-8759-c76bb73c83cc",
+    "019b6992-72d8-7737-b634-a4a57284e881",
+    "019fa7b1-2cde-71fb-a141-17b47ab28898"
+  ],
+  "departmentExecutingIds": [
+    "019d2be3-6a88-732b-8b23-f2ba81e2492c"
+  ],
+  "departmentAuthorityIds": [
+    "019d2be3-6a88-732b-8b23-f2ba81e2492c"
+  ],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [
+    "01a24161-856b-7418-9329-8911d41cecc1"
+  ],
+  "categoriesDetails": [
+    {
+      "id": "01a241cd-e9a1-7208-a314-1cf279fcb06e",
+      "name": "Đất đai",
+      "code": "H52-KQ000404"
+    }
+  ],
+  "category": {
+    "id": "01a241cd-e9a1-7208-a314-1cf279fcb06e",
+    "name": "Đất đai",
+    "code": "H52-KQ000404"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [
+    {
+      "id": "019d2be3-6a88-732b-8b23-f2ba81e2492c",
+      "name": "Sở Nông nghiệp và Môi trường tỉnh Sơn La",
+      "code": "H52.21"
+    }
+  ],
+  "departmentsAuthority": [
+    {
+      "id": "019d2be3-6a88-732b-8b23-f2ba81e2492c",
+      "name": "Sở Nông nghiệp và Môi trường tỉnh Sơn La",
+      "code": "H52.21"
+    }
+  ],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [
+    {
+      "id": "01a24161-856b-7418-9329-8911d41cecc1",
+      "name": "Văn phòng Đăng ký đất đai tỉnh Sơn La",
+      "code": "H52.21.22"
+    }
+  ],
+  "unitGroupExecutingIds": [],
+  "unitGroupAuthorityIds": [],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [
+    "019dca9f-47ec-7779-bf66-0d8ac35ad4db",
+    "019e005b-7a95-72d9-83b9-1df81c4b08e9",
+    "019e005b-c45a-7351-bdf2-f495ce849003",
+    "019d9015-9d25-73eb-a102-a33e4fe610da"
+  ],
+  "unitGroupsExecuting": [],
+  "unitGroupsAuthority": [],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [
+    {
+      "id": "019dca9f-47ec-7779-bf66-0d8ac35ad4db",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai khu vực"
+    },
+    {
+      "id": "019e005b-7a95-72d9-83b9-1df81c4b08e9",
+      "name": "Thuế tỉnh, thành phố"
+    },
+    {
+      "id": "019e005b-c45a-7351-bdf2-f495ce849003",
+      "name": "Thuế cơ sở"
+    },
+    {
+      "id": "019d9015-9d25-73eb-a102-a33e4fe610da",
+      "name": "Ủy ban nhân dân cấp xã"
+    }
+  ],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "019d2bb3-5d7e-72d1-afea-45ea9b37796c",
+      "name": "Quy định phân định thẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực quản lý nhà nước của Bộ Nông nghiệp và Môi trường",
+      "code": "Nghị định số 131/2025/NĐ-CP"
+    },
+    {
+      "id": "019f5e7c-a767-7358-99f5-82ca0ea21583",
+      "name": "Luật Lâm nghiệp số 16/2017/QH14 ngày 15/11/2017 được sửa đổi, bổ sung một số điều bởi Luật số 16/2023/QH15",
+      "code": "16/2017/QH14 "
+    },
+    {
+      "id": "01a08ac6-c63a-74bd-81ef-a293f1bed433",
+      "name": "Quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp, phân quyền, phân cấp trong lĩnh vực đất đai",
+      "code": "Nghị định số 151/2025/NĐ-CP"
+    },
+    {
+      "id": "01a1e70a-adbf-7316-ba78-b35dbb5bbeac",
+      "name": "Luật Đất đai số 31/2024/QH15 ngày 18/01/2024 được sửa đổi bổ sung một số điều bởi Luật số 43/2024/QH15, Luật số 47/2024/QH15 và Luật số 58/2024/QH15 của Quốc hội",
+      "code": "Luật Đất đai số 31/2024/QH15"
+    },
+    {
+      "id": "019fb0eb-7629-732a-ae85-4507d8b9cbc8",
+      "name": "Nghị định số 102/2024/NĐ-CP ngày 30/7/2024 của Chính phủ quy định chi tiết thi hành một số điều của Luật Đất đai",
+      "code": "102/2024/NĐ-CP "
+    },
+    {
+      "id": "019d2bb3-5d7f-719e-b474-5b26d5617eae",
+      "name": "quy định phân quyền, phân cấp trong lĩnh vực nông nghiệp và môi trường",
+      "code": "Nghị định số 136/2025/NĐ-CP"
+    },
+    {
+      "id": "01a08ac8-be3c-71ad-9995-7ca9081fabfc",
+      "name": "Quy định chi tiết và hướng dẫn một số điều của Nghị quyết số 254/2025/QH15 của Quốc hội quy định một số cơ chế, chính sách tháo gỡ khó khăn, vướng mắc trong tổ chức thi hành Luật Đất đai",
+      "code": "Nghị định số 49/2026/NĐ-CP"
+    },
+    {
+      "id": "01a08ac9-e89b-7591-bb03-d553234b1d79",
+      "name": "- Quyết định số 2418/QĐ-BTNMT ngày 28/6/2025 của Bộ trưởng Bộ\nNông nghiệp và Môi trường về việc đính chính Nghị định số 151/2025/NĐ-CP",
+      "code": "Quyết định số 2418/QĐ-BTNMT"
+    },
+    {
+      "id": "01a0d26b-97c7-75ea-92ea-4a6239f0625b",
+      "name": "sửa đổi, bổ sung một số điều của các nghị định quy định chi tiết thi hành Luật Đất đai.",
+      "code": "226/2025/NĐ-CP "
+    },
+    {
+      "id": "01a230dd-e100-77ac-9eb7-999f9ba1c215",
+      "name": "Quy định mức thu, miễn, giảm, thu, nộp, quản lý và sử dụng các khoản phí, lệ phí thuộc thẩm quyền quyết định của Hội đồng nhân dân tỉnh",
+      "code": "155/2025/NQ-HĐND"
+    },
+    {
+      "id": "01a235d5-cc61-7208-9703-c7a32e874c7f",
+      "name": "Quyết định số 27/2026/QĐ-UBND ngày 30/6/2026 về phân cấp, uỷ quyền thực hiện một số nhiệm vụ thuộc thẩm quyền của Ủy ban nhân dân tỉnh trong lĩnh vực quản lý đất đai trên địa bàn tỉnh Sơn La;",
+      "code": "27/2026/QĐ-UBND"
+    },
+    {
+      "id": "01a235db-74d4-7436-b708-c6a881e7473b",
+      "name": "Quyết định số 75/2026/QĐ-UBND ngày 22/10/2026 của UBND tỉnh Sơn La Ban hành Quy định về trình tự, thủ tục hành chính về đất đai và quy trình luân chuyển hồ sơ xác định nghĩa vụ tài chính về đất đai áp dụng trên địa bàn tỉnh Sơn La;\t",
+      "code": "75/2026/QĐ-UBND"
+    },
+    {
+      "id": "01a239e4-bd0e-76ee-a971-dca92599e7d9",
+      "name": "Quy định một số cơ chế, chính sách tháo gỡ khó khăn, vướng mắc trong tổ chức thi hành Luật Đất đai",
+      "code": "254/2025/QH15 "
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a2448b-fcfb-775f-ad3d-cc87bf68a4e3",
+      "name": "Quyết định thu hồi Giấy chứng nhận đã cấp sai quy định của pháp luật",
+      "code": "KQ.H52.00092"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+      "name": "Tổ chức (không bao gồm doanh nghiệp, HTX)",
+      "code": "ĐT9"
+    },
+    {
+      "id": "019fa7b1-2cde-71fb-a141-17b47ab28898",
+      "name": "Ngân hàng Chính sách xã hội",
+      "code": "ĐT16"
+    },
+    {
+      "id": "019b6990-a906-76be-90f0-08d93db85329",
+      "name": "Doanh nghiệp Việt Nam",
+      "code": "ĐT8"
+    },
+    {
+      "id": "019b6991-aa01-772c-8759-c76bb73c83cc",
+      "name": "Doanh nghiệp có vốn đầu tư nước ngoài",
+      "code": "ĐT10"
+    },
+    {
+      "id": "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+      "name": "Doanh nghiệp",
+      "code": "ĐT2"
+    },
+    {
+      "id": "019b698f-1081-74cf-8c3b-3602b5a3ecad",
+      "name": "Tổ chức Đảng",
+      "code": "ĐT6"
+    },
+    {
+      "id": "019b6990-6a92-7166-a335-f87bf9f53428",
+      "name": "Tổ chức nước ngoài",
+      "code": "ĐT7"
+    },
+    {
+      "id": "019b6992-72d8-7737-b634-a4a57284e881",
+      "name": "Hợp tác xã",
+      "code": "DT11"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a88-732b-8b23-90f0216d78e2",
+  "departmentPromulgateCode": "H52",
+  "departmentPromulgateName": "UBND tỉnh Sơn La",
+  "cases": [
+    {
+      "id": "01a26332-18cd-73da-9e32-c7257971ebf0",
+      "name": "Thu hồi Giấy chứng nhận đã cấp không đúng quy định của pháp luật đất đai do người sử dụng đất, chủ sở hữu tài sản gắn liền với đất phát hiện và cấp lại Giấy chứng nhận sau khi thu hồi (trường hợp thu hồi Giấy chứng nhận đã cấp lần đầu)",
+      "code": "1.117209.01",
+      "processingDay": {
+        "qty": 35,
+        "type": "WORKING_DAY"
+      },
+      "profileComponents": []
+    }
+  ],
+  "fees": [],
+  "createdAt": 1796573871364,
+  "updatedAt": 1796573871364,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "Sở Nông nghiệp và Môi trường tỉnh Sơn La",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "Bộ phận tiếp nhận và trả kết quả của Sở Nông nghiệp và Môi trường tỉnh Sơn La tại Trung tâm Hành chính công",
+  "delegatedAgencies": "Sở Nông nghiệp và Môi trường tỉnh Sơn La",
+  "coordinatingAgencies": "Văn phòng Đăng ký đất đai tỉnh Sơn La",
+  "requirementsAndConditions": "Không quy định.",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a2358b-f688-714b-a456-0ee66842ef3d",
+    "proposalNumber": "3010/QĐ-UBND",
+    "decisionDate": 1796230800000,
+    "decisionNumber": null,
+    "publicationDate": 1796573870999,
+    "issuingAgency": {
+      "id": "019d2be3-6a88-732b-8b23-90f0216d78e2",
+      "name": "UBND tỉnh Sơn La"
+    },
+    "proposalType": "SPECIFIC"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": true,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "id": "01a1f803-a540-75ed-b4a6-3ea8b9673ca2",
+  "code": "6.006962",
+  "codeNotation": "6.006962",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "a) Cá nhân, tập thể gửi đơn đề nghị và hiện vật đề nghị cấp đổi hoặc điều chỉnh thông tin, đến cơ quan, đơn vị đã trình khen thưởng;"
+    },
+    {
+      "name": "",
+      "description": "b) Đối với khen thưởng thuộc thẩm quyền quyết định của Bộ Giáo dục và Đào tạo, cơ quan, đơn vị trình khen thưởng gửi hồ sơ về Vụ Tổ chức cán bộ. Vụ Tổ chức cán bộ tra cứu, xác nhận thông tin, phối hợp với Văn phòng Bộ thực hiện việc cấp đổi, cấp lại hiện vật khen thưởng hoặc trình điều chỉnh thông tin trong quyết định khen thưởng; đồng thời thu lại hiện vật cũ, hư hỏng hoặc có thông tin không chính xác"
+    },
+    {
+      "name": "",
+      "description": "c) Đối với khen thưởng thuộc thẩm quyền quyết định của Bộ Giáo dục và Đào tạo, Bộ trưởng Bộ Giáo dục và Đào tạo xem xét quyết định cấp đổi, cấp lại hiện vật khen thưởng. Lãnh đạo Vụ Tổ chức cán bộ, Bộ Giáo dục và Đào tạo ký thừa lệnh giấy chứng nhận cấp đổi, cấp lại hiện vật khen thưởng, điều chỉnh thông tin quyết định khen thưởng."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 15,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Thời hạn tổng hợp, trình cấp có thẩm quyền xem xét, quyết định cấp đổi, cấp lại hiện vật khen thưởng hoặc điều chỉnh thông tin trong quyết định khen thưởng là 15 ngày làm việc kể từ ngày nhận đủ hồ sơ theo quy định.",
+      "fees": []
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 15,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Thời hạn tổng hợp, trình cấp có thẩm quyền xem xét, quyết định cấp đổi, cấp lại hiện vật khen thưởng hoặc điều chỉnh thông tin trong quyết định khen thưởng là 15 ngày làm việc kể từ ngày nhận đủ hồ sơ theo quy định.",
+      "fees": []
+    }
+  ],
+  "description": "- Hiện vật khen thưởng được cấp đổi khi hiện vật còn tồn tại nhưng bị hư hỏng, không còn bảo đảm giá trị sử dụng hoặc có sai sót về thông tin.\nHiện vật khen thưởng được cấp lại khi bị mất, thất lạc hoặc bị hủy hoại vì lý do khách quan như thiên tai, lũ lụt, hỏa hoạn.\nĐiều chỉnh thông tin quyết định khen thưởng là việc điều chỉnh một hoặc một số thông tin trong quyết định khen thưởng của cấp có thẩm quyền do thông tin chưa chính xác so với hồ sơ, tài liệu hợp pháp.",
+  "name": "Thủ tục đề nghị cấp đổi, cấp lại hiện vật khen thưởng, điều chỉnh thông tin quyết định khen thưởng thuộc thẩm quyền của Bộ Giáo dục và Đào tạo",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a1f80d-d1aa-7271-981b-b904a73d90f4",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "a) Công văn đề nghị cấp đổi, cấp lại hiện vật khen thưởng hoặc điều chỉnh thông tin quyết định khen thưởng của cơ quan, đơn vị đề nghị khen thưởng, kèm theo tài liệu minh chứng (mẫu số 10);",
+          "code": "TP-G03.001147",
+          "attachments": [
+            {
+              "id": "01a1f80d-c9cc-715a-b8d8-331305f4c0f8",
+              "fileName": "Mẫu số 10.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a1f80d-c9cc-715a-b8d8-331305f4c0f8/Mẫu số 10.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a1f80e-6d99-7002-a0d5-bc42e4f4e8f8",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "b) Đơn đề nghị cấp đổi, cấp lại, điều chỉnh thông tin quyết định khen thưởng của cá nhân, tập thể được khen thưởng, kèm theo tài liệu minh chứng (mẫu số 11);",
+          "code": "TP-G03.001148",
+          "attachments": [
+            {
+              "id": "01a1f80e-6618-75c8-9e4a-adf47e5c5e34",
+              "fileName": "Mẫu số 11.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a1f80e-6618-75c8-9e4a-adf47e5c5e34/Mẫu số 11.docx"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "LOCAL_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": true,
+  "type": "STANDARD_INTERNAL",
+  "isWard": false,
+  "isProvince": false,
+  "isMinistry": true,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": false,
+  "isSharedService": false,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "019eca4b-4557-7731-92cd-64ada1efb3d2"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "019d2bb3-5d84-71c5-b671-403696fffeb6",
+    "01a1f73f-d366-72bc-bc68-038086167900",
+    "01a1f7f9-c170-76bd-9b12-fa0c1a4baa58"
+  ],
+  "resultIds": [
+    "01a1f802-59b8-712e-b8fb-20f1600ec583"
+  ],
+  "subjectTypeIds": [
+    "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+    "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+    "019b6992-ebe9-706f-a8c8-b8938c4cb534"
+  ],
+  "departmentExecutingIds": [
+    "019d2be3-6a80-747a-9d09-f80ce780479b"
+  ],
+  "departmentAuthorityIds": [],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "019eca4b-4557-7731-92cd-64ada1efb3d2",
+      "name": "Thi đua khen thưởng",
+      "code": "G03-TC01"
+    }
+  ],
+  "category": {
+    "id": "019eca4b-4557-7731-92cd-64ada1efb3d2",
+    "name": "Thi đua khen thưởng",
+    "code": "G03-TC01"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [
+    {
+      "id": "019d2be3-6a80-747a-9d09-f80ce780479b",
+      "name": "Bộ Giáo dục và Đào tạo",
+      "code": "G03"
+    }
+  ],
+  "departmentsAuthority": [],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [],
+  "unitGroupAuthorityIds": [],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [],
+  "unitGroupsAuthority": [],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "01a1f73f-d366-72bc-bc68-038086167900",
+      "name": "Thông tư quy định chi tiết, hướng dẫn thi hành một số điều của Luật Thi đua, khen thưởng đối với ngành Giáo dục.",
+      "code": "67/2026/TT-BGDĐT"
+    },
+    {
+      "id": "019d2bb3-5d84-71c5-b671-403696fffeb6",
+      "name": "Luật Thi đua khen thưởng 2022",
+      "code": "Luật số 06/2022/QH15"
+    },
+    {
+      "id": "01a1f7f9-c170-76bd-9b12-fa0c1a4baa58",
+      "name": "Luật sửa đổi, bổ sung một số Điều của Luật Thi đua, khen thưởng ",
+      "code": "06/2026/QH16"
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a1f802-59b8-712e-b8fb-20f1600ec583",
+      "name": "Giấy chứng nhận cấp đổi, cấp lại hiện vật khen thưởng, điều chỉnh thông tin quyết định khen thưởng.",
+      "code": "KQ-G03.000151"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+      "name": "Doanh nghiệp",
+      "code": "ĐT2"
+    },
+    {
+      "id": "019b6992-ebe9-706f-a8c8-b8938c4cb534",
+      "name": "Cán bộ, công chức, viên chức",
+      "code": "DT13"
+    },
+    {
+      "id": "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+      "name": "Tổ chức (không bao gồm doanh nghiệp, HTX)",
+      "code": "ĐT9"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a80-747a-9d09-f80ce780479b",
+  "departmentPromulgateCode": "G03",
+  "departmentPromulgateName": "Bộ Giáo dục và Đào tạo",
+  "cases": [],
+  "fees": [],
+  "createdAt": 1796611770901,
+  "updatedAt": 1796611770901,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "Bộ Giáo dục và Đào tạo",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "",
+  "delegatedAgencies": "",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "- Hiện vật khen thưởng được cấp đổi khi hiện vật còn tồn tại nhưng bị hư hỏng, không còn bảo đảm giá trị sử dụng hoặc có sai sót về thông tin.\nHiện vật khen thưởng được cấp lại khi bị mất, thất lạc hoặc bị hủy hoại vì lý do khách quan như thiên tai, lũ lụt, hỏa hoạn.\nĐiều chỉnh thông tin quyết định khen thưởng là việc điều chỉnh một hoặc một số thông tin trong quyết định khen thưởng của cấp có thẩm quyền do thông tin chưa chính xác so với hồ sơ, tài liệu hợp pháp.",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a1f727-d848-719a-a55f-6a49bcf81bec",
+    "proposalNumber": "3303/QĐ-BGDĐT",
+    "decisionDate": 1794416400000,
+    "decisionNumber": null,
+    "publicationDate": 1796611770810,
+    "issuingAgency": {
+      "id": "019d2be3-6a80-747a-9d09-f80ce780479b",
+      "name": "Bộ Giáo dục và Đào tạo"
+    },
+    "proposalType": "INTERNAL"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": false,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "ONLINE"
+      ]
+    }
+  ]
+}

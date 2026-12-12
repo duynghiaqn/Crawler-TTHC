@@ -1,0 +1,279 @@
+{
+  "id": "01a23f11-d97c-72a5-b447-d92357b5f013",
+  "code": "1.117237",
+  "codeNotation": "1.117237",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "Bước 1. Nộp và tiếp nhận hồ sơ. Tổ chức, cá nhân chuẩn bị 01 bộ hồ sơ theo quy định, gửi đến Bộ phận tiếp nhận và trả kết quả tại Trung tâm Phục vụ hành chính công cấp xã. Bộ phận tiếp nhận và trả kết quả kiểm tra tính hợp lệ của hồ sơ và chuyển hồ sơ đến Cơ quan chuyên môn được giao tham mưu quản lý lĩnh vực nông nghiệp và môi trường thuộc UBND cấp xã. Bước 2. Thẩm định hồ sơ. a) Trong thời hạn 02 ngày làm việc, kể từ ngày nhận được hồ sơ đề nghị hỗ trợ, nếu thành phần hồ sơ chưa hợp lệ, cơ quan chủ trì thẩm định có trách nhiệm trả lời tổ chức, cá nhân bằng văn bản và hướng dẫn chỉnh sửa, bổ sung, hoàn thiện. b) Trong thời hạn 15 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ, cơ quan chủ trì thẩm định khai thác thông tin, dữ liệu sẵn có, lấy ý kiến cơ quan, đơn vị có liên quan (nếu cần) và thẩm định hồ sơ; kiểm tra thực tế, lập biên bản kiểm tra đối với nội dung hỗ trợ có diện tích, công trình, tài sản; đối với nội dung khác, kiểm tra thực tế khi cần thiết. Trường hợp đủ điều kiện thì trình UBND cấp xã nơi thực hiện hoạt động, dự án, phương án đề nghị hỗ trợ phê duyệt hỗ trợ; trường hợp đủ điều kiện nhưng chưa được bố trí dự toán thì thông báo bằng văn bản cho tổ chức, cá nhân và đưa vào danh sách xem xét trong dự toán năm sau; trường hợp không đủ điều kiện hỗ trợ thì trả lời tổ chức, cá nhân bằng văn bản, nêu rõ lý do. Bước 3. Trong thời hạn 03 ngày làm việc kể từ ngày nhận được báo cáo thẩm định, UBND cấp xã nơi thực hiện hoạt động, dự án, phương án đề nghị hỗ trợ xem xét, ký quyết định phê duyệt hỗ trợ theo Mẫu số 03 hoặc có văn bản từ chối, nêu rõ lý do. Bước 4. Trả kết quả: Quyết định phê duyệt hỗ trợ được gửi cho tổ chức, cá nhân thụ hưởng và cơ quan thực hiện chi trả kinh phí trong thời hạn 01 ngày làm việc kể từ ngày ký ban hành quyết định."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 19,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "19 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ (không bao gồm thời gian chi trả kinh phí). Nộp hồ sơ trực tiếp tại Bộ phận tiếp nhận và trả kết quả tại Trung tâm Phục vụ hành chính công cấp xã.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "Không quy định",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 19,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "19 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ (không bao gồm thời gian chi trả kinh phí). Nộp hồ sơ qua dịch vụ bưu chính công ích.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "Không quy định",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 19,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "19 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ (không bao gồm thời gian chi trả kinh phí). Nộp hồ sơ trên môi trường mạng.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "Không quy định",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    }
+  ],
+  "description": "a) Hỗ trợ sản xuất sản phẩm hữu cơ được chứng nhận: sản phẩm do chính tổ chức, cá nhân đề nghị hỗ trợ sản xuất trên địa bàn tỉnh; có giấy chứng nhận sản phẩm phù hợp tiêu chuẩn quốc gia về nông nghiệp hữu cơ hoặc tiêu chuẩn quốc tế, khu vực, nước ngoài về nông nghiệp hữu cơ theo quy định tại Điều 8, Điều 9 Nghị định số 109/2018/NĐ-CP, còn hiệu lực tại thời điểm tiêu thụ; có hồ sơ minh chứng khối lượng sản phẩm tiêu thụ trong nước. b) Hỗ trợ xây dựng hệ thống truy xuất nguồn gốc đối với cây trồng lâu năm chủ lực của tỉnh: dữ liệu về chủ thể sản xuất, vị trí, diện tích, giống, nhật ký sản xuất được cập nhật đầy đủ, chính xác và đã kết nối, tích hợp với hệ thống dữ liệu dùng chung của tỉnh. c) Hỗ trợ sử dụng tàu bay không người lái trong sản xuất nông nghiệp: tàu bay không người lái có Giấy chứng nhận đăng ký còn hiệu lực, người điều khiển có giấy phép, chứng chỉ điều khiển theo quy định; có hợp đồng dịch vụ hoặc phương án sử dụng phục vụ vùng nguyên liệu với diện tích tối thiểu 700 ha/năm trên địa bàn tỉnh; hỗ trợ sau khi tàu bay được đưa vào sử dụng 06 tháng. d) Hỗ trợ chi phí chứng nhận sản phẩm hữu cơ: giấy chứng nhận còn hiệu lực, do tổ chức chứng nhận được công nhận theo tiêu chuẩn tương ứng cấp; chi phí chứng nhận chưa được hỗ trợ từ ngân sách nhà nước theo chính sách khác; hỗ trợ sau khi được cấp giấy chứng nhận. đ) Hỗ trợ điểm giới thiệu, bán hàng sản phẩm hữu cơ: tổ chức, cá nhân trực tiếp quản lý điểm giới thiệu, bán hàng; sản phẩm trưng bày, bán tại điểm có giấy chứng nhận còn hiệu lực; có hợp đồng thuê hoặc quyền sử dụng đất, sở hữu tài sản; hỗ trợ sau khi hoàn thành đầu tư và được cơ quan chủ trì thẩm định kiểm tra, nghiệm thu. e) Hỗ trợ chi phí truyền thông, quảng cáo sản phẩm hữu cơ trong nước: sản phẩm được truyền thông, quảng cáo có giấy chứng nhận còn hiệu lực tại thời điểm thực hiện; nội dung phù hợp phạm vi giấy chứng nhận và quy định của pháp luật về quảng cáo, ghi nhãn sản phẩm; có hợp đồng, hóa đơn, chứng từ hợp lệ và sản phẩm truyền thông, quảng cáo đã thực hiện; nội dung đề nghị chưa được hỗ trợ từ ngân sách nhà nước khác. g) Hỗ trợ lắp đặt hệ thống điện mặt trời tự sản xuất, tự tiêu thụ trực tiếp phục vụ sản xuất nông nghiệp: hệ thống là nguồn điện tự sản xuất, tự tiêu thụ đã thực hiện thông báo hoặc đăng ký theo quy định của pháp luật về điện lực đối với trường hợp phải thông báo, đăng ký; bảo đảm quy định về an toàn điện, phòng cháy, chữa cháy; chưa được hỗ trợ theo chính sách khác của tỉnh về phát triển điện mặt trời mái nhà tự sản xuất, tự tiêu thụ; hỗ trợ sau khi hệ thống được đưa vào sử dụng và được cơ quan chủ trì thẩm định kiểm tra, nghiệm thu.",
+  "name": "Hỗ trợ phát triển nông nghiệp hữu cơ, truy xuất nguồn gốc, tàu bay không người lái và điện mặt trời",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a23ef8-471e-72f2-a940-f0f5d102f048",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Mẫu số 02. Bảng kê khối lượng, chi phí và kinh phí đề nghị hỗ trợ (Nghị quyết số 42/2026/NQ-HĐND)",
+          "code": "H52-KQ000168",
+          "attachments": [
+            {
+              "id": "01a23ef8-29d1-7059-bc0b-f6f89b2453d6",
+              "fileName": "Mau_02.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a23ef8-29d1-7059-bc0b-f6f89b2453d6/Mau_02.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a23ef7-dc80-7387-8ddc-7ffd3013a661",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Mẫu số 01. Đơn đề nghị hỗ trợ (Nghị quyết số 42/2026/NQ-HĐND)",
+          "code": "H52-KQ000167",
+          "attachments": [
+            {
+              "id": "01a23ef7-c3b4-7467-86de-9fb976992e62",
+              "fileName": "Mau_01.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a23ef7-c3b4-7467-86de-9fb976992e62/Mau_01.docx"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "ASSIGNED_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": false,
+  "type": "SPECIFIC",
+  "isWard": true,
+  "isProvince": false,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": true,
+  "isSharedService": true,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "01a241d4-bc23-74c7-aaf6-b45d523aabf6"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "01a23ef6-d2ce-736c-bdab-99a1ce78cc4a"
+  ],
+  "resultIds": [
+    "01a23ef8-fb6c-73b6-a003-9c738e4ff1f8"
+  ],
+  "subjectTypeIds": [
+    "019b698a-6087-75ab-84ce-69f9a05c4feb",
+    "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+    "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+    "019b6992-72d8-7737-b634-a4a57284e881"
+  ],
+  "departmentExecutingIds": [
+    "019e4d63-7e81-76ee-98fb-0fa853b79176"
+  ],
+  "departmentAuthorityIds": [
+    "01a17cd9-a562-71d8-9800-b5bbab5cee6b"
+  ],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "01a241d4-bc23-74c7-aaf6-b45d523aabf6",
+      "name": "Nông nghiệp",
+      "code": "H52-KQ000405"
+    }
+  ],
+  "category": {
+    "id": "01a241d4-bc23-74c7-aaf6-b45d523aabf6",
+    "name": "Nông nghiệp",
+    "code": "H52-KQ000405"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [
+    {
+      "id": "019e4d63-7e81-76ee-98fb-0fa853b79176",
+      "name": "Cơ quan chuyên môn về Nông nghiệp và Môi trường thuộc UBND cấp xã",
+      "code": "CQCM-NNMT-CAPXA"
+    }
+  ],
+  "departmentsAuthority": [
+    {
+      "id": "01a17cd9-a562-71d8-9800-b5bbab5cee6b",
+      "name": "Chủ tịch Ủy ban nhân dân cấp xã",
+      "code": "CQCM-NNMT-CHUTICHXA"
+    }
+  ],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [],
+  "unitGroupAuthorityIds": [],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [],
+  "unitGroupsAuthority": [],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "01a23ef6-d2ce-736c-bdab-99a1ce78cc4a",
+      "name": "Nghị quyết số 42/2026/NQ-HĐND ngày 19/11/2026 của Hội đồng nhân dân tỉnh Sơn La quy định một số chính sách hỗ trợ phát triển nông nghiệp trên địa bàn tỉnh Sơn La giai đoạn 2026 - 2030",
+      "code": "42/2026/NQ-HĐND"
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a23ef8-fb6c-73b6-a003-9c738e4ff1f8",
+      "name": "Quyết định phê duyệt hỗ trợ theo Mẫu số 03 (Nghị quyết số 42/2026/NQ-HĐND)",
+      "code": "H52-KQ000170"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+      "name": "Tổ chức (không bao gồm doanh nghiệp, HTX)",
+      "code": "ĐT9"
+    },
+    {
+      "id": "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+      "name": "Doanh nghiệp",
+      "code": "ĐT2"
+    },
+    {
+      "id": "019b6992-72d8-7737-b634-a4a57284e881",
+      "name": "Hợp tác xã",
+      "code": "DT11"
+    },
+    {
+      "id": "019b698a-6087-75ab-84ce-69f9a05c4feb",
+      "name": "Công dân Việt Nam",
+      "code": "ĐT1"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a88-732b-8b23-90f0216d78e2",
+  "departmentPromulgateCode": "H52",
+  "departmentPromulgateName": "UBND tỉnh Sơn La",
+  "cases": [
+    {
+      "id": "01a263ae-0b50-70eb-af76-4ca1929de9a4",
+      "name": "Hỗ trợ phát triển nông nghiệp hữu cơ, truy xuất nguồn gốc, tàu bay không người lái và điện mặt trời",
+      "code": "1.117237.01",
+      "processingDay": {
+        "qty": 19,
+        "type": "WORKING_DAY"
+      },
+      "profileComponents": []
+    }
+  ],
+  "fees": [],
+  "createdAt": 1796574330873,
+  "updatedAt": 1796574330873,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "Cơ quan chuyên môn về Nông nghiệp và Môi trường thuộc UBND cấp xã",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "Bộ phận tiếp nhận và trả kết quả tại Trung tâm Phục vụ hành chính công cấp xã",
+  "delegatedAgencies": "Chủ tịch Ủy ban nhân dân cấp xã",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "a) Hỗ trợ sản xuất sản phẩm hữu cơ được chứng nhận: sản phẩm do chính tổ chức, cá nhân đề nghị hỗ trợ sản xuất trên địa bàn tỉnh; có giấy chứng nhận sản phẩm phù hợp tiêu chuẩn quốc gia về nông nghiệp hữu cơ hoặc tiêu chuẩn quốc tế, khu vực, nước ngoài về nông nghiệp hữu cơ theo quy định tại Điều 8, Điều 9 Nghị định số 109/2018/NĐ-CP, còn hiệu lực tại thời điểm tiêu thụ; có hồ sơ minh chứng khối lượng sản phẩm tiêu thụ trong nước. b) Hỗ trợ xây dựng hệ thống truy xuất nguồn gốc đối với cây trồng lâu năm chủ lực của tỉnh: dữ liệu về chủ thể sản xuất, vị trí, diện tích, giống, nhật ký sản xuất được cập nhật đầy đủ, chính xác và đã kết nối, tích hợp với hệ thống dữ liệu dùng chung của tỉnh. c) Hỗ trợ sử dụng tàu bay không người lái trong sản xuất nông nghiệp: tàu bay không người lái có Giấy chứng nhận đăng ký còn hiệu lực, người điều khiển có giấy phép, chứng chỉ điều khiển theo quy định; có hợp đồng dịch vụ hoặc phương án sử dụng phục vụ vùng nguyên liệu với diện tích tối thiểu 700 ha/năm trên địa bàn tỉnh; hỗ trợ sau khi tàu bay được đưa vào sử dụng 06 tháng. d) Hỗ trợ chi phí chứng nhận sản phẩm hữu cơ: giấy chứng nhận còn hiệu lực, do tổ chức chứng nhận được công nhận theo tiêu chuẩn tương ứng cấp; chi phí chứng nhận chưa được hỗ trợ từ ngân sách nhà nước theo chính sách khác; hỗ trợ sau khi được cấp giấy chứng nhận. đ) Hỗ trợ điểm giới thiệu, bán hàng sản phẩm hữu cơ: tổ chức, cá nhân trực tiếp quản lý điểm giới thiệu, bán hàng; sản phẩm trưng bày, bán tại điểm có giấy chứng nhận còn hiệu lực; có hợp đồng thuê hoặc quyền sử dụng đất, sở hữu tài sản; hỗ trợ sau khi hoàn thành đầu tư và được cơ quan chủ trì thẩm định kiểm tra, nghiệm thu. e) Hỗ trợ chi phí truyền thông, quảng cáo sản phẩm hữu cơ trong nước: sản phẩm được truyền thông, quảng cáo có giấy chứng nhận còn hiệu lực tại thời điểm thực hiện; nội dung phù hợp phạm vi giấy chứng nhận và quy định của pháp luật về quảng cáo, ghi nhãn sản phẩm; có hợp đồng, hóa đơn, chứng từ hợp lệ và sản phẩm truyền thông, quảng cáo đã thực hiện; nội dung đề nghị chưa được hỗ trợ từ ngân sách nhà nước khác. g) Hỗ trợ lắp đặt hệ thống điện mặt trời tự sản xuất, tự tiêu thụ trực tiếp phục vụ sản xuất nông nghiệp: hệ thống là nguồn điện tự sản xuất, tự tiêu thụ đã thực hiện thông báo hoặc đăng ký theo quy định của pháp luật về điện lực đối với trường hợp phải thông báo, đăng ký; bảo đảm quy định về an toàn điện, phòng cháy, chữa cháy; chưa được hỗ trợ theo chính sách khác của tỉnh về phát triển điện mặt trời mái nhà tự sản xuất, tự tiêu thụ; hỗ trợ sau khi hệ thống được đưa vào sử dụng và được cơ quan chủ trì thẩm định kiểm tra, nghiệm thu.",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a23ef9-aef3-7357-ae06-370b9d294c24",
+    "proposalNumber": "3044/QĐ-UBND",
+    "decisionDate": 1796490000000,
+    "decisionNumber": null,
+    "publicationDate": 1796574330769,
+    "issuingAgency": {
+      "id": "019d2be3-6a88-732b-8b23-90f0216d78e2",
+      "name": "UBND tỉnh Sơn La"
+    },
+    "proposalType": "SPECIFIC"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": true,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_SUBMISSION_PLACE",
+        "ONLINE",
+        "AT_HOME"
+      ]
+    }
+  ]
+}

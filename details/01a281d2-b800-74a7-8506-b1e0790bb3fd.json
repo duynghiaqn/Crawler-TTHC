@@ -1,0 +1,212 @@
+{
+  "id": "01a281d2-b800-74a7-8506-b1e0790bb3fd",
+  "code": "1.117341",
+  "codeNotation": "1.117341",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "Bước 1: Cá nhân lập tờ khai theo Mẫu số 02 Phụ lục ban hành kèm theo Nghị\nđịnh số 188/2025/NĐ-CP của Chính phủ, nộp hồ sơ trực tiếp hoặc qua dịch vụ bưu\nchính đến Trung tâm Phục vụ hành chính công thuộc Ủy ban nhân dân cấp xã nơi\nthường trú hoặc nộp hồ sơ trực tuyến trên Cổng Dịch vụ công quốc gia."
+    },
+    {
+      "name": "",
+      "description": "Bước 2: Ủy ban nhân dân cấp xã, phường, đặc khu căn cứ Tờ khai tham gia,\nđiều chỉnh thông tin bảo hiểm y tế và các giấy tờ làm căn cứ xác định đối tượng\ntham gia bảo hiểm y tế quy định tại Điều 5 Thông tư 28/2026/TT-BNV ngày\n23/10/2026 của Bộ Nội vụ để rà soát, thống kê; lập danh sách đối tượng tham gia\nbảo hiểm y tế theo Mẫu số 03 Phụ lục ban hành kèm theo Nghị định số\n188/2025/NĐ-CP; phê duyệt danh sách và gửi danh sách đã được phê duyệt kèm\ntheo dữ liệu điện tử cho cơ quan bảo hiểm xã hội cơ sở theo phân cấp để thực hiện\ncấp thẻ bảo hiểm y tế theo trình tự, thủ tục quy định tại Điều 11 Nghị định số\n188/2025/NĐ-CP."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": "không quy định",
+      "processingTimeUnit": "OTHER",
+      "description": "Trực tiếp hoặc qua dịch vụ bưu chính hoặc trực tuyến. Không quy định thời gian",
+      "fees": []
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": "không quy định",
+      "processingTimeUnit": "OTHER",
+      "description": "Trực tiếp hoặc qua dịch vụ bưu chính hoặc trực tuyến. Không quy định thời gian",
+      "fees": []
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": "không quy định",
+      "processingTimeUnit": "OTHER",
+      "description": "Trực tiếp hoặc qua dịch vụ bưu chính hoặc trực tuyến. Không quy định thời gian",
+      "fees": []
+    }
+  ],
+  "description": "- Đáp ứng điều kiện thuộc một trong các nhóm đối tượng tham gia bảo hiểm y tế\ndo ngân sách nhà nước đóng quy định tại Điều 2 Thông tư số 28/2026/TT-BNV.\n- Mỗi người chỉ được xác lập 01 (một) thông tin đối tượng tham gia bảo hiểm\ny tế; người thuộc nhiều đối tượng quy định tại Điều 2 Thông tư số 28/2026/TTBNV thì lập danh sách theo đối tượng có mức hưởng bảo hiểm y tế cao nhất.",
+  "name": "Lập danh sách đối tượng tham gia bảo hiểm y tế đang sinh sống tại cộng đồng thuộc phạm vi quản lý nhà nước\ncủa Bộ Nội vụ",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a281cf-e900-779f-a8dc-63ba900a69ad",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "- Tờ khai tham gia, điều chỉnh thông tin bảo hiểm y tế theo Mẫu số 02 Phụ lục ban hành kèm theo Nghị định số 188/2025/NĐ-CP của Chính phủ.",
+          "code": "G09-KQ003210400",
+          "attachments": [
+            {
+              "id": "01a281d6-f9f4-720b-9262-7f314b326c8a",
+              "fileName": "Mẫu số 02.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a281d6-f9f4-720b-9262-7f314b326c8a/Mẫu số 02.docx"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "ASSIGNED_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": false,
+  "type": "STANDARD",
+  "isWard": true,
+  "isProvince": false,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": false,
+  "isSharedService": false,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "019d2bbb-69ee-7079-a6b2-69537515e51b"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "019d2bb3-5d84-71c5-b672-49499e22ddad",
+    "019e1a33-d365-7413-8667-bbbb7d7de2ea",
+    "01a281d4-6a8e-709c-941b-d32c737d7a90"
+  ],
+  "resultIds": [
+    "01a281d1-d753-74dc-8b2b-e4a7251d4a76"
+  ],
+  "subjectTypeIds": [
+    "019b698a-6087-75ab-84ce-69f9a05c4feb"
+  ],
+  "departmentExecutingIds": [],
+  "departmentAuthorityIds": [],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "019d2bbb-69ee-7079-a6b2-69537515e51b",
+      "name": "Người có công",
+      "code": "G09.21_CNCC"
+    }
+  ],
+  "category": {
+    "id": "019d2bbb-69ee-7079-a6b2-69537515e51b",
+    "name": "Người có công",
+    "code": "G09.21_CNCC"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [],
+  "departmentsAuthority": [],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [
+    "019d9015-9d25-73eb-a102-a33e4fe610da"
+  ],
+  "unitGroupAuthorityIds": [],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [
+    {
+      "id": "019d9015-9d25-73eb-a102-a33e4fe610da",
+      "name": "Ủy ban nhân dân cấp xã"
+    }
+  ],
+  "unitGroupsAuthority": [],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "019e1a33-d365-7413-8667-bbbb7d7de2ea",
+      "name": "quy định chi tiết và hướng dẫn thi hành một số điều của Luật Bảo hiểm y tế",
+      "code": "Nghị định số 188/2025/NĐ-CP "
+    },
+    {
+      "id": "019d2bb3-5d84-71c5-b672-49499e22ddad",
+      "name": "Luật 25/2008/QH12 - Bảo hiểm y tế",
+      "code": "25/2008/QH12"
+    },
+    {
+      "id": "01a281d4-6a8e-709c-941b-d32c737d7a90",
+      "name": "Hướng dẫn xác định, lập danh sách đối tượng tham gia bảo hiểm y tế thuộc phạm vi quản lý nhà nước của Bộ Nội vụ",
+      "code": "28/2026/TT-BNV"
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a281d1-d753-74dc-8b2b-e4a7251d4a76",
+      "name": "Danh sách đối tượng tham gia bảo hiểm y tế được Ủy ban nhân dân cấp xã, phường, đặc khu phê duyệt (theo Mẫu số 03 Phụ lục ban hành kèm theo Nghị định số 188/2025/NĐ-CP) và chuyển cơ quan Bảo hiểm xã hội để cấp thẻ bảo hiểm y tế.",
+      "code": "KQ.G09.001725"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698a-6087-75ab-84ce-69f9a05c4feb",
+      "name": "Công dân Việt Nam",
+      "code": "ĐT1"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a80-747a-9d0b-d22b7584413d",
+  "departmentPromulgateCode": "G09",
+  "departmentPromulgateName": "Bộ Nội vụ",
+  "cases": [],
+  "fees": [],
+  "createdAt": 1797561134073,
+  "updatedAt": 1797561134073,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "",
+  "delegatedAgencies": "",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "- Đáp ứng điều kiện thuộc một trong các nhóm đối tượng tham gia bảo hiểm y tế\ndo ngân sách nhà nước đóng quy định tại Điều 2 Thông tư số 28/2026/TT-BNV.\n- Mỗi người chỉ được xác lập 01 (một) thông tin đối tượng tham gia bảo hiểm\ny tế; người thuộc nhiều đối tượng quy định tại Điều 2 Thông tư số 28/2026/TTBNV thì lập danh sách theo đối tượng có mức hưởng bảo hiểm y tế cao nhất.",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a281ca-1b37-7792-ac60-fe1ad43cd11d",
+    "proposalNumber": "1555/QĐ-BNV",
+    "decisionDate": 1797094800000,
+    "decisionNumber": null,
+    "publicationDate": 1797561133957,
+    "issuingAgency": {
+      "id": "019d2be3-6a80-747a-9d0b-d22b7584413d",
+      "name": "Bộ Nội vụ"
+    },
+    "proposalType": "STANDARD"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": true,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,697 @@
+{
+  "id": "01a278ce-4870-70c7-b0ec-95fd984535d2",
+  "code": "1.117325",
+  "codeNotation": "1.117325",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "Bước 1: Người yêu cầu đăng ký nộp hồ sơ đến Trung tâm Phục vụ hành chính công.\nBước 2: Cơ quan tiếp nhận hồ sơ thực hiện: \n- Kiểm tra tính đầy đủ của thành phần hồ sơ; cấp Giấy tiếp nhận hồ sơ và hẹn trả kết quả.\nTrường hợp chưa đầy đủ thành phần hồ sơ thì trả hồ sơ kèm Phiếu yêu cầu bổ sung, hoàn thiện hồ sơ để người yêu cầu đăng ký hoàn thiện, bổ sung theo quy định.\nBước 3: Trung tâm Phục vụ hành chính công chuyển hồ sơ đến Văn phòng đăng ký đất đai/Chi nhánh Văn phòng Đăng ký đất.\nBước 4: Văn phòng đăng ký đất đai/Chi nhánh Văn phòng Đăng ký đất thực hiện kiểm tra điều kiện giải quyết theo quy định, trường hợp không đủ điều kiện thì trả lại hồ sơ.\na) Thông báo bằng văn bản về việc hủy đăng ký cho người sử dụng đất, chủ sở hữu tài sản gắn liền với đất (đối với trường hợp người nộp hồ sơ không giữ giấy chứng nhận) và các bên có liên quan. Văn bản thông báo phải nêu rõ căn cứ hủy kết quả đăng ký và thể hiện nội dung yêu cầu người đang giữ Giấy chứng nhận nộp lại giấy này để Văn phòng đăng ký đất đai thực hiện việc hủy kết quả đăng ký biến động.\nTrường hợp Giấy chứng nhận không được nộp lại thì việc hủy kết quả đăng ký đất đai vẫn có hiệu lực;\nb) Cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất hoặc xác nhận biến động vào Giấy chứng nhận đã cấp theo nội dung hủy kết quả đăng ký biến động;\nc) Chỉnh lý, cập nhật biến động vào hồ sơ địa chính, cơ sở dữ liệu đất đai; trao Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất hoặc gửi cơ quan tiếp nhận hồ sơ để trao cho người được cấp.\nTrường hợp giấy chứng nhận được cấp do nhận chuyển quyền trước ngày 01 tháng 7 năm 2004 chưa xác định cụ thể diện tích đất ở (bao gồm cả trường hợp xác nhận thay đổi trên giấy chứng nhận hoặc cấp giấy chứng nhận mới) thì Văn phòng Đăng ký đất đai gửi văn bản xin ý kiến và thực hiện các công việc trên sau khi có ý kiến về việc xác định lại diện tích đất ở trên giấy chứng nhận đã cấp của cơ quan có thẩm quyền cấp giấy chứng nhận lần đầu."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 8,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Đối với các xã, phường đồng bằng, trung du",
+      "fees": [
+        {
+          "type": "SERVICE_FEE",
+          "value": 14000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "LỆ PHÍ nộp Trực tiếp-Chứng nhận đăng ký biến động về đất đai-Cá nhân (II.4.3)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "SERVICE_FEE",
+          "value": 30000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "LỆ PHÍ nộp Trực tiếp-Chứng nhận đăng ký biến động về đất đai-Tổ chức (II.4.3)",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 8,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Đối với các xã, phường đồng bằng, trung du",
+      "fees": [
+        {
+          "type": "SERVICE_FEE",
+          "value": 14000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "LỆ PHÍ nộp Trực tiếp-Chứng nhận đăng ký biến động về đất đai-Cá nhân (II.4.3)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "SERVICE_FEE",
+          "value": 30000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "LỆ PHÍ nộp Trực tiếp-Chứng nhận đăng ký biến động về đất đai-Tổ chức (II.4.3)",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 8,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Đối với các xã, phường đồng bằng, trung du",
+      "fees": [
+        {
+          "type": "SERVICE_FEE",
+          "value": null,
+          "currencyId": "",
+          "attachment": null,
+          "description": "Không quy định"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 18,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Đối với các xã miền núi, vùng sâu, vùng xa, vùng có điều kiện kinh tế - xã hội khó khăn, vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn",
+      "fees": [
+        {
+          "type": "SERVICE_FEE",
+          "value": null,
+          "currencyId": "",
+          "attachment": null,
+          "description": "Không quy định"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 18,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Đối với các xã miền núi, vùng sâu, vùng xa, vùng có điều kiện kinh tế - xã hội khó khăn, vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn",
+      "fees": [
+        {
+          "type": "SERVICE_FEE",
+          "value": 14000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "LỆ PHÍ nộp Trực tiếp-Chứng nhận đăng ký biến động về đất đai-Cá nhân (II.4.3)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "SERVICE_FEE",
+          "value": 30000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "LỆ PHÍ nộp Trực tiếp-Chứng nhận đăng ký biến động về đất đai-Tổ chức (II.4.3)",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 18,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Đối với các xã miền núi, vùng sâu, vùng xa, vùng có điều kiện kinh tế - xã hội khó khăn, vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn",
+      "fees": [
+        {
+          "type": "SERVICE_FEE",
+          "value": 14000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "LỆ PHÍ nộp Trực tiếp-Chứng nhận đăng ký biến động về đất đai-Cá nhân (II.4.3)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "SERVICE_FEE",
+          "value": 30000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "LỆ PHÍ nộp Trực tiếp-Chứng nhận đăng ký biến động về đất đai-Tổ chức (II.4.3)",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    }
+  ],
+  "description": "",
+  "name": "Huỷ kết quả đăng ký biến động trên giấy chứng nhận",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a277ee-ebf5-748b-8162-5db54a63b73b",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Đơn đăng ký biến động đất đai, tài sản gắn liền với đất theo Mẫu số 18 tại Phụ lục IV ban hành kèm theo Quyết định số 104/2026/QĐ-UBND.",
+          "code": "TPHS.H05.0006",
+          "attachments": [
+            {
+              "id": "01a27856-6060-73af-99ed-62244a170cb3",
+              "fileName": "Mẫu số 18 Đơn đăng ký biến động đất đai, tài sản gắn liền với đất.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a27856-6060-73af-99ed-62244a170cb3/Mẫu số 18 Đơn đăng ký biến động đất đai, tài sản gắn liền với đất.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a27834-ade3-72db-83b7-1b219cfcfd8d",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Bản án, quyết định của Tòa án có hiệu lực pháp luật có quyết định về việc đăng ký biến động đất đai phải bị hủy toàn bộ hoặc một phần;",
+          "code": "TPHS.H05.0078",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a27835-6e43-775a-b6e4-5213fba3696d",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Quyết định của cơ quan nhà nước có thẩm quyền về giải quyết tranh chấp đất đai, khiếu nại, tố cáo về đất đai có nội dung phải hủy toàn bộ hoặc một phần kết quả đăng ký biến động đất đai;",
+          "code": "TPHS.H05.0079",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a27835-a1d1-7618-9b91-1e3aaec737eb",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Quyết định hoặc phán quyết của Trọng tài thương mại Việt Nam về giải quyết tranh chấp giữa các bên phát sinh từ hoạt động thương mại liên quan đến đất đai có nội dung phải hủy toàn bộ hoặc một phần kết quả đăng ký biến động đất đai.",
+          "code": "TPHS.H05.0080",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a27836-75bc-72c8-bd98-c4d51b827dbb",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Giấy chứng nhận quyền sử dụng đất (nếu có).",
+          "code": "TPHS.H05.0081",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a27836-a4e6-746a-b162-e9c8528758bc",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Văn bản về việc ủy quyền theo quy định của pháp luật về dân sự đối với trường hợp thực hiện thủ tục thông qua người đại diện.",
+          "code": "TPHS.H05.0082",
+          "attachments": []
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "ASSIGNED_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": false,
+  "type": "SPECIFIC",
+  "isWard": false,
+  "isProvince": true,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": false,
+  "isSharedService": true,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "019d2bbb-69ee-7079-a6b3-02acce6471b7"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "019fa1e8-86a6-71df-9b88-c4f1e3d6e389",
+    "01a27280-d5ab-740e-b18d-2e14ccfc15ec"
+  ],
+  "resultIds": [
+    "01a2785c-35ae-763f-9c22-ea0b7ff6bb33"
+  ],
+  "subjectTypeIds": [
+    "019b698a-6087-75ab-84ce-69f9a05c4feb",
+    "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+    "019b6990-a906-76be-90f0-08d93db85329",
+    "019b6992-72d8-7737-b634-a4a57284e881",
+    "01a272b1-58b2-73ed-a612-67eafe72c86a",
+    "01a272d0-56fe-737d-bfbf-c4739df96da9",
+    "01a277ce-f3ba-7649-a571-453a8614c51d"
+  ],
+  "departmentExecutingIds": [
+    "019d2be3-6a84-779d-b3f1-c79233d97192",
+    "019d2be3-6a84-779d-b3f1-cfcba825bb8e",
+    "019d2be3-6a84-779d-b3f1-d099105d07a7",
+    "019d2be3-6a84-779d-b3f1-d7931bda311f",
+    "019d2be3-6a84-779d-b3f1-d89a3153d596",
+    "019d2be3-6a84-779d-b3f1-dd50eaed3353",
+    "019d2be3-6a84-779d-b3f1-e06b250cd6af",
+    "019d2be3-6a84-779d-b3f1-e4f43d1860e0",
+    "019d2be3-6a84-779d-b3f1-e951e7537a21",
+    "019d2be3-6a84-779d-b3f1-efa416f22c1e",
+    "019d2be3-6a84-779d-b3f1-f31f44536516",
+    "019d2be3-6a84-779d-b3f1-fa935d7cd29c",
+    "019d2be3-6a85-74ec-a32e-0a181aee8c0d",
+    "019d2be3-6a85-74ec-a32e-0dc3fdce9719",
+    "019d2be3-6a85-74ec-a32e-19ecd19516dd",
+    "019d2be3-6a85-74ec-a32e-1e6458188716",
+    "019d2be3-6a85-74ec-a32e-22fd4b49e804",
+    "019d2be3-6a85-74ec-a32e-276cbe3ce6d8",
+    "019d2be3-6a85-74ec-a32e-28dff694688b"
+  ],
+  "departmentAuthorityIds": [
+    "019d2be3-6a84-779d-b3f1-6b5e24bd8ae8",
+    "019d2be3-6a84-779d-b3f1-6d89207062a7",
+    "019d2be3-6a84-779d-b3f1-710f2bc1c6f2",
+    "019d2be3-6a84-779d-b3f1-77dce53838aa",
+    "019d2be3-6a84-779d-b3f1-79c66d825748",
+    "019d2be3-6a84-779d-b3f1-7d4e826ba5be",
+    "019d2be3-6a84-779d-b3f1-81e03406b1af",
+    "019d2be3-6a84-779d-b3f1-8501522cc286",
+    "019d2be3-6a84-779d-b3f1-8821957e13b9",
+    "019d2be3-6a84-779d-b3f1-93000ddaed48",
+    "019d2be3-6a84-779d-b3f1-a64897d113d7",
+    "019d2be3-6a84-779d-b3f1-c79233d97192",
+    "019d2be3-6a84-779d-b3f1-cfcba825bb8e",
+    "019d2be3-6a84-779d-b3f1-d099105d07a7",
+    "019d2be3-6a84-779d-b3f1-d7931bda311f",
+    "019d2be3-6a84-779d-b3f1-d89a3153d596",
+    "019d2be3-6a84-779d-b3f1-dd50eaed3353",
+    "019d2be3-6a84-779d-b3f1-e06b250cd6af",
+    "019d2be3-6a84-779d-b3f1-e4f43d1860e0",
+    "019d2be3-6a84-779d-b3f1-e951e7537a21",
+    "019d2be3-6a84-779d-b3f1-efa416f22c1e",
+    "019d2be3-6a84-779d-b3f1-f31f44536516",
+    "019d2be3-6a84-779d-b3f1-fa935d7cd29c",
+    "019d2be3-6a85-74ec-a32e-0a181aee8c0d",
+    "019d2be3-6a85-74ec-a32e-0dc3fdce9719",
+    "019d2be3-6a85-74ec-a32e-19ecd19516dd",
+    "019d2be3-6a85-74ec-a32e-1e6458188716",
+    "019d2be3-6a85-74ec-a32e-22fd4b49e804",
+    "019d2be3-6a85-74ec-a32e-276cbe3ce6d8",
+    "019d2be3-6a85-74ec-a32e-28dff694688b"
+  ],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "019d2bbb-69ee-7079-a6b3-02acce6471b7",
+      "name": "Đất đai",
+      "code": "G13-TN02"
+    }
+  ],
+  "category": {
+    "id": "019d2bbb-69ee-7079-a6b3-02acce6471b7",
+    "name": "Đất đai",
+    "code": "G13-TN02"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [
+    {
+      "id": "019d2be3-6a84-779d-b3f1-cfcba825bb8e",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Yên Thế",
+      "code": "H05.34.44.10"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-e06b250cd6af",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường Bắc Ninh",
+      "code": "H05.34.44.15"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-e4f43d1860e0",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường Từ Sơn",
+      "code": "H05.34.44.16"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-e951e7537a21",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường Quế Võ",
+      "code": "H05.34.44.17"
+    },
+    {
+      "id": "019d2be3-6a85-74ec-a32e-0a181aee8c0d",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Tiên Du",
+      "code": "H05.34.44.21"
+    },
+    {
+      "id": "019d2be3-6a85-74ec-a32e-0dc3fdce9719",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Yên Phong",
+      "code": "H05.34.44.22"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-d7931bda311f",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên xã Tân Yên",
+      "code": "H05.34.44.12"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-fa935d7cd29c",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Lương Tài",
+      "code": "H05.34.44.20"
+    },
+    {
+      "id": "019d2be3-6a85-74ec-a32e-19ecd19516dd",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường xã Bắc Giang",
+      "code": "H05.34.44.5"
+    },
+    {
+      "id": "019d2be3-6a85-74ec-a32e-1e6458188716",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường Việt Yên",
+      "code": "H05.34.44.6"
+    },
+    {
+      "id": "019d2be3-6a85-74ec-a32e-276cbe3ce6d8",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên xã Lục Ngạn",
+      "code": "H05.34.44.8"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-c79233d97192",
+      "name": "Văn phòng đăng ký đất đai Bắc Ninh",
+      "code": "H05.34.44"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-d099105d07a7",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Lạng Giang",
+      "code": "H05.34.44.11"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-d89a3153d596",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên xã Sơn Động",
+      "code": "H05.34.44.13"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-dd50eaed3353",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Hiệp Hòa",
+      "code": "H05.34.44.14"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-efa416f22c1e",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường Thuận Thành",
+      "code": "H05.34.44.18"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-f31f44536516",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Gia Bình",
+      "code": "H05.34.44.19"
+    },
+    {
+      "id": "019d2be3-6a85-74ec-a32e-22fd4b49e804",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường xã Chũ",
+      "code": "H05.34.44.7"
+    },
+    {
+      "id": "019d2be3-6a85-74ec-a32e-28dff694688b",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Lục Nam",
+      "code": "H05.34.44.9"
+    }
+  ],
+  "departmentsAuthority": [
+    {
+      "id": "019d2be3-6a84-779d-b3f1-cfcba825bb8e",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Yên Thế",
+      "code": "H05.34.44.10"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-e06b250cd6af",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường Bắc Ninh",
+      "code": "H05.34.44.15"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-e4f43d1860e0",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường Từ Sơn",
+      "code": "H05.34.44.16"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-e951e7537a21",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường Quế Võ",
+      "code": "H05.34.44.17"
+    },
+    {
+      "id": "019d2be3-6a85-74ec-a32e-0a181aee8c0d",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Tiên Du",
+      "code": "H05.34.44.21"
+    },
+    {
+      "id": "019d2be3-6a85-74ec-a32e-0dc3fdce9719",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Yên Phong",
+      "code": "H05.34.44.22"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-d7931bda311f",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên xã Tân Yên",
+      "code": "H05.34.44.12"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-fa935d7cd29c",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Lương Tài",
+      "code": "H05.34.44.20"
+    },
+    {
+      "id": "019d2be3-6a85-74ec-a32e-19ecd19516dd",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường xã Bắc Giang",
+      "code": "H05.34.44.5"
+    },
+    {
+      "id": "019d2be3-6a85-74ec-a32e-1e6458188716",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường Việt Yên",
+      "code": "H05.34.44.6"
+    },
+    {
+      "id": "019d2be3-6a85-74ec-a32e-276cbe3ce6d8",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên xã Lục Ngạn",
+      "code": "H05.34.44.8"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-6b5e24bd8ae8",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường xã Chũ",
+      "code": "H05.34.36.10"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-c79233d97192",
+      "name": "Văn phòng đăng ký đất đai Bắc Ninh",
+      "code": "H05.34.44"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-d099105d07a7",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Lạng Giang",
+      "code": "H05.34.44.11"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-d89a3153d596",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên xã Sơn Động",
+      "code": "H05.34.44.13"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-dd50eaed3353",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Hiệp Hòa",
+      "code": "H05.34.44.14"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-efa416f22c1e",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường Thuận Thành",
+      "code": "H05.34.44.18"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-f31f44536516",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Gia Bình",
+      "code": "H05.34.44.19"
+    },
+    {
+      "id": "019d2be3-6a85-74ec-a32e-22fd4b49e804",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường xã Chũ",
+      "code": "H05.34.44.7"
+    },
+    {
+      "id": "019d2be3-6a85-74ec-a32e-28dff694688b",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Lục Nam",
+      "code": "H05.34.44.9"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-79c66d825748",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường Hiệp hòa",
+      "code": "H05.34.36.5"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-a64897d113d7",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường Lương Tài",
+      "code": "H05.34.37.6"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-6d89207062a7",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường Lạng Giang",
+      "code": "H05.34.36.2"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-710f2bc1c6f2",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên xã Tân yên",
+      "code": "H05.34.36.3"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-81e03406b1af",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên xã Lục Nam",
+      "code": "H05.34.36.7"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-8501522cc286",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên xã Lục Ngạn",
+      "code": "H05.34.36.8"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-8821957e13b9",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên xã Sơn Động",
+      "code": "H05.34.36.9"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-93000ddaed48",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường Bắc Ninh",
+      "code": "H05.34.37.1"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-77dce53838aa",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên phường xã Việt Yên",
+      "code": "H05.34.36.4"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f1-7d4e826ba5be",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai liên xã Yên Thế",
+      "code": "H05.34.36.6"
+    }
+  ],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [],
+  "unitGroupAuthorityIds": [],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [],
+  "unitGroupsAuthority": [],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "019fa1e8-86a6-71df-9b88-c4f1e3d6e389",
+      "name": "Nghị quyết số 86/2025/NQ-HĐND Quy định mức thu, miễn, giảm, thu, nộp, quản lý và sử dụng một số loại phí và lệ phí trên địa bàn tỉnh Bắc Ninh",
+      "code": "86/2025/NQ-HĐND"
+    },
+    {
+      "id": "01a27280-d5ab-740e-b18d-2e14ccfc15ec",
+      "name": "Về việc Ban hành Quy định về trình tự, thủ tục hành chính về đất đai áp dụng trên địa bàn thành phố Bắc Ninh",
+      "code": "104/2026/QĐ-UBND."
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a2785c-35ae-763f-9c22-ea0b7ff6bb33",
+      "name": "Giấy chứng nhận",
+      "code": "KQ.H05.0003"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698a-6087-75ab-84ce-69f9a05c4feb",
+      "name": "Công dân Việt Nam",
+      "code": "ĐT1"
+    },
+    {
+      "id": "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+      "name": "Doanh nghiệp",
+      "code": "ĐT2"
+    },
+    {
+      "id": "019b6992-72d8-7737-b634-a4a57284e881",
+      "name": "Hợp tác xã",
+      "code": "DT11"
+    },
+    {
+      "id": "01a272d0-56fe-737d-bfbf-c4739df96da9",
+      "name": "Tổ chức trong nước, tổ chức tôn giáo, tổ chức tôn giáo trực thuộc, tổ chức nước ngoài có chức năng ngoại giao, tổ chức kinh tế có vốn đầu tư nước ngoài; tổ chức nước ngoài, cá nhân nước ngoài.",
+      "code": "ĐT23"
+    },
+    {
+      "id": "01a277ce-f3ba-7649-a571-453a8614c51d",
+      "name": "Cá nhân, cộng đồng dân cư",
+      "code": "ĐT24"
+    },
+    {
+      "id": "01a272b1-58b2-73ed-a612-67eafe72c86a",
+      "name": "Tổ chức, cá nhân.",
+      "code": "ĐT 22"
+    },
+    {
+      "id": "019b6990-a906-76be-90f0-08d93db85329",
+      "name": "Doanh nghiệp Việt Nam",
+      "code": "ĐT8"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a84-779d-b3ed-9649c4f016cd",
+  "departmentPromulgateCode": "H05",
+  "departmentPromulgateName": "UBND thành phố Bắc Ninh",
+  "cases": [
+    {
+      "id": "01a28842-17bd-769e-940b-54825add1bdb",
+      "name": "Huỷ kết quả đăng ký biến động trên giấy chứng nhận",
+      "code": "1.117325.01",
+      "processingDay": {
+        "qty": 18,
+        "type": "WORKING_DAY"
+      },
+      "profileComponents": []
+    }
+  ],
+  "fees": [],
+  "createdAt": 1797411768445,
+  "updatedAt": 1797411768445,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Yên Thế, Chi nhánh Văn phòng đăng ký đất đai liên phường Bắc Ninh, Chi nhánh Văn phòng đăng ký đất đai liên phường Từ Sơn, Chi nhánh Văn phòng đăng ký đất đai liên phường Quế Võ, Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Tiên Du, Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Yên Phong, Chi nhánh Văn phòng đăng ký đất đai liên xã Tân Yên, Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Lương Tài, Chi nhánh Văn phòng đăng ký đất đai liên phường xã Bắc Giang, Chi nhánh Văn phòng đăng ký đất đai liên phường Việt Yên, Chi nhánh Văn phòng đăng ký đất đai liên xã Lục Ngạn, Văn phòng đăng ký đất đai Bắc Ninh, Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Lạng Giang, Chi nhánh Văn phòng đăng ký đất đai liên xã Sơn Động, Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Hiệp Hòa, Chi nhánh Văn phòng đăng ký đất đai liên phường Thuận Thành, Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Gia Bình, Chi nhánh Văn phòng đăng ký đất đai liên phường xã Chũ, Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Lục Nam",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "Thực hiện nộp hồ sơ không phụ thuộc vào địa giới hành chính bằng một trong các hình thức sau:\na) Nộp trực tiếp hoặc thông qua dịch vụ bưu chính công ích đến một trong các địa điểm: Trung tâm Phục vụ hành chính công thành phố (tầng 1-2 giữa tòa A, B Khu liên cơ quan, Quảng trường 3/2, phường Bắc Giang); Điểm tiếp nhận và trả kết quả phường Kinh Bắc (số 31 Kinh Dương Vương, phường Kinh Bắc); Trung tâm Phục vụ hành chính công cấp xã.\nb) Nộp trực tuyến (một phần) trên Cổng Dịch vụ công quốc gia, địa chỉ: https://dichvucong.gov.vn.",
+  "delegatedAgencies": "Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Yên Thế, Chi nhánh Văn phòng đăng ký đất đai liên phường Bắc Ninh, Chi nhánh Văn phòng đăng ký đất đai liên phường Từ Sơn, Chi nhánh Văn phòng đăng ký đất đai liên phường Quế Võ, Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Tiên Du, Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Yên Phong, Chi nhánh Văn phòng đăng ký đất đai liên xã Tân Yên, Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Lương Tài, Chi nhánh Văn phòng đăng ký đất đai liên phường xã Bắc Giang, Chi nhánh Văn phòng đăng ký đất đai liên phường Việt Yên, Chi nhánh Văn phòng đăng ký đất đai liên xã Lục Ngạn, Chi nhánh Văn phòng đăng ký đất đai liên phường xã Chũ, Văn phòng đăng ký đất đai Bắc Ninh, Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Lạng Giang, Chi nhánh Văn phòng đăng ký đất đai liên xã Sơn Động, Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Hiệp Hòa, Chi nhánh Văn phòng đăng ký đất đai liên phường Thuận Thành, Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Gia Bình, Chi nhánh Văn phòng đăng ký đất đai liên phường xã Chũ, Chi nhánh Văn phòng đăng ký đất đai liên phường, xã Lục Nam, Chi nhánh Văn phòng đăng ký đất đai liên phường Hiệp hòa, Chi nhánh Văn phòng đăng ký đất đai liên phường Lương Tài, Chi nhánh Văn phòng đăng ký đất đai liên phường Lạng Giang, Chi nhánh Văn phòng đăng ký đất đai liên xã Tân yên, Chi nhánh Văn phòng đăng ký đất đai liên xã Lục Nam, Chi nhánh Văn phòng đăng ký đất đai liên xã Lục Ngạn, Chi nhánh Văn phòng đăng ký đất đai liên xã Sơn Động, Chi nhánh Văn phòng đăng ký đất đai liên phường Bắc Ninh, Chi nhánh Văn phòng đăng ký đất đai liên phường xã Việt Yên, Chi nhánh Văn phòng đăng ký đất đai liên xã Yên Thế",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a27e0a-04f1-73bf-8615-c5f7e4b6511b",
+    "proposalNumber": "3311/QĐ-UBND",
+    "decisionDate": 1797181200000,
+    "decisionNumber": null,
+    "publicationDate": 1797411767009,
+    "issuingAgency": {
+      "id": "019d2be3-6a84-779d-b3ed-9649c4f016cd",
+      "name": "UBND thành phố Bắc Ninh"
+    },
+    "proposalType": "SPECIFIC"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": true,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE"
+      ]
+    }
+  ]
+}

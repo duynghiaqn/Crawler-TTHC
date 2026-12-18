@@ -1,0 +1,382 @@
+{
+  "id": "01a27901-560e-7588-b5d6-4bfc835ee5cb",
+  "code": "1.117292",
+  "codeNotation": "1.117292",
+  "executionSteps": [
+    {
+      "name": "* Trường hợp 1: Cơ quan, người có thẩm quyền phát hiện Giấy chứng nhận đã cấp có sai sót.",
+      "description": "Văn phòng đăng ký đất đai hoặc Chi nhánh Văn phòng đăng ký đất đai theo thẩm quyền thực hiện các công việc sau:\n- Khai thác, sử dụng hồ sơ cấp Giấy chứng nhận để kiểm tra, lập biên bản kết luận về nội dung và nguyên nhân sai sót.\n- Thông báo cho người được cấp Giấy chứng nhận và đề nghị nộp lại bản gốc Giấy chứng nhận đã cấp để thực hiện đính chính.\n- Xác nhận nội dung đính chính trên Giấy chứng nhận đã cấp hoặc cấp mới Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất.\n- Chỉnh lý, cập nhật biến động vào hồ sơ địa chính, cơ sở dữ liệu đất đai; trao Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất hoặc gửi cơ quan tiếp nhận hồ sơ để trao cho người được cấp."
+    },
+    {
+      "name": "* Trường hợp 2: Người được cấp Giấy chứng nhận phát hiện Giấy chứng nhận đã cấp khi thực hiện thủ tục đăng ký biến động đất đai, tài sản gắn liền với đất có sai sót.",
+      "description": "Bước 1: Người được cấp Giấy chứng nhận nộp 01 bộ hồ sơ đề nghị đính chính Giấy chứng nhận đã cấp tại Trung tâm Phục vụ hành chính công cấp tỉnh hoặc Trung tâm Phục vụ hành chính công cấp xã hoặc Bộ phận tiếp nhận và trả kết quả của Chi nhánh Văn phòng Đăng ký đất đai.\nBước 2: Cơ quan tiếp nhận hồ sơ thực hiện: \n- Kiểm tra tính đầy đủ của thành phần hồ sơ và cấp Giấy tiếp nhận hồ sơ và hẹn trả kết quả. \nTrường hợp chưa đầy đủ thành phần hồ sơ thì trả hồ sơ kèm Phiếu yêu cầu bổ sung, hoàn thiện hồ sơ để người yêu cầu đăng ký hoàn thiện, bổ sung theo quy định.\n- Trung tâm Phục vụ hành chính công tiếp nhận, chuyển hồ sơ đến Văn phòng đăng ký đất đai hoặc Chi nhánh Văn phòng đăng ký đất đai theo thẩm quyền.\nBước 3: Văn phòng đăng ký đất đai, Chi nhánh Văn phòng đăng ký đất đai thực hiện: \n- Kiểm tra, lập biên bản kết luận về nội dung và nguyên nhân sai sót; \n- Xác nhận nội dung đính chính trên Giấy chứng nhận đã cấp hoặc cấp mới Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất;\n- Chỉnh lý, cập nhật biến động vào hồ sơ địa chính, cơ sở dữ liệu đất đai; trao Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất hoặc gửi cơ quan tiếp nhận hồ sơ để trao cho người được cấp"
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 8,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "- Trường hợp nộp trực tiếp: Người yêu cầu đăng ký nộp hồ sơ trực tiếp đến Trung tâm Phục vụ hành chính công tỉnh hoặc Trung tâm Phục vụ hành chính công cấp xã hoặc Bộ phận tiếp nhận và trả kết quả của Chi nhánh Văn phòng Đăng ký đất đai.\n- Thời hạn giải quyết: Không quá 08 ngày làm việc.\nĐối với các xã miền núi, vùng sâu, vùng xa, vùng có điều kiện kinh tế - xã hội khó khăn, vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn theo quy định tại khoản 5 Điều 3 Quyết định số 123/2026/QĐ-UBND ngày 26/9/2026 của Ủy ban nhân dân tỉnh Tuyên Quang, thời hạn giải quyết được tăng thêm 10 ngày làm việc (tổng thời gian không quá 18 ngày làm việc), trừ các phường: Mỹ Lâm, Minh Xuân, An Tường, Bình Thuận, Nông Tiến, Hà Giang 1, Hà Giang 2.\nThời gian giải quyết được tính kể từ ngày nhận được hồ sơ đầy đủ, hợp lệ; không bao gồm các khoảng thời gian quy định tại khoản 3 Điều 3 Quyết định số 123/2026/QĐ-UBND ngày 26/9/2026 của Ủy ban nhân dân tỉnh Tuyên Quang.\n- Thực hiện theo Nghị quyết số 19/2026/NQ-HĐND ngày 27/5/2026 của Hội đồng nhân dân tỉnh Tuyên Quang về quy định mức thu, đối tượng thu, chế độ thu, nộp, quản lý và sử dụng một số loại phí, lệ phí thuộc lĩnh vực tài nguyên và môi trường trên địa bàn tỉnh Tuyên Quang.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "Nghị quyết số 19/2026/NQ-HĐND ngày 27/5/2026 của Hội đồng nhân dân tỉnh Tuyên Quang về quy định mức thu, đối tượng thu, chế độ thu, nộp, quản lý và sử dụng một số loại phí, lệ phí thuộc lĩnh vực tài nguyên và môi trường trên địa bàn tỉnh Tuyên Quang.",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 8,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "- Trường hợp nộp qua Dịch vụ công trực tuyến (một phần): Người yêu cầu đăng ký truy cập Cổng Dịch vụ công quốc gia (http://dichvucong.gov.vn) và thực hiện đăng ký/đăng nhập tài khoản, xác thực định danh điện tử, chọn dịch vụ công, nộp hồ sơ trực tuyến theo hướng dẫn.\n- Thời hạn giải quyết: Không quá 08 ngày làm việc.\nĐối với các xã miền núi, vùng sâu, vùng xa, vùng có điều kiện kinh tế - xã hội khó khăn, vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn theo quy định tại khoản 5 Điều 3 Quyết định số 123/2026/QĐ-UBND ngày 26/9/2026 của Ủy ban nhân dân tỉnh Tuyên Quang, thời hạn giải quyết được tăng thêm 10 ngày làm việc (tổng thời gian không quá 18 ngày làm việc), trừ các phường: Mỹ Lâm, Minh Xuân, An Tường, Bình Thuận, Nông Tiến, Hà Giang 1, Hà Giang 2.\nThời gian giải quyết được tính kể từ ngày nhận được hồ sơ đầy đủ, hợp lệ; không bao gồm các khoảng thời gian quy định tại khoản 3 Điều 3 Quyết định số 123/2026/QĐ-UBND ngày 26/9/2026 của Ủy ban nhân dân tỉnh Tuyên Quang.\n- Thực hiện theo Nghị quyết số 19/2026/NQ-HĐND ngày 27/5/2026 của Hội đồng nhân dân tỉnh Tuyên Quang về quy định mức thu, đối tượng thu, chế độ thu, nộp, quản lý và sử dụng một số loại phí, lệ phí thuộc lĩnh vực tài nguyên và môi trường trên địa bàn tỉnh Tuyên Quang.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "Nghị quyết số 19/2026/NQ-HĐND ngày 27/5/2026 của Hội đồng nhân dân tỉnh Tuyên Quang về quy định mức thu, đối tượng thu, chế độ thu, nộp, quản lý và sử dụng một số loại phí, lệ phí thuộc lĩnh vực tài nguyên và môi trường trên địa bàn tỉnh Tuyên Quang.",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 8,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "- Trường hợp gửi qua dịch vụ bưu chính công ích: Người yêu cầu đăng ký gửi qua dịch vụ BCCI (bưu chính công ích) đến Trung tâm Phục vụ hành chính công tỉnh hoặc Trung tâm Phục vụ hành chính công cấp xã.\n- Thời hạn giải quyết: Không quá 08 ngày làm việc.\nĐối với các xã miền núi, vùng sâu, vùng xa, vùng có điều kiện kinh tế - xã hội khó khăn, vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn theo quy định tại khoản 5 Điều 3 Quyết định số 123/2026/QĐ-UBND ngày 26/9/2026 của Ủy ban nhân dân tỉnh Tuyên Quang, thời hạn giải quyết được tăng thêm 10 ngày làm việc (tổng thời gian không quá 18 ngày làm việc), trừ các phường: Mỹ Lâm, Minh Xuân, An Tường, Bình Thuận, Nông Tiến, Hà Giang 1, Hà Giang 2.\nThời gian giải quyết được tính kể từ ngày nhận được hồ sơ đầy đủ, hợp lệ; không bao gồm các khoảng thời gian quy định tại khoản 3 Điều 3 Quyết định số 123/2026/QĐ-UBND ngày 26/9/2026 của Ủy ban nhân dân tỉnh Tuyên Quang.\n- Thực hiện theo Nghị quyết số 19/2026/NQ-HĐND ngày 27/5/2026 của Hội đồng nhân dân tỉnh Tuyên Quang về quy định mức thu, đối tượng thu, chế độ thu, nộp, quản lý và sử dụng một số loại phí, lệ phí thuộc lĩnh vực tài nguyên và môi trường trên địa bàn tỉnh Tuyên Quang.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "Nghị quyết số 19/2026/NQ-HĐND ngày 27/5/2026 của Hội đồng nhân dân tỉnh Tuyên Quang về quy định mức thu, đối tượng thu, chế độ thu, nộp, quản lý và sử dụng một số loại phí, lệ phí thuộc lĩnh vực tài nguyên và môi trường trên địa bàn tỉnh Tuyên Quang.",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    }
+  ],
+  "description": "Không quy định",
+  "name": "Đính chính Giấy chứng nhận đã cấp",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a25e56-eac0-77a3-8511-7184ac0403d8",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Đơn đăng ký biến động đất đai, tài sản gắn liền với đất",
+          "code": "H60.46.14",
+          "attachments": [
+            {
+              "id": "01a25e56-e3e4-73de-8139-3d6fdfa86e4a",
+              "fileName": "Mẫu số 14. Đơn đăng ký biến động đất đai, tài sản gắn liền với đất.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a25e56-e3e4-73de-8139-3d6fdfa86e4a/Mẫu số 14. Đơn đăng ký biến động đất đai, tài sản gắn liền với đất.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a27381-34c3-703d-b73d-d8ed89afcf40",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Bản gốc Giấy chứng nhận đã cấp",
+          "code": "H60.46.048",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a278be-a7bc-746d-af13-e13379c0c964",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Giấy tờ chứng minh sai sót thông tin của người được cấp Giấy chứng nhận so với thông tin tại thời điểm đề nghị đính chính hoặc sai sót thông tin về thửa đất, tài sản gắn liền với đất so với thông tin trên Giấy chứng nhận đã cấp.",
+          "code": "H60.46.107",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a278fe-c392-74c7-8397-4f8070b79334",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Trường hợp người sử dụng đất, chủ sở hữu tài sản gắn liền với đất thực hiện thủ tục thông qua người đại diện theo quy định của pháp luật về dân sự thì phải có văn bản về việc ủy quyền theo quy định của pháp luật về dân sự.",
+          "code": "H60.46.113",
+          "attachments": []
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "ASSIGNED_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": false,
+  "type": "SPECIFIC",
+  "isWard": false,
+  "isProvince": true,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": false,
+  "isSharedService": false,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "01a25e76-fea7-7351-9e63-4e38c6b596e6"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "01a1e70a-adbf-7316-ba78-b35dbb5bbeac",
+    "019d2bb3-5d87-7195-a441-ef586356e15f",
+    "019d2bb3-5d84-71c5-b675-1e66ae01f722",
+    "019daef1-961d-7369-bdb6-2fa1ba4349a0",
+    "019d2bb3-5d87-7195-a446-50796660596e",
+    "019d2bb3-5d85-73da-8eba-0eadc81b4d09",
+    "019d2bb3-5d85-73da-8eb8-4849db22ed36",
+    "019d2bb3-5d87-7195-a447-f9a5abcd2f43",
+    "019d2bb3-5d85-73da-8eb8-298b0b3e5261",
+    "01a239e4-bd0e-76ee-a971-dca92599e7d9",
+    "01a0cc3a-0d1d-71be-8a62-fccfeed7d018",
+    "019ed88c-73bf-73ed-a2c9-ebbe831f989d",
+    "01a25e9a-c6ad-771c-b43c-da11299de5e8",
+    "01a25e42-3b4c-77fd-bc17-eab6316d7d73"
+  ],
+  "resultIds": [
+    "01a26857-98ef-738f-aa43-b5f89b9d15a0"
+  ],
+  "subjectTypeIds": [
+    "01a272d0-56fe-737d-bfbf-c4739df96da9",
+    "01a277ce-f3ba-7649-a571-453a8614c51d",
+    "019b6992-adb1-70f9-bb02-c25b6fecc660"
+  ],
+  "departmentExecutingIds": [
+    "019d2be3-6a86-70a8-a0ae-6eb1f5ec76fd"
+  ],
+  "departmentAuthorityIds": [
+    "019d2be3-6a86-70a8-a0ae-6eb1f5ec76fd"
+  ],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "01a25e76-fea7-7351-9e63-4e38c6b596e6",
+      "name": "Đất đai",
+      "code": "H60.46"
+    }
+  ],
+  "category": {
+    "id": "01a25e76-fea7-7351-9e63-4e38c6b596e6",
+    "name": "Đất đai",
+    "code": "H60.46"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [
+    {
+      "id": "019d2be3-6a86-70a8-a0ae-6eb1f5ec76fd",
+      "name": "Văn phòng Đăng ký đất đai",
+      "code": "H24.60.4"
+    }
+  ],
+  "departmentsAuthority": [
+    {
+      "id": "019d2be3-6a86-70a8-a0ae-6eb1f5ec76fd",
+      "name": "Văn phòng Đăng ký đất đai",
+      "code": "H24.60.4"
+    }
+  ],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [
+    "019dca9f-47ec-7779-bf66-0d8ac35ad4db"
+  ],
+  "unitGroupAuthorityIds": [
+    "019dca9f-47ec-7779-bf66-0d8ac35ad4db"
+  ],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [
+    {
+      "id": "019dca9f-47ec-7779-bf66-0d8ac35ad4db",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai khu vực"
+    }
+  ],
+  "unitGroupsAuthority": [
+    {
+      "id": "019dca9f-47ec-7779-bf66-0d8ac35ad4db",
+      "name": "Chi nhánh Văn phòng đăng ký đất đai khu vực"
+    }
+  ],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "019d2bb3-5d85-73da-8eba-0eadc81b4d09",
+      "name": "Luật số 93/2025/QH15 của Quốc hội: Luật Khoa học, công nghệ và đổi mới sáng tạo",
+      "code": "93/2025/QH15"
+    },
+    {
+      "id": "019d2bb3-5d85-73da-8eb8-298b0b3e5261",
+      "name": "Luật Địa chất và khoáng sản sửa đổi 2025",
+      "code": "147/2025/QH15"
+    },
+    {
+      "id": "019d2bb3-5d84-71c5-b675-1e66ae01f722",
+      "name": "Luật số 58/2024/QH15 của Quốc hội: Luật Đầu tư công",
+      "code": "Luật số 58"
+    },
+    {
+      "id": "019ed88c-73bf-73ed-a2c9-ebbe831f989d",
+      "name": "quy định chi tiết và hướng dẫn một số điều của Nghị quyết số 254/2025/QH15 của Quốc hội quy định một số cơ chế, chính sách tháo gỡ khó khăn vướng mắc trong tổ chức thi hành Luật Đất đai",
+      "code": "49/2026/NĐ-CP"
+    },
+    {
+      "id": "01a0cc3a-0d1d-71be-8a62-fccfeed7d018",
+      "name": "Nghị định số 101/2024/NĐ-CP ngày 29/7/2024 ",
+      "code": "Nghị định số 101/2024/NĐ-CP ngày 29/7/2024 "
+    },
+    {
+      "id": "01a1e70a-adbf-7316-ba78-b35dbb5bbeac",
+      "name": "Luật Đất đai số 31/2024/QH15 ngày 18/01/2024 được sửa đổi bổ sung một số điều bởi Luật số 43/2024/QH15, Luật số 47/2024/QH15 và Luật số 58/2024/QH15 của Quốc hội",
+      "code": "Luật Đất đai số 31/2024/QH15"
+    },
+    {
+      "id": "01a25e9a-c6ad-771c-b43c-da11299de5e8",
+      "name": "Quy định mức thu, đối tượng thu, chế độ thu, nộp, quản lý và sử dụng một số loại phí, lệ phí thuộc lĩnh vực tài nguyên và môi trường trên địa bàn tỉnh Tuyên Quang.",
+      "code": "19/2026/NQ-HĐND"
+    },
+    {
+      "id": "019daef1-961d-7369-bdb6-2fa1ba4349a0",
+      "name": "Luật số 71/2025/QH15 của Quốc hội: Luật Công nghiệp công nghệ số",
+      "code": "Luật số 71/2025/QH15"
+    },
+    {
+      "id": "01a239e4-bd0e-76ee-a971-dca92599e7d9",
+      "name": "Quy định một số cơ chế, chính sách tháo gỡ khó khăn, vướng mắc trong tổ chức thi hành Luật Đất đai",
+      "code": "254/2025/QH15 "
+    },
+    {
+      "id": "01a25e42-3b4c-77fd-bc17-eab6316d7d73",
+      "name": "Quy định trình tự, thủ tục hành chính về đất đai và quy trình luân chuyển hồ sơ xác định nghĩa vụ tài chính về đất đai trên địa bàn tỉnh Tuyên Quang;",
+      "code": "123/2026/QĐ-UBND"
+    },
+    {
+      "id": "019d2bb3-5d85-73da-8eb8-4849db22ed36",
+      "name": "Luật số 95/2025/QH15 của Quốc hội: Luật Đường sắt",
+      "code": "95/2025/QH15"
+    },
+    {
+      "id": "019d2bb3-5d87-7195-a441-ef586356e15f",
+      "name": "Luật Quy hoạch đô thị và nông thôn số 47/2024/QH15",
+      "code": "47/2024/QH15"
+    },
+    {
+      "id": "019d2bb3-5d87-7195-a446-50796660596e",
+      "name": "Luật Thanh tra năm 2025",
+      "code": "84/2025/QH15"
+    },
+    {
+      "id": "019d2bb3-5d87-7195-a447-f9a5abcd2f43",
+      "name": "Luật sửa đổi, bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường",
+      "code": "Luật số 146/2025/QH15"
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a26857-98ef-738f-aa43-b5f89b9d15a0",
+      "name": "Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất.",
+      "code": "KQ.H60.46.06"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b6992-adb1-70f9-bb02-c25b6fecc660",
+      "name": "Người Việt Nam định cư ở nước ngoài",
+      "code": "DT12"
+    },
+    {
+      "id": "01a272d0-56fe-737d-bfbf-c4739df96da9",
+      "name": "Tổ chức trong nước, tổ chức tôn giáo, tổ chức tôn giáo trực thuộc, tổ chức nước ngoài có chức năng ngoại giao, tổ chức kinh tế có vốn đầu tư nước ngoài; tổ chức nước ngoài, cá nhân nước ngoài.",
+      "code": "ĐT23"
+    },
+    {
+      "id": "01a277ce-f3ba-7649-a571-453a8614c51d",
+      "name": "Cá nhân, cộng đồng dân cư",
+      "code": "ĐT24"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a89-70fe-8e60-6458eb08bfe1",
+  "departmentPromulgateCode": "H60",
+  "departmentPromulgateName": "UBND tỉnh Tuyên Quang",
+  "cases": [
+    {
+      "id": "01a2820c-e42b-7588-8c1f-8f5dc3ef060d",
+      "name": "Đính chính Giấy chứng nhận đã cấp",
+      "code": "1.117292.01",
+      "processingDay": {
+        "qty": 8,
+        "type": "WORKING_DAY"
+      },
+      "profileComponents": []
+    }
+  ],
+  "fees": [],
+  "createdAt": 1797327370632,
+  "updatedAt": 1797327370632,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "Văn phòng Đăng ký đất đai",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "Trung tâm Phục vụ hành chính công tỉnh hoặc Trung tâm Phục vụ hành chính công cấp xã hoặc Bộ phận tiếp nhận và trả kết quả của Chi nhánh Văn phòng Đăng ký đất đai.",
+  "delegatedAgencies": "Văn phòng Đăng ký đất đai",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "Không quy định",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a2784d-bafb-70bb-abd5-04e48b4e957c",
+    "proposalNumber": "3080./QĐ-UBND",
+    "decisionDate": 1796749200000,
+    "decisionNumber": null,
+    "publicationDate": 1797327369426,
+    "issuingAgency": {
+      "id": "019d2be3-6a89-70fe-8e60-6458eb08bfe1",
+      "name": "UBND tỉnh Tuyên Quang"
+    },
+    "proposalType": "SPECIFIC"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": true,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE"
+      ]
+    }
+  ]
+}

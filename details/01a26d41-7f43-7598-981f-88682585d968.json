@@ -1,0 +1,229 @@
+{
+  "id": "01a26d41-7f43-7598-981f-88682585d968",
+  "code": "1.117345",
+  "codeNotation": "1.117345",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "- Bước 1: người đại diện hoặc ban quản lý cơ sở tín ngưỡng xây dựng dự thảo quy chế hoạt động (hoặc dự thảo sửa đổi, bổ sung, thay thế quy chế hoạt động), tổ chức để cộng đồng dân cư thông qua tại cuộc họp hoặc bằng hình thức lấy ý kiến bằng văn bản; kết quả thông qua được lập thành biên bản (trường hợp tổ chức cuộc họp) hoặc bản tổng hợp ý kiến (trường hợp lấy ý kiến bằng văn bản).\n- Bước 2: người đại diện hoặc ban quản lý cơ sở tín ngưỡng gửi hồ sơ đề nghị chấp thuận đến Bộ phận Một cửa; Ủy ban nhân dân cấp tỉnh (cơ quan chuyên môn về dân tộc và tôn giáo) nơi có cơ sở tín ngưỡng tiếp nhận, kiểm tra.\n- Bước 3: trong thời hạn 05 ngày làm việc kể từ ngày nhận được đề nghị, Ủy ban nhân dân cấp tỉnh xem xét, chấp thuận quy chế hoạt động của người đại diện hoặc ban quản lý cơ sở tín ngưỡng."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 5,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Nộp trực tiếp tại Bộ phận Một cửa.",
+      "fees": []
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 5,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Nộp trực tuyến qua Cổng Dịch vụ công quốc gia.",
+      "fees": []
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 5,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Nộp qua dịch vụ bưu chính công ích.",
+      "fees": []
+    }
+  ],
+  "description": "- Quy chế được cộng đồng dân cư thông qua khi có trên 50% tổng số người tham gia cuộc họp hoặc được lấy ý kiến tán thành (khoản 1 Điều 11 Nghị định số 414/2026/NĐ-CP).\n- Quy chế gồm các nội dung cơ bản: tên cơ sở tín ngưỡng; người đại diện hoặc trưởng ban và thành viên ban quản lý; chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức, nguyên tắc hoạt động, cách thức suy tôn trưởng ban quản lý (đối với cơ sở có ban quản lý); nhiệm vụ, quyền hạn của người đại diện, trưởng ban và thành viên ban quản lý; nhiệm kỳ; chấm dứt, thay thế, bổ sung người đại diện hoặc thành viên ban quản lý; kinh phí hoạt động, phương thức quản lý, sử dụng kinh phí bảo đảm công khai, minh bạch; chế độ làm việc; nội dung khác (nếu có) (khoản 2 Điều 11 Nghị định số 414/2026/NĐ-CP).\n- Trường hợp sửa đổi, bổ sung, thay thế quy chế hoạt động thì thực hiện như khi xây dựng quy chế (khoản 4 Điều 11 Nghị định số 414/2026/NĐ-CP).",
+  "name": "Thủ tục đề nghị chấp thuận quy chế hoạt động của người đại diện hoặc ban quản lý cơ sở tín ngưỡng thuộc địa bàn nhiều xã, phường, đặc khu",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a26d40-2d4d-7631-9a03-64475ec8d0c4",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Văn bản đề nghị chấp thuận quy chế hoạt động (hoặc sửa đổi, bổ sung, thay thế quy chế hoạt động)",
+          "code": "TP.G21.000008",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a26d40-6bfe-7324-9874-8f878c9e78fc",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Dự thảo quy chế hoạt động (hoặc dự thảo sửa đổi, bổ sung, thay thế) đã được cộng đồng dân cư thông qua",
+          "code": "TP.G21.000009",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a26d40-ab0f-7658-a435-f8d360d38092",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Biên bản cuộc họp hoặc bản tổng hợp ý kiến của cộng đồng dân cư (nêu rõ thành phần được lấy ý kiến; số người tham gia ý kiến; số người tán thành, không tán thành và có ý kiến khác)",
+          "code": "TP.G21.000010",
+          "attachments": []
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "ASSIGNED_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": false,
+  "type": "STANDARD",
+  "isWard": false,
+  "isProvince": true,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": false,
+  "isSharedService": false,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "019d2bbb-69ee-7079-a6b1-b7b3a3ae2ef2"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "01a26813-932d-77ce-aef9-0cee2379573f",
+    "01a268b1-2eb1-742f-bfa9-b8234a7bccb5"
+  ],
+  "resultIds": [
+    "01a26d41-1925-7345-88ce-e7a9e959116d",
+    "01a27276-a6e0-76ea-bb10-ebf9d6f4affb"
+  ],
+  "subjectTypeIds": [
+    "019b698e-91f0-7769-93ad-b9a2b156f5f7"
+  ],
+  "departmentExecutingIds": [],
+  "departmentAuthorityIds": [],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "019d2bbb-69ee-7079-a6b1-b7b3a3ae2ef2",
+      "name": "Tín ngưỡng, tôn giáo",
+      "code": "G21-DTTG02"
+    }
+  ],
+  "category": {
+    "id": "019d2bbb-69ee-7079-a6b1-b7b3a3ae2ef2",
+    "name": "Tín ngưỡng, tôn giáo",
+    "code": "G21-DTTG02"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [],
+  "departmentsAuthority": [],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [
+    "019d9022-10f8-72ed-a697-2896a786f2b3"
+  ],
+  "unitGroupAuthorityIds": [
+    "019d9022-10f8-72ed-a697-2896a786f2b3"
+  ],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [
+    {
+      "id": "019d9022-10f8-72ed-a697-2896a786f2b3",
+      "name": "Ủy ban nhân dân cấp tỉnh"
+    }
+  ],
+  "unitGroupsAuthority": [
+    {
+      "id": "019d9022-10f8-72ed-a697-2896a786f2b3",
+      "name": "Ủy ban nhân dân cấp tỉnh"
+    }
+  ],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "01a26813-932d-77ce-aef9-0cee2379573f",
+      "name": "Luật Tín ngưỡng, Tôn giáo",
+      "code": "07/2026/QH16"
+    },
+    {
+      "id": "01a268b1-2eb1-742f-bfa9-b8234a7bccb5",
+      "name": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Tín ngưỡng, tôn giáo",
+      "code": "414/2026/NĐ-CP"
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a27276-a6e0-76ea-bb10-ebf9d6f4affb",
+      "name": "Văn bản không chấp thuận quy chế hoạt động của người đại diện hoặc ban quản lý cơ sở tín ngưỡng thuộc thẩm quyền của UBND cấp tỉnh",
+      "code": "KQ.G21.000249"
+    },
+    {
+      "id": "01a26d41-1925-7345-88ce-e7a9e959116d",
+      "name": "Quyết định chấp thuận quy chế hoạt động của người đại diện hoặc ban quản lý cơ sở tín ngưỡng thuộc thẩm quyền của UBND cấp tỉnh",
+      "code": "KQ.G21.000235"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+      "name": "Tổ chức (không bao gồm doanh nghiệp, HTX)",
+      "code": "ĐT9"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a72-700f-a652-e0e44a89bb55",
+  "departmentPromulgateCode": "G21",
+  "departmentPromulgateName": "Bộ Dân tộc và Tôn giáo",
+  "cases": [],
+  "fees": [],
+  "createdAt": 1797527609643,
+  "updatedAt": 1797527609643,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "Bộ phận Một cửa",
+  "delegatedAgencies": "",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "- Quy chế được cộng đồng dân cư thông qua khi có trên 50% tổng số người tham gia cuộc họp hoặc được lấy ý kiến tán thành (khoản 1 Điều 11 Nghị định số 414/2026/NĐ-CP).\n- Quy chế gồm các nội dung cơ bản: tên cơ sở tín ngưỡng; người đại diện hoặc trưởng ban và thành viên ban quản lý; chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức, nguyên tắc hoạt động, cách thức suy tôn trưởng ban quản lý (đối với cơ sở có ban quản lý); nhiệm vụ, quyền hạn của người đại diện, trưởng ban và thành viên ban quản lý; nhiệm kỳ; chấm dứt, thay thế, bổ sung người đại diện hoặc thành viên ban quản lý; kinh phí hoạt động, phương thức quản lý, sử dụng kinh phí bảo đảm công khai, minh bạch; chế độ làm việc; nội dung khác (nếu có) (khoản 2 Điều 11 Nghị định số 414/2026/NĐ-CP).\n- Trường hợp sửa đổi, bổ sung, thay thế quy chế hoạt động thì thực hiện như khi xây dựng quy chế (khoản 4 Điều 11 Nghị định số 414/2026/NĐ-CP).",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a26048-fb84-76f3-81e6-e7f54f3b40f2",
+    "proposalNumber": "1013/QĐ-BDTTG",
+    "decisionDate": 1796922000000,
+    "decisionNumber": null,
+    "publicationDate": 1797527609149,
+    "issuingAgency": {
+      "id": "019d2be3-6a72-700f-a652-e0e44a89bb55",
+      "name": "Bộ Dân tộc và Tôn giáo"
+    },
+    "proposalType": "STANDARD"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": false,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "id": "01a28706-d240-77d9-b968-426e4c85569e",
+  "code": "6.006965",
+  "codeNotation": "6.006965",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "Việc bình xét danh hiệu được thực hiện hằng năm và hoàn thành trước ngày 25 tháng 11 theo khoản 1 Điều 4 Nghị định số 86/2023/NĐ-CP, được sửa đổi, bổ sung bởi Nghị định số 375/2026/NĐ-CP.\na) Trưởng thôn, Tổ trưởng tổ dân phố thực hiện theo trình tự sau:\nChủ trì, phối hợp với Trưởng Ban Công tác Mặt trận và các tổ chức đoàn thể cùng cấp tổ chức họp, đánh giá mức độ đạt các tiêu chuẩn của từng hộ gia đình thuộc phạm vi quản lý theo khoản 1 Điều 3 Quy định ban hành kèm theo Quyết định số 74/2026/QĐ-UBND, được sửa đổi, bổ sung bởi Quyết định số 157/2026/QĐ-UBND.\nTổng hợp danh sách các hộ gia đình đủ điều kiện đề nghị xét tặng và thông báo công khai trên bảng tin công cộng hoặc các hình thức khác (nếu có) để lấy ý kiến người dân trong thời hạn 10 ngày.\nHết thời hạn lấy ý kiến, lập hồ sơ theo khoản 1 Điều 5 Quy định ban hành kèm theo Quyết định số 74/2026/QĐ-UBND, được sửa đổi, bổ sung bởi Quyết định số 157/2026/QĐ-UBND; gửi về Ủy ban nhân dân cấp xã bằng một trong các hình thức: nộp trực tiếp, qua bưu chính hoặc thông qua môi trường điện tử (nếu có).\nb) Trong thời hạn 10 ngày kể từ ngày nhận đủ hồ sơ theo quy định, Chủ tịch Ủy ban nhân dân cấp xã quyết định tặng danh hiệu “Gia đình văn hóa” theo Mẫu số 10 tại Phụ lục IV quy định kèm theo Quyết định số 74/2026/QĐ-UBND, được sửa đổi bổ sung bởi Quyết định số 157/2026/QĐ-UBND.\nc) Sau khi có quyết định tặng danh hiệu, cơ quan ban hành quyết định có trách nhiệm công khai danh sách các hộ gia đình được tặng danh hiệu trong thời hạn 15 ngày kể từ ngày có quyết định, trên bảng tin hoặc trang thông tin điện tử của cơ quan, đơn vị và các hình thức khác theo Điều 5 Nghị định số 86/2023/NĐ-CP, được sửa đổi, bổ sung bởi Nghị định số 375/2026/NĐ-CP."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 10,
+      "processingTimeUnit": "DAY",
+      "description": "10 ngày kể từ ngày nhận đủ hồ sơ theo quy định. Thời gian lấy ý kiến người dân trước khi nộp hồ sơ và thời gian công khai kết quả sau khi có quyết định tặng danh hiệu không tính vào thời hạn giải quyết này.",
+      "fees": []
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 10,
+      "processingTimeUnit": "DAY",
+      "description": "10 ngày kể từ ngày nhận đủ hồ sơ theo quy định. Thời gian lấy ý kiến người dân trước khi nộp hồ sơ và thời gian công khai kết quả sau khi có quyết định tặng danh hiệu không tính vào thời hạn giải quyết này.",
+      "fees": []
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 10,
+      "processingTimeUnit": "DAY",
+      "description": "10 ngày kể từ ngày nhận đủ hồ sơ theo quy định. Thời gian lấy ý kiến người dân trước khi nộp hồ sơ và thời gian công khai kết quả sau khi có quyết định tặng danh hiệu không tính vào thời hạn giải quyết này.",
+      "fees": []
+    }
+  ],
+  "description": "- Đáp ứng các tiêu chuẩn quy định tại khoản 1 Điều 3 và đạt từ 85 điểm trở lên, đồng thời bảo đảm mức điểm của các mục I, II và III tương ứng từ 35, 25 và 25 điểm trở lên theo điểm a khoản 3 Điều 4 của Quy định ban hành kèm theo Quyết định số 74/2026/QĐ-UBND, được sửa đổi, bổ sung bởi Quyết định số 157/2026/QĐ-UBND); \n- Không thuộc một trong các trường hợp không xét tặng danh hiệu quy định tại khoản 4 Điều 6 Nghị định số 86/2023/NĐ-CP, được sửa đổi, bổ sung bởi Nghị định số 375/2026/NĐ-CP.",
+  "name": "Thủ tục xét tặng danh hiệu “Gia đình văn hóa”",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a28825-edd3-716b-ba9c-54ad632b6979",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Văn bản đề nghị xét tặng danh hiệu “Gia đình văn hóa”",
+          "code": "X.MAU01.GĐVH.ĐĐN",
+          "attachments": [
+            {
+              "id": "01a28825-ccf3-701c-acfe-3537e7aa3b4e",
+              "fileName": "Mau_01_De_nghi_Gia_dinh_van_hoa.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a28825-ccf3-701c-acfe-3537e7aa3b4e/Mau_01_De_nghi_Gia_dinh_van_hoa.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a28827-38c3-741d-8616-0bfefaae571d",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Bảng tổng hợp danh sách hộ gia đình đạt tiêu chuẩn và kết quả lấy ý kiến người dân",
+          "code": "X.MAU02.GĐVH.BKQ",
+          "attachments": [
+            {
+              "id": "01a28827-82a5-73db-93ff-3893fa6fa8a4",
+              "fileName": "Mau_02_Danh_sach_ho_gia_dinh_va_y_kien_nguoi_dan.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a28827-82a5-73db-93ff-3893fa6fa8a4/Mau_02_Danh_sach_ho_gia_dinh_va_y_kien_nguoi_dan.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a28828-6434-71bf-a708-f3c53ca47b54",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Biên bản họp bình xét danh hiệu “Gia đình văn hóa”",
+          "code": "X.MAU03.GĐVH.BB",
+          "attachments": [
+            {
+              "id": "01a28828-53e4-703e-9929-5b373271be75",
+              "fileName": "Mau_03_Bien_ban_binh_xet_Gia_dinh_van_hoa_6.10.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a28828-53e4-703e-9929-5b373271be75/Mau_03_Bien_ban_binh_xet_Gia_dinh_van_hoa_6.10.docx"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "LOCAL_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": true,
+  "type": "STANDARD_INTERNAL",
+  "isWard": true,
+  "isProvince": false,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": false,
+  "isSharedService": false,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "019d2bbb-69ee-7079-a6b4-b537de0f78f9"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "019d2bb3-5d7f-719e-b472-2b0c8f3414cc",
+    "019d2bb3-5d84-71c5-b671-403696fffeb6",
+    "01a13ea9-0fc0-75cb-81c1-c04eaff872e3",
+    "01a28706-b1ef-70f9-b4c7-212a02f6077d"
+  ],
+  "resultIds": [
+    "01a286f9-3ead-76a3-9c99-1f1c5981bd7e"
+  ],
+  "subjectTypeIds": [
+    "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+    "019b6992-ebe9-706f-a8c8-b8938c4cb534"
+  ],
+  "departmentExecutingIds": [
+    "01a17cd9-a562-71d8-9800-b5bbab5cee6b"
+  ],
+  "departmentAuthorityIds": [],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "019d2bbb-69ee-7079-a6b4-b537de0f78f9",
+      "name": "Văn hóa cơ sở",
+      "code": "G16-VH13"
+    }
+  ],
+  "category": {
+    "id": "019d2bbb-69ee-7079-a6b4-b537de0f78f9",
+    "name": "Văn hóa cơ sở",
+    "code": "G16-VH13"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [
+    {
+      "id": "01a17cd9-a562-71d8-9800-b5bbab5cee6b",
+      "name": "Chủ tịch Ủy ban nhân dân cấp xã",
+      "code": "CQCM-NNMT-CHUTICHXA"
+    }
+  ],
+  "departmentsAuthority": [],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [
+    "019d9015-9d25-73eb-a102-a33e4fe610da"
+  ],
+  "unitGroupAuthorityIds": [],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [
+    {
+      "id": "019d9015-9d25-73eb-a102-a33e4fe610da",
+      "name": "Ủy ban nhân dân cấp xã"
+    }
+  ],
+  "unitGroupsAuthority": [],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "019d2bb3-5d7f-719e-b472-2b0c8f3414cc",
+      "name": "Nghị định số 86/2023/NĐ-CP của Chính phủ: Quy định về khung tiêu chuẩn và trình tự, thủ tục, hồ sơ xét tặng danh hiệu \"Gia đình văn hóa\", \"Thôn, tổ dân phố văn hóa\", \"Xã, phường, thị trấn tiêu biểu\"",
+      "code": "86/2023/NĐ-CP"
+    },
+    {
+      "id": "019d2bb3-5d84-71c5-b671-403696fffeb6",
+      "name": "Luật Thi đua khen thưởng 2022",
+      "code": "Luật số 06/2022/QH15"
+    },
+    {
+      "id": "01a13ea9-0fc0-75cb-81c1-c04eaff872e3",
+      "name": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thi đua, khen thưởng",
+      "code": "368/2026/NĐ-CP"
+    },
+    {
+      "id": "01a28706-b1ef-70f9-b4c7-212a02f6077d",
+      "name": "Quy định tiêu chuẩn, hồ sơ, thủ tục và việc xét tặng danh hiệu “Gia đình văn hóa”, “Thôn, tổ dân phố văn hóa”, “Xã, phường tiêu biểu” trên địa bàn tỉnh Thái Nguyên, được sửa đổi bổ sung bởi Quyết định số 157/2026/QĐ-UBND ngày 17/12/2026 của UBND tỉnh.",
+      "code": "74/2026/QĐ-UBND"
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a286f9-3ead-76a3-9c99-1f1c5981bd7e",
+      "name": "Quyết định tặng danh hiệu “Gia đình văn hóa”",
+      "code": "X.MAU10-GĐVH"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+      "name": "Tổ chức (không bao gồm doanh nghiệp, HTX)",
+      "code": "ĐT9"
+    },
+    {
+      "id": "019b6992-ebe9-706f-a8c8-b8938c4cb534",
+      "name": "Cán bộ, công chức, viên chức",
+      "code": "DT13"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a88-732b-8b25-68dfdcdcff0e",
+  "departmentPromulgateCode": "H55",
+  "departmentPromulgateName": "UBND tỉnh Thái Nguyên",
+  "cases": [],
+  "fees": [],
+  "createdAt": 1797606087869,
+  "updatedAt": 1797606087869,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "Chủ tịch Ủy ban nhân dân cấp xã",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "",
+  "delegatedAgencies": "",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "- Đáp ứng các tiêu chuẩn quy định tại khoản 1 Điều 3 và đạt từ 85 điểm trở lên, đồng thời bảo đảm mức điểm của các mục I, II và III tương ứng từ 35, 25 và 25 điểm trở lên theo điểm a khoản 3 Điều 4 của Quy định ban hành kèm theo Quyết định số 74/2026/QĐ-UBND, được sửa đổi, bổ sung bởi Quyết định số 157/2026/QĐ-UBND); \n- Không thuộc một trong các trường hợp không xét tặng danh hiệu quy định tại khoản 4 Điều 6 Nghị định số 86/2023/NĐ-CP, được sửa đổi, bổ sung bởi Nghị định số 375/2026/NĐ-CP.",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a286ef-f6d2-76c9-b7b4-68af6c28b21c",
+    "proposalNumber": "3984/QĐ-UBND",
+    "decisionDate": 1797440400000,
+    "decisionNumber": null,
+    "publicationDate": 1797606087813,
+    "issuingAgency": {
+      "id": "019d2be3-6a88-732b-8b25-68dfdcdcff0e",
+      "name": "UBND tỉnh Thái Nguyên"
+    },
+    "proposalType": "INTERNAL"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": false,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,498 @@
+{
+  "id": "01a2ab50-a201-76bb-80bc-9fc292fa0989",
+  "code": "3.000802",
+  "codeNotation": "3.000802",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "Bước 1: \n- Thương nhân khai báo hồ sơ đăng ký thương nhân lần đầu qua Hệ thống quản lý và cấp chứng nhận xuất xứ điện tử của Bộ Công Thương tại địa chỉ www.ecosys.gov.vn; hoặc nộp trực tiếp hồ sơ tại trụ sở của Tổ chức cấp C/O.\n- Thương nhân khai báo thông tin, đính kèm hồ sơ đề nghị cấp C/O tại địa chỉ www.ecosys.gov.vn; hoặc nộp trực tiếp hồ sơ đề nghị cấp C/O tại trụ sở của Tổ chức cấp C/O, hoặc gửi hồ sơ qua bưu điện đến Tổ chức cấp C/O và nộp phí C/O.\n\tBước 2: Cán bộ của Tổ chức cấp C/O kiểm tra xem bộ hồ sơ có hợp lệ hay không và thông báo cho thương nhân một trong các nội dung sau:\n1. Chấp nhận cấp C/O và thời gian thương nhân sẽ nhận được C/O;\n2. Đề nghị bổ sung chứng từ (nêu cụ thể những chứng từ cần bổ sung);\n3. Đề nghị kiểm tra lại chứng từ (nêu cụ thể thông tin cần kiểm tra nếu có bằng chứng cụ thể, xác thực làm căn cứ cho việc đề nghị kiểm tra này);\n4. Từ chối cấp C/O nếu phát hiện những trường hợp quy định tại Điều 21 Nghị định số 31/2018/NĐ-CP ngày 08/3/2018 của Chính phủ quy định Luật Quản lý ngoại thương về xuất xứ hàng hóa (sau đây gọi là Nghị định số 31/2018/NĐ-CP) hoặc nếu phát hiện lô hàng đã được xuất khẩu quá 1 năm kể từ ngày giao hàng;\n5. Đề nghị kiểm tra tại cơ sở sản xuất của thương nhân theo quy định tại khoản 1 Điều 28 Nghị định số 31/2018/NĐ-CP (nếu cần thiết).\nBước 3: Cán bộ của Tổ chức cấp C/O thẩm định hồ sơ bổ sung (nếu có); tích “ISSUED RETROACTIVELY/ISSUED RETROSPECTIVELY” trên hệ thống điện tử hoặc đóng dấu “ISSUED RETROACTIVELY/ISSUED RETROSPECTIVELY” lên C/O; ký phê duyệt và trình người có thẩm quyền của Tổ chức cấp C/O ký cấp phép C/O. \n\tBước 4: Người có thẩm quyền của Tổ chức cấp C/O\n- Ký cấp phép C/O và trả kết quả C/O dưới dạng bản pdf cho thương nhân trên hệ thống điện tử (không cần thực hiện Bước 5 và Bước 6); hoặc\n- Ký cấp tay C/O giấy (tiếp tục thực hiện Bước 5 và Bước 6).\nBước 5: Cán bộ của Tổ chức cấp C/O đóng dấu lên C/O, vào sổ theo dõi và kết thúc hồ sơ trên hệ thống điện tử.\nBước 6: Tổ chức cấp C/O trả C/O cho thương nhân."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 8,
+      "processingTimeUnit": "HOUR",
+      "description": "- Đối với trường hợp hồ sơ đề nghị cấp C/O của thương nhân được nộp trực tiếp tại trụ sở của Tổ chức cấp C/O dưới dạng bản giấy, trong thời hạn 8 giờ làm việc kể từ khi Tổ chức cấp C/O nhận được hồ sơ đề nghị cấp C/O đầy đủ và hợp lệ, Tổ chức cấp C/O trả kết quả cấp C/O.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "",
+          "attachment": null,
+          "description": "Theo quy định của Bộ Tài chính"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 8,
+      "processingTimeUnit": "HOUR",
+      "description": "- Đối với trường hợp hồ sơ đề nghị cấp C/O của thương nhân được đính kèm trên hệ thống dưới dạng điện tử:\n+) Trong thời hạn 6 giờ làm việc kể từ khi Tổ chức cấp C/O nhận được hồ sơ đầy đủ và hợp lệ dưới dạng điện tử, kết quả xét duyệt hồ sơ đề nghị cấp C/O được thông báo trên hệ thống điện tử; \n+) Trong thời hạn 2 giờ làm việc kể từ khi Tổ chức cấp C/O nhận được Đơn đề nghị cấp C/O và C/O đã được khai hoàn chỉnh và hợp lệ dưới dạng bản giấy, Tổ chức cấp C/O trả kết quả C/O dưới dạng bản giấy.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "",
+          "attachment": null,
+          "description": "Theo quy định của Bộ Tài chính"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 24,
+      "processingTimeUnit": "HOUR",
+      "description": "- Đối với trường hợp hồ sơ đề nghị cấp C/O của thương nhân được nộp qua bưu điện, trong thời hạn 24 giờ làm việc kể từ khi Tổ chức cấp C/O nhận được hồ sơ đề nghị cấp C/O đầy đủ và hợp lệ theo ngày ghi trên bì thư, Tổ chức cấp C/O trả kết quả cấp C/O.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "",
+          "attachment": null,
+          "description": "Theo quy định của Bộ Tài chính"
+        }
+      ]
+    }
+  ],
+  "description": "Không quy định",
+  "name": "Cấp Giấy chứng nhận xuất xứ hàng hoá (C/O) cấp sau",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "019d2bb8-7178-7732-a0cf-38c314b712e2",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "1. Hồ sơ đăng ký thương nhân gồm:",
+          "code": "000.00.00.G02-KQ3244",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "019d2bb8-7178-7732-a0cf-3d5b3480275f",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "- Đăng ký mẫu chữ ký của người được ủy quyền ký Đơn đề nghị cấp C/O và con dấu của thương nhân (Mẫu số 01 thuộc Phụ lục ban hành kèm theo Nghị định số 31/2018/NĐ-CP);",
+          "code": "000.00.00.G02-KQ3245",
+          "attachments": [
+            {
+              "id": "01a2ab29-3daa-725a-bb10-8365f98e7978",
+              "fileName": "Mẫu số 01 xnk.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a2ab29-3daa-725a-bb10-8365f98e7978/Mẫu số 01 xnk.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "019d2bb8-7178-7732-a0cf-42860445d0ca",
+          "originalQty": 0,
+          "copyQty": 1,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "- Giấy chứng nhận đăng ký doanh nghiệp (bản sao có dấu sao y bản chính của thương nhân);",
+          "code": "000.00.00.G02-KQ3246",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "019d2bb8-7178-7732-a0cf-44c8610f13c2",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "- Danh mục các cơ sở sản xuất của thương nhân (Mẫu số 02 thuộc Phụ lục ban hành kèm theo Nghị định số 31/2018/NĐ-CP);",
+          "code": "000.00.00.G02-KQ3247",
+          "attachments": [
+            {
+              "id": "01a2ab2a-751c-7467-89db-67de47b1a41c",
+              "fileName": "Mẫu số 02 XNK.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a2ab2a-751c-7467-89db-67de47b1a41c/Mẫu số 02 XNK.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "019d2bb8-7178-7732-a0cf-4af54ddf1324",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "- Đơn đề nghị thay đổi nơi cấp C/O (Mẫu số 03 thuộc Phụ lục ban hành kèm theo Nghị định số 31/2018/NĐ-CP).",
+          "code": "000.00.00.G02-KQ3248",
+          "attachments": [
+            {
+              "id": "01a2ab29-b50b-70c7-b5e8-03842447d2e2",
+              "fileName": "Mẫu số 03.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a2ab29-b50b-70c7-b5e8-03842447d2e2/Mẫu số 03.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "019d2bb8-7178-7732-a0cf-4e8ef10fae89",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "2. Hồ sơ đề nghị cấp C/O bao gồm:",
+          "code": "000.00.00.G02-KQ3249",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "019d2bb8-7174-7359-aabf-b25d65c66618",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "2.1. Đối với thương nhân đề nghị cấp C/O lần đầu hoặc cho sản phẩm mới xuất khẩu lần đầu hoặc cho sản phẩm không cố định (thay đổi về định mức số lượng, định mức trọng lượng, mã số HS, trị giá và nguồn cung nguyên liệu đối với cả nguyên liệu đầu vào hoặc sản phẩm đầu ra mỗi lần cấp Giấy chứng nhận xuất xứ hàng hóa), hồ sơ đề nghị cấp C/O gồm:",
+          "code": "000.00.00.G02-KQ004360",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "019d2bb8-7178-7732-a0cf-55b04eec21d7",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "a) Đơn đề nghị cấp C/O được kê khai hoàn chỉnh và hợp lệ (Mẫu số 04 thuộc Phụ lục ban hành kèm theo Nghị định số 31/2018/NĐ-CP);",
+          "code": "000.00.00.G02-KQ3251",
+          "attachments": [
+            {
+              "id": "01a2ab2a-012d-73f5-9e7f-12fbbb73defc",
+              "fileName": "Mẫu số 04.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a2ab2a-012d-73f5-9e7f-12fbbb73defc/Mẫu số 04.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "019d2bb8-7177-7077-8927-557bd40e0de2",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "b) Mẫu C/O tương ứng đã được khai hoàn chỉnh;",
+          "code": "000.00.00.G02-KQ2529",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "019d2bb8-7178-7732-a0cf-5e7ab5a331cd",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "c) Bản in tờ khai hải quan xuất khẩu. Trường hợp hàng xuất khẩu không phải khai báo tờ khai hải quan theo quy định của pháp luật sẽ không phải nộp bản sao tờ khai hải quan;",
+          "code": "000.00.00.G02-KQ3253",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "019d2bb8-7178-7732-a0cf-611c41f2d3b0",
+          "originalQty": 0,
+          "copyQty": 1,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "d) Bản sao hoá đơn thương mại (có đóng dấu sao y bản chính của thương nhân);",
+          "code": "000.00.00.G02-KQ3254",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "019d2bb8-7178-7732-a0cf-65a93edc89a6",
+          "originalQty": 0,
+          "copyQty": 1,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "đ) Bản sao vận tải đơn hoặc bản sao chứng từ vận tải tương đương (có đóng dấu sao y bản chính của thương nhân) trong trường hợp thương nhân không có vận tải đơn. Thương nhân được xem xét không cần nộp chứng từ này trong trường hợp xuất khẩu hàng hóa có hình thức giao hàng không sử dụng vận tải đơn hoặc chứng từ vận tải khác theo quy định của pháp luật hoặc thông lệ quốc tế;",
+          "code": "000.00.00.G02-KQ3255",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "019d2bb8-7174-7359-aac4-c22976f76f7f",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "e) Bảng kê khai chi tiết hàng hóa xuất khẩu đạt tiêu chí xuất xứ ưu đãi theo mẫu tương ứng do Bộ Công Thương quy định tại Thông tư số 05/2018/TT-BCT ngày 03/4/2018 quy định về xuất xứ hàng hóa (sau đây gọi là Thông tư số 05/2018/TT-BCT), được sửa đổi, bổ sung tại Thông tư số 44/2023/TT-BTC ngày 29/12/2023 của Bộ trưởng Bộ Công Thương;",
+          "code": "000.00.00.G02-KQ004681",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "019d2bb8-7178-7732-a0cf-6c4806dc994e",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "g) Bản khai báo xuất xứ của nhà sản xuất hoặc nhà cung cấp nguyên liệu có xuất xứ hoặc hàng hóa có xuất xứ được sản xuất trong nước theo mẫu do Bộ Công Thương quy định trong trường hợp nguyên liệu đó được sử dụng cho một công đoạn tiếp theo để sản xuất ra một hàng hóa khác (Phụ lục X ban hành kèm theo Thông tư số 05/2018/TT-BCT);",
+          "code": "000.00.00.G02-KQ3257",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "019d2bb8-7178-7732-a0cf-72fc68f654bf",
+          "originalQty": 0,
+          "copyQty": 1,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "h) Bản sao Quy trình sản xuất hàng hóa (có đóng dấu sao y bản chính của thương nhân).",
+          "code": "000.00.00.G02-KQ3258",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "019d2bb8-7178-7732-a0cf-74d8b8605d39",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Trong trường hợp cần thiết, Tổ chức cấp C/O yêu cầu thương nhân đề nghị cấp C/O nộp bổ sung các chứng từ thương mại dưới dạng bản sao (đóng dấu sao y bản chính của thương nhân) liên quan đến nguyên liệu nhập khẩu hoặc nguyên liệu mua bán/sản xuất trong nước.",
+          "code": "000.00.00.G02-KQ3259",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "019d2bb8-7174-7359-aabf-d86aaf88daf9",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "2.2. Đối với thương nhân sản xuất và xuất khẩu các sản phẩm cố định (không thay đổi về định mức số lượng, định mức trọng lượng, mã số HS, trị giá và nguồn cung nguyên liệu đối với nguyên liệu đầu vào và sản phẩm đầu ra),",
+          "code": "000.00.00.G02-KQ004370",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "019d2bb8-7178-7732-a0cf-7da318b10d9d",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "- Trong lần đề nghị cấp C/O đầu tiên, hồ sơ bao gồm các chứng từ đã liệt kê tại mục 2.1.",
+          "code": "000.00.00.G02-KQ3261",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "019d2bb8-7177-7077-8922-3f9509f5d626",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "- Từ lần đề nghị cấp C/O tiếp theo, hồ sơ chỉ cần bao gồm chứng từ theo quy định từ điểm a đến điểm đ, mục 2.1. Các chứng từ trong hồ sơ đề nghị cấp C/O nêu tại các điểm e, điểm g và điểm h, mục 2.1 có giá trị trong thời hạn 2 năm kể từ ngày thương nhân nộp cho Tổ chức cấp C/O. Trong trường hợp có sự thay đổi liên quan các chứng từ này trong thời hạn 2 năm, thương nhân phải cập nhật cho Tổ chức cấp C/O.",
+          "code": "000.00.00.G02-KQ2203",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "019d2bb8-7178-7732-a0cf-86dc1b25e8f2",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "2.3. Trong trường hợp chưa có các chứng từ nêu tại điểm c và điểm đ mục 2.1, thương nhân đề nghị cấp C/O có thể được nợ các chứng từ này nhưng không quá 15 ngày làm việc kể từ ngày được cấp C/O. Sau thời hạn này nếu thương nhân không bổ sung chứng từ, Tổ chức cấp C/O yêu cầu thu hồi hoặc hủy C/O theo quy định tại Điều 22 Nghị định số 31/2018/NĐ-CP.",
+          "code": "000.00.00.G02-KQ3263",
+          "attachments": []
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "OTHER",
+  "state": "ACTIVE",
+  "isInternal": false,
+  "type": "STANDARD",
+  "isWard": false,
+  "isProvince": true,
+  "isMinistry": true,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": false,
+  "isSharedService": false,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "019d2bbb-69ee-7079-a6b1-21d46fc1c3f8"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "01a2ab27-8fe3-756e-9d76-2542399bac4c",
+    "019d2bb3-5d7c-71ab-9efb-1a6b62ecff66",
+    "019d2bb3-5d87-7195-a44a-592f046b043c",
+    "019d2bb3-5d7c-71ab-9efb-87f9182d2e86",
+    "019d2bb3-5d7d-7398-be4d-165472b999f6",
+    "019d2bb3-5d7c-71ab-9efb-87f9182d2e86",
+    "019d2bb3-5d7c-71ab-9efc-0b660479fe91"
+  ],
+  "resultIds": [
+    "01a2ab4f-34fd-73cc-8833-c19884167e42"
+  ],
+  "subjectTypeIds": [
+    "019b698a-6087-75ab-84ce-69f9a05c4feb",
+    "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+    "019b698e-91f0-7769-93ad-b9a2b156f5f7"
+  ],
+  "departmentExecutingIds": [
+    "019d2be3-6a72-700f-a652-b16ccb65a5c0"
+  ],
+  "departmentAuthorityIds": [],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "019d2bbb-69ee-7079-a6b1-21d46fc1c3f8",
+      "name": "Xuất nhập khẩu",
+      "code": "G02-CT22"
+    }
+  ],
+  "category": {
+    "id": "019d2bbb-69ee-7079-a6b1-21d46fc1c3f8",
+    "name": "Xuất nhập khẩu",
+    "code": "G02-CT22"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [
+    {
+      "id": "019d2be3-6a72-700f-a652-b16ccb65a5c0",
+      "name": "Bộ Công thương",
+      "code": "G02"
+    }
+  ],
+  "departmentsAuthority": [],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [
+    "019d9022-10f8-72ed-a697-2896a786f2b3"
+  ],
+  "unitGroupAuthorityIds": [],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [
+    {
+      "id": "019d9022-10f8-72ed-a697-2896a786f2b3",
+      "name": "Ủy ban nhân dân cấp tỉnh"
+    }
+  ],
+  "unitGroupsAuthority": [],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "019d2bb3-5d7c-71ab-9efb-87f9182d2e86",
+      "name": "Sửa đổi, bổ sung một số điều của Thông tư số 05/2018/TT-BCT ngày 03 tháng 4 năm 2018 của Bộ trưởng Bộ Công Thương quy định về xuất xứ hàng hóa",
+      "code": "44/2023/TT-BCT"
+    },
+    {
+      "id": "019d2bb3-5d7d-7398-be4d-165472b999f6",
+      "name": "Quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí chứng nhận xuất xứ hàng hóa (C/O)",
+      "code": "36/2023/TT-BTC"
+    },
+    {
+      "id": "019d2bb3-5d7c-71ab-9efb-1a6b62ecff66",
+      "name": "Quy định chi tiết Luật Quản lý ngoại thương về xuất xứ hàng hoá",
+      "code": "31/2018/NĐ-CP"
+    },
+    {
+      "id": "019d2bb3-5d87-7195-a44a-592f046b043c",
+      "name": "Nghị định số 146/2025/NĐ-CP",
+      "code": "nghị định 146/2025"
+    },
+    {
+      "id": "019d2bb3-5d7c-71ab-9efc-0b660479fe91",
+      "name": "Thông tư số 40/2025/TT-BCT",
+      "code": "Thông tư số 40/2025/TT-BCT"
+    },
+    {
+      "id": "01a2ab27-8fe3-756e-9d76-2542399bac4c",
+      "name": "Nghị định số 449/2026/NĐ-CP ngày 22 tháng 12 năm 2026 của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý ngoại thương về xuất xứ hàng hóa",
+      "code": "449/2026/NĐ-CP"
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a2ab4f-34fd-73cc-8833-c19884167e42",
+      "name": "Giấy chứng nhận xuất xứ hàng hóa cấp sau được tích/đóng dấu “ISSUED RETROACTIVELY/ISSUED RETROSPECTIVELY”.",
+      "code": "G02.02.1110000"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+      "name": "Tổ chức (không bao gồm doanh nghiệp, HTX)",
+      "code": "ĐT9"
+    },
+    {
+      "id": "019b698a-6087-75ab-84ce-69f9a05c4feb",
+      "name": "Công dân Việt Nam",
+      "code": "ĐT1"
+    },
+    {
+      "id": "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+      "name": "Doanh nghiệp",
+      "code": "ĐT2"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a72-700f-a652-b16ccb65a5c0",
+  "departmentPromulgateCode": "G02",
+  "departmentPromulgateName": "Bộ Công thương",
+  "cases": [],
+  "fees": [],
+  "createdAt": 1798170628307,
+  "updatedAt": 1798170628307,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "Bộ Công thương",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "",
+  "delegatedAgencies": "",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "Không quy định",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a2ab19-a720-7564-a572-5e297b4a31ad",
+    "proposalNumber": "3492/QĐ-BCT",
+    "decisionDate": 1797958800000,
+    "decisionNumber": null,
+    "publicationDate": 1798170628251,
+    "issuingAgency": {
+      "id": "019d2be3-6a72-700f-a652-b16ccb65a5c0",
+      "name": "Bộ Công thương"
+    },
+    "proposalType": "STANDARD"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": false,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE"
+      ]
+    }
+  ]
+}

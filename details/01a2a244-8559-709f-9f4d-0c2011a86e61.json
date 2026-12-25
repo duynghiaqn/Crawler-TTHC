@@ -1,0 +1,207 @@
+{
+  "id": "01a2a244-8559-709f-9f4d-0c2011a86e61",
+  "code": "1.117353",
+  "codeNotation": "1.117353",
+  "executionSteps": [
+    {
+      "name": "Bước 1.. Người học, cha, mẹ hoặc người giám hộ nộp Phiếu đến Ủy ban nhân dân cấp xã nơi người học thường trú. Ủy ban nhân dân cấp xã khai thác, đối chiếu thông tin từ Cơ sở dữ liệu quốc gia về dân cư và các cơ sở dữ liệu kết nối có liên quan để xác định đối tượng, điều kiện, mức hưởng và thời gian hưởng chính sách. Trường hợp thông tin chưa khai thác được, chưa đầy đủ hoặc có sai lệch, cơ sở giáo dục và cơ quan có thẩm quyền chủ động rà soát, đối chiếu, xác minh thông tin; không yêu cầu cung cấp lại thông tin, giấy tờ đã khai thác được.",
+      "description": "."
+    },
+    {
+      "name": "Bước 2Trong thời hạn 05 ngày làm việc kể từ ngày nhận đủ thông tin, hồ sơ theo quy định, Ủy ban nhân dân cấp xã nơi người học thường trú thẩm định, phê duyệt danh sách người học đủ điều kiện hưởng chính sách, thông báo kết quả cho người học, cha, mẹ hoặc người giám hộ của người học. Trường hợp không phê duyệt phải trả lời bằng văn bản và nêu rõ lý do.",
+      "description": "05 ngày"
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 5,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Nộp trực tiếp, qua dịch vụ bưu chính hoặc trên môi trường điện tử đến Ủy ban nhân dân cấp xã nơi người học thường trú. Trường hợp chưa đủ điều kiện thực hiện trên môi trường điện tử, việc cung cấp, bổ sung thông tin thực hiện tại cơ sở giáo dục, Bộ phận Một cửa của Ủy ban nhân dân cấp xã nơi người học thường trú hoặc qua dịch vụ bưu chính.",
+      "fees": []
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 5,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Nộp trực tiếp, qua dịch vụ bưu chính hoặc trên môi trường điện tử đến Ủy ban nhân dân cấp xã nơi người học thường trú. Trường hợp chưa đủ điều kiện thực hiện trên môi trường điện tử, việc cung cấp, bổ sung thông tin thực hiện tại cơ sở giáo dục, Bộ phận Một cửa của Ủy ban nhân dân cấp xã nơi người học thường trú hoặc qua dịch vụ bưu chính.",
+      "fees": []
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 5,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Nộp trực tiếp, qua dịch vụ bưu chính hoặc trên môi trường điện tử đến Ủy ban nhân dân cấp xã nơi người học thường trú. Trường hợp chưa đủ điều kiện thực hiện trên môi trường điện tử, việc cung cấp, bổ sung thông tin thực hiện tại cơ sở giáo dục, Bộ phận Một cửa của Ủy ban nhân dân cấp xã nơi người học thường trú hoặc qua dịch vụ bưu chính.",
+      "fees": []
+    }
+  ],
+  "description": "Người học thuộc các dân tộc thiểu số rất ít người, thuộc đối tượng quy định tại khoản 1 Điều 2 Nghị định số 423/2026/NĐ-CP và đang học tại cơ sở giáo dục ngoài công lập.",
+  "name": "Đăng ký hỗ trợ học tập đối với người học thuộc các dân tộc thiểu số rất ít người tại cơ sở giáo dục ngoài công lập",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a2a240-0b82-72ac-939f-31c8f9421436",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Phiếu đăng ký hỗ trợ học tập theo Mẫu số 02 kèm theo Nghị định số 423/2026/NĐ-CP.",
+          "code": "TP-G03.002136",
+          "attachments": [
+            {
+              "id": "01a2a23f-bbf3-75f8-9cb9-ca0a990ed706",
+              "fileName": "Mẫu 02.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a2a23f-bbf3-75f8-9cb9-ca0a990ed706/Mẫu 02.docx"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "ASSIGNED_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": false,
+  "type": "STANDARD",
+  "isWard": true,
+  "isProvince": false,
+  "isMinistry": true,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": true,
+  "isSharedService": false,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "019d2bbb-69ee-7079-a6b1-e7cbc8a593ce"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "01a2a243-bfd2-7301-8a70-ec3a89f496c1"
+  ],
+  "resultIds": [
+    "01a2a242-199c-736c-8224-dcdf014ab6fe"
+  ],
+  "subjectTypeIds": [
+    "019b698a-6087-75ab-84ce-69f9a05c4feb"
+  ],
+  "departmentExecutingIds": [],
+  "departmentAuthorityIds": [],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "019d2bbb-69ee-7079-a6b1-e7cbc8a593ce",
+      "name": "Giáo dục và Đào tạo thuộc hệ thống giáo dục quốc dân",
+      "code": "G03-GD11"
+    }
+  ],
+  "category": {
+    "id": "019d2bbb-69ee-7079-a6b1-e7cbc8a593ce",
+    "name": "Giáo dục và Đào tạo thuộc hệ thống giáo dục quốc dân",
+    "code": "G03-GD11"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [],
+  "departmentsAuthority": [],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [
+    "019d9015-9d25-73eb-a102-a33e4fe610da"
+  ],
+  "unitGroupAuthorityIds": [
+    "019d9015-9d25-73eb-a102-a33e4fe610da"
+  ],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [
+    {
+      "id": "019d9015-9d25-73eb-a102-a33e4fe610da",
+      "name": "Ủy ban nhân dân cấp xã"
+    }
+  ],
+  "unitGroupsAuthority": [
+    {
+      "id": "019d9015-9d25-73eb-a102-a33e4fe610da",
+      "name": "Ủy ban nhân dân cấp xã"
+    }
+  ],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "01a2a243-bfd2-7301-8a70-ec3a89f496c1",
+      "name": "Quy định chính sách ưu tiên tuyển sinh, hỗ trợ học tập đối với người học thuộc các dân tộc thiểu số rất ít người",
+      "code": "423/2026/NĐ-CP"
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a2a242-199c-736c-8224-dcdf014ab6fe",
+      "name": "Danh sách người học đủ điều kiện hưởng chính sách hỗ trợ học tập được Ủy ban nhân dân cấp xã phê duyệt và thông báo kết quả; trường hợp không phê duyệt, văn bản trả lời nêu rõ lý do.",
+      "code": "KQ-G03.001449"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698a-6087-75ab-84ce-69f9a05c4feb",
+      "name": "Công dân Việt Nam",
+      "code": "ĐT1"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a80-747a-9d09-f80ce780479b",
+  "departmentPromulgateCode": "G03",
+  "departmentPromulgateName": "Bộ Giáo dục và Đào tạo",
+  "cases": [],
+  "fees": [],
+  "createdAt": 1798077806279,
+  "updatedAt": 1798077806279,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "Ủy ban nhân dân cấp xã nơi người học thường trú. Trường hợp chưa đủ điều kiện thực hiện trên môi trường điện tử, việc cung cấp, bổ sung thông tin thực hiện tại cơ sở giáo dục, Bộ phận Một cửa của Ủy ban nhân dân cấp xã nơi người học thường trú hoặc qua dịch vụ bưu chính.",
+  "delegatedAgencies": "",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "Người học thuộc các dân tộc thiểu số rất ít người, thuộc đối tượng quy định tại khoản 1 Điều 2 Nghị định số 423/2026/NĐ-CP và đang học tại cơ sở giáo dục ngoài công lập.",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a2a244-9ebc-77ec-a6a7-c7b67f77a05f",
+    "proposalNumber": "3642/QĐ-BGDĐT",
+    "decisionDate": 1797181200000,
+    "decisionNumber": null,
+    "publicationDate": 1798077806188,
+    "issuingAgency": {
+      "id": "019d2be3-6a80-747a-9d09-f80ce780479b",
+      "name": "Bộ Giáo dục và Đào tạo"
+    },
+    "proposalType": "STANDARD"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": false,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    }
+  ]
+}

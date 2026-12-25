@@ -1,0 +1,32 @@
+{
+  "last_updated": "2026-12-25T21:28:20.649Z",
+  "province_name": "Tỉnh Gia Lai",
+  "province_code": "H21",
+  "total_eligible_records": 2113,
+  "administrative_records": 2047,
+  "internal_records": 66,
+  "non_territorial": {
+    "total": 44,
+    "admin_total": 43,
+    "province_admin_total": 24,
+    "ward_admin_total": 23
+  },
+  "province_records": 1796,
+  "ward_records": 485,
+  "breakdown": {
+    "province_only": 1628,
+    "ward_only": 317,
+    "both_province_and_ward": 168
+  },
+  "excluded_summary": {
+    "police": 224,
+    "customs": 117,
+    "tax": 103,
+    "bank": 140,
+    "court": 3,
+    "cuc_vu": 81,
+    "other_provinces": 2367,
+    "other_levels": 2043
+  },
+  "circuit_breaker_status": "COMPLETED"
+}

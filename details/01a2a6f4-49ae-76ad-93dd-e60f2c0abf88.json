@@ -1,0 +1,104 @@
+{
+  "id": "01a2a6f4-49ae-76ad-93dd-e60f2c0abf88",
+  "so_quyet_dinh": "3733/QĐ-BGDĐT",
+  "trich_yeu": "Về việc công bố thủ tục hành chính bị bãi bỏ lĩnh vực kiểm định chất lượng giáo dục thuộc phạm vi, chức năng quản lý của Bộ Giáo dục và Đào tạo",
+  "ngay_quyet_dinh": "2026-12-22",
+  "decision_date_ts": 1797872400000,
+  "ngay_cong_bo": "2026-12-24",
+  "publication_date_ts": 1798098688867,
+  "created_at_ts": 1798097357202,
+  "updated_at_ts": 1798098688867,
+  "co_quan_ban_hanh": "Bộ Giáo dục và Đào tạo",
+  "ma_co_quan": "019d2be3-6a80-747a-9d09-f80ce780479b",
+  "linh_vuc": [
+    "Kiểm định chất lượng giáo dục"
+  ],
+  "loai_quyet_dinh": "STANDARD",
+  "trang_thai": "PUBLICATION",
+  "tep_dinh_kem": [
+    {
+      "fileId": "01a2a6f3-3a23-761a-ba71-50f0213501af",
+      "fileName": "QD 3733 cong bo bai bo TTHC.pdf"
+    }
+  ],
+  "url": "https://dichvucong.gov.vn/quyet-dinh-cong-bo/01a2a6f4-49ae-76ad-93dd-e60f2c0abf88",
+  "source_updated_at_ts": 1798098688867,
+  "fetched_at": "2026-12-25T21:28:25.040Z",
+  "thong_tin_chi_tiet": {
+    "id": "01a2a6f4-49ae-76ad-93dd-e60f2c0abf88",
+    "state": "PUBLICATION",
+    "proposalNumber": "3733/QĐ-BGDĐT",
+    "proposalExcerpt": "Về việc công bố thủ tục hành chính bị bãi bỏ lĩnh vực kiểm định chất lượng giáo dục thuộc phạm vi, chức năng quản lý của Bộ Giáo dục và Đào tạo",
+    "completionDate": 1798098676104,
+    "issuingAgencyId": "019d2be3-6a80-747a-9d09-f80ce780479b",
+    "categoryIds": [
+      "019d2bbb-69ee-7079-a6b1-dd2039f99635"
+    ],
+    "note": null,
+    "proposalAttachmentFiles": [
+      {
+        "fileId": "01a2a6f3-3a23-761a-ba71-50f0213501af",
+        "fileName": "QD 3733 cong bo bai bo TTHC.pdf"
+      }
+    ],
+    "decisionAttachmentFiles": [],
+    "decisionDate": 1797872400000,
+    "decisionNumber": null,
+    "publicationDate": 1798098688867,
+    "effectiveDate": 1799514000000,
+    "proposalType": "STANDARD",
+    "departmentId": "019d2be3-6a80-747a-9d09-f80ce780479b",
+    "importBy": null,
+    "createdAt": 1798097357202,
+    "updatedAt": 1798098688867,
+    "department": {
+      "id": "019d2be3-6a80-747a-9d09-f80ce780479b",
+      "name": "Bộ Giáo dục và Đào tạo"
+    },
+    "categories": [
+      {
+        "id": "019d2bbb-69ee-7079-a6b1-dd2039f99635",
+        "name": "Kiểm định chất lượng giáo dục"
+      }
+    ]
+  },
+  "tthc_kem_theo": {
+    "cong_khai_moi": {
+      "count": 0,
+      "items": []
+    },
+    "sua_doi_bo_sung": {
+      "count": 0,
+      "items": []
+    },
+    "bai_bo": {
+      "count": 2,
+      "items": [
+        {
+          "id": "019d2bf8-990a-716e-a5d8-1461013352f3",
+          "ma_tthc": "1.001955",
+          "ten_tthc": "Cấp thẻ Kiểm định viên kiểm định chất lượng giáo dục",
+          "linh_vuc": [
+            "Kiểm định chất lượng giáo dục"
+          ],
+          "ngay_hieu_luc": "2022-06-24",
+          "trang_thai": "INACTIVE",
+          "url": "https://dichvucong.gov.vn/thu-tuc-hanh-chinh/019d2bf8-990a-716e-a5d8-1461013352f3",
+          "url_nop_truc_tuyen": "https://dichvucong.gov.vn/tim-kiem-thu-tuc-hanh-chinh?formalityId=019d2bf8-990a-716e-a5d8-1461013352f3"
+        },
+        {
+          "id": "019d2bf8-9909-764e-b7cf-8906a34a91c1",
+          "ma_tthc": "1.001951",
+          "ten_tthc": "Cấp lại thẻ Kiểm định viên kiểm định chất lượng giáo dục",
+          "linh_vuc": [
+            "Kiểm định chất lượng giáo dục"
+          ],
+          "ngay_hieu_luc": "2022-06-24",
+          "trang_thai": "INACTIVE",
+          "url": "https://dichvucong.gov.vn/thu-tuc-hanh-chinh/019d2bf8-9909-764e-b7cf-8906a34a91c1",
+          "url_nop_truc_tuyen": "https://dichvucong.gov.vn/tim-kiem-thu-tuc-hanh-chinh?formalityId=019d2bf8-9909-764e-b7cf-8906a34a91c1"
+        }
+      ]
+    }
+  }
+}

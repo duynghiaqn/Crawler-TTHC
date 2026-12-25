@@ -1,0 +1,986 @@
+{
+  "id": "01a279de-6577-744a-8324-47583da72622",
+  "code": "1.117340",
+  "codeNotation": "1.117340",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "Bước 1: Người yêu cầu đăng ký nộp hồ sơ đến Trung tâm Phục vụ hành chính công.\nBước 2: Cơ quan tiếp nhận hồ sơ thực hiện: \n- Kiểm tra tính đầy đủ của thành phần hồ sơ; cấp Giấy tiếp nhận hồ sơ và hẹn trả kết quả.\nTrường hợp chưa đầy đủ thành phần hồ sơ thì trả hồ sơ kèm Phiếu yêu cầu bổ sung, hoàn thiện hồ sơ để người yêu cầu đăng ký hoàn thiện, bổ sung theo quy định.\nBước 3: Trung tâm Phục vụ hành chính công chuyển hồ sơ đến Văn phòng đăng ký đất đai.\nBước 4: Văn phòng đăng ký đất đai/Chi nhánh Văn phòng Đăng ký đất thực hiện kiểm tra điều kiện giải quyết theo quy định, trường hợp không đủ điều kiện thì trả lại hồ sơ. \n- Kiểm tra, ký duyệt mảnh trích đo bản đồ địa chính đối với trường hợp người sử dụng đất có nhu cầu xác định lại kích thước các cạnh, diện tích của thửa đất.\n- Trích lục bản đồ địa chính hoặc trích đo bản đồ địa chính thửa đất đối với nơi chưa có bản đồ địa chính hoặc chỉ có bản đồ địa chính dạng giấy đã rách nát, hư hỏng đối với trường hợp Giấy chứng nhận đã cấp chưa sử dụng bản đồ địa chính hoặc chưa sử dụng trích đo bản đồ địa chính thửa đất và người sử dụng đất có nhu cầu cấp mới Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất hoặc thuộc trường hợp phải cấp mới Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất.\n- Gửi Phiếu chuyển thông tin để xác định nghĩa vụ tài chính về đất đai theo Mẫu số 19 tại Phụ lục IV ban hành kèm theo Quyết định số 104/2026/QĐ-UBND đến cơ quan thuế để xác định và thông báo thu nghĩa vụ tài chính đối với trường hợp phải thực hiện nghĩa vụ tài chính theo quy định của pháp luật.\n- Chỉnh lý, cập nhật biến động vào hồ sơ địa chính, cơ sở dữ liệu đất đai; Cấp mới Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất hoặc xác nhận thay đổi trên Giấy chứng nhận đã cấp đối với trường hợp không phải thực hiện nghĩa vụ tài chính; trao Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất hoặc gửi cơ quan tiếp nhận hồ sơ để trao cho người được cấp; thông báo bằng văn bản cho Cơ quan quản lý đất đai, Chủ tịch UBND cấp xã nơi có đất và cơ quan Thuế để phối hợp quản lý đối tượng sử dụng đất mới tiếp tục thực hiện các quyền và nghĩa vụ trong hợp đồng thuê đất đối với trường hợp sử dụng đất theo hình thức thuê đất của Nhà nước.\nTrường hợp phải thực hiện nghĩa vụ tài chính thì thực hiện các công việc quy định tại điểm này khi có thông tin từ cơ sở dữ liệu được liên thông hoặc chứng từ hoặc giấy tờ chứng minh đã hoàn thành nghĩa vụ tài chính.\nTrường hợp giấy chứng nhận được cấp do nhận chuyển quyền trước ngày 01 tháng 7 năm 2004 chưa xác định cụ thể diện tích đất ở (bao gồm cả trường hợp xác nhận thay đổi trên giấy chứng nhận hoặc cấp giấy chứng nhận mới) thì Văn phòng Đăng ký đất đai gửi văn bản xin ý kiến và thực hiện các công việc trên sau khi có ý kiến về việc xác định lại diện tích đất ở trên giấy chứng nhận đã cấp của cơ quan có thẩm quyền cấp giấy chứng nhận lần đầu."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 11,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Thay đổi QSDĐ, quyền sở hữu tài sản gắn liền với đất do chia, tách, hợp nhất, sáp nhập, chuyển đổi mô hình tổ chức, chuyển đổi loại hình doanh nghiệp.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 700,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tiếp-Chuyển quyền sở hữu tài sản gắn liền với đất đối với các tổ chức; hộ gia đình, cá nhân (I.6.4)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "FEE",
+          "value": 100000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tiếp-Chuyển quyền sử dụng đất nông nghiệp và các loại đất khác-Diện tích dưới 500m2 (I.6.5)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "FEE",
+          "value": 150000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tiếp-Chuyển quyền sử dụng đất nông nghiệp và các loại đất khác-Diện tích từ 500m2 trở lên (I.6.5)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "SERVICE_FEE",
+          "value": 14000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "LỆ PHÍ nộp Trực tiếp-Chứng nhận đăng ký biến động về đất đai-Cá nhân (II.4.3)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "SERVICE_FEE",
+          "value": 30000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "LỆ PHÍ nộp Trực tiếp-Chứng nhận đăng ký biến động về đất đai-Tổ chức (II.4.3)",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 11,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Thay đổi QSDĐ, quyền sở hữu tài sản gắn liền với đất do chia, tách, hợp nhất, sáp nhập, chuyển đổi mô hình tổ chức, chuyển đổi loại hình doanh nghiệp.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 700,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tiếp-Chuyển quyền sở hữu tài sản gắn liền với đất đối với các tổ chức; hộ gia đình, cá nhân (I.6.4)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "FEE",
+          "value": 100000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tiếp-Chuyển quyền sử dụng đất nông nghiệp và các loại đất khác-Diện tích dưới 500m2 (I.6.5)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "FEE",
+          "value": 150000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tiếp-Chuyển quyền sử dụng đất nông nghiệp và các loại đất khác-Diện tích từ 500m2 trở lên (I.6.5)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "SERVICE_FEE",
+          "value": 14000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "LỆ PHÍ nộp Trực tiếp-Chứng nhận đăng ký biến động về đất đai-Cá nhân (II.4.3)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "SERVICE_FEE",
+          "value": 30000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "LỆ PHÍ nộp Trực tiếp-Chứng nhận đăng ký biến động về đất đai-Tổ chức (II.4.3)",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 11,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Thay đổi QSDĐ, quyền sở hữu tài sản gắn liền với đất do chia, tách, hợp nhất, sáp nhập, chuyển đổi mô hình tổ chức, chuyển đổi loại hình doanh nghiệp.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 350,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tuyến-Chuyển quyền sở hữu tài sản gắn liền với đất đối với các tổ chức; hộ gia đình, cá nhân (I.6.4)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "FEE",
+          "value": 50000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tuyến-Chuyển quyền sử dụng đất nông nghiệp và các loại đất khác-Diện tích dưới 500m2 (I.6.5)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "FEE",
+          "value": 75000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tuyến-Chuyển quyền sử dụng đất nông nghiệp và các loại đất khác-Diện tích từ 500m2 trở lên (I.6.5)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "SERVICE_FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "nộp Trực tuyến miễn Lệ phí",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 21,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Thay đổi QSDĐ, quyền sở hữu tài sản gắn liền với đất do chia, tách, hợp nhất, sáp nhập, chuyển đổi mô hình tổ chức, chuyển đổi loại hình doanh nghiệp. Đối với các xã miền núi, vùng sâu, vùng xa, vùng có điều kiện kinh tế - xã hội khó khăn, vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 700,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tiếp-Chuyển quyền sở hữu tài sản gắn liền với đất đối với các tổ chức; hộ gia đình, cá nhân (I.6.4)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "FEE",
+          "value": 100000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tiếp-Chuyển quyền sử dụng đất nông nghiệp và các loại đất khác-Diện tích dưới 500m2 (I.6.5)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "FEE",
+          "value": 150000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tiếp-Chuyển quyền sử dụng đất nông nghiệp và các loại đất khác-Diện tích từ 500m2 trở lên (I.6.5)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "SERVICE_FEE",
+          "value": 14000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "LỆ PHÍ nộp Trực tiếp-Chứng nhận đăng ký biến động về đất đai-Cá nhân (II.4.3)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "SERVICE_FEE",
+          "value": 30000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "LỆ PHÍ nộp Trực tiếp-Chứng nhận đăng ký biến động về đất đai-Tổ chức (II.4.3)",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 21,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Thay đổi QSDĐ, quyền sở hữu tài sản gắn liền với đất do chia, tách, hợp nhất, sáp nhập, chuyển đổi mô hình tổ chức, chuyển đổi loại hình doanh nghiệp.Đối với các xã miền núi, vùng sâu, vùng xa, vùng có điều kiện kinh tế - xã hội khó khăn, vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 700,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tiếp-Chuyển quyền sở hữu tài sản gắn liền với đất đối với các tổ chức; hộ gia đình, cá nhân (I.6.4)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "FEE",
+          "value": 100000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tiếp-Chuyển quyền sử dụng đất nông nghiệp và các loại đất khác-Diện tích dưới 500m2 (I.6.5)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "FEE",
+          "value": 150000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tiếp-Chuyển quyền sử dụng đất nông nghiệp và các loại đất khác-Diện tích từ 500m2 trở lên (I.6.5)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "SERVICE_FEE",
+          "value": 14000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "LỆ PHÍ nộp Trực tiếp-Chứng nhận đăng ký biến động về đất đai-Cá nhân (II.4.3)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "SERVICE_FEE",
+          "value": 30000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "LỆ PHÍ nộp Trực tiếp-Chứng nhận đăng ký biến động về đất đai-Tổ chức (II.4.3)",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 21,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Thay đổi QSDĐ, quyền sở hữu tài sản gắn liền với đất do chia, tách, hợp nhất, sáp nhập, chuyển đổi mô hình tổ chức, chuyển đổi loại hình doanh nghiệp.Đối với các xã miền núi, vùng sâu, vùng xa, vùng có điều kiện kinh tế - xã hội khó khăn, vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 350,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tuyến-Chuyển quyền sở hữu tài sản gắn liền với đất đối với các tổ chức; hộ gia đình, cá nhân (I.6.4)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "FEE",
+          "value": 50000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tuyến-Chuyển quyền sử dụng đất nông nghiệp và các loại đất khác-Diện tích dưới 500m2 (I.6.5)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "FEE",
+          "value": 75000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tuyến-Chuyển quyền sử dụng đất nông nghiệp và các loại đất khác-Diện tích từ 500m2 trở lên (I.6.5)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "SERVICE_FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "nộp Trực tuyến miễn Lệ phí",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 8,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Cấp GCN theo quy hoạch xây dựng chi tiết hoặc điều chỉnh quy hoạch xây dựng chi tiết.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 700,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tiếp-Chuyển quyền sở hữu tài sản gắn liền với đất đối với các tổ chức; hộ gia đình, cá nhân (I.6.4)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "FEE",
+          "value": 100000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tiếp-Chuyển quyền sử dụng đất nông nghiệp và các loại đất khác-Diện tích dưới 500m2 (I.6.5)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "FEE",
+          "value": 150000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tiếp-Chuyển quyền sử dụng đất nông nghiệp và các loại đất khác-Diện tích từ 500m2 trở lên (I.6.5)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "SERVICE_FEE",
+          "value": 14000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "LỆ PHÍ nộp Trực tiếp-Chứng nhận đăng ký biến động về đất đai-Cá nhân (II.4.3)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "SERVICE_FEE",
+          "value": 30000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "LỆ PHÍ nộp Trực tiếp-Chứng nhận đăng ký biến động về đất đai-Tổ chức (II.4.3)",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 8,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Cấp GCN theo quy hoạch xây dựng chi tiết hoặc điều chỉnh quy hoạch xây dựng chi tiết.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 700,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tiếp-Chuyển quyền sở hữu tài sản gắn liền với đất đối với các tổ chức; hộ gia đình, cá nhân (I.6.4)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "FEE",
+          "value": 100000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tiếp-Chuyển quyền sử dụng đất nông nghiệp và các loại đất khác-Diện tích dưới 500m2 (I.6.5)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "FEE",
+          "value": 150000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tiếp-Chuyển quyền sử dụng đất nông nghiệp và các loại đất khác-Diện tích từ 500m2 trở lên (I.6.5)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "SERVICE_FEE",
+          "value": 14000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "LỆ PHÍ nộp Trực tiếp-Chứng nhận đăng ký biến động về đất đai-Cá nhân (II.4.3)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "SERVICE_FEE",
+          "value": 30000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "LỆ PHÍ nộp Trực tiếp-Chứng nhận đăng ký biến động về đất đai-Tổ chức (II.4.3)",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 8,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Cấp GCN theo quy hoạch xây dựng chi tiết hoặc điều chỉnh quy hoạch xây dựng chi tiết.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 350,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tuyến-Chuyển quyền sở hữu tài sản gắn liền với đất đối với các tổ chức; hộ gia đình, cá nhân (I.6.4)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "FEE",
+          "value": 50000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tuyến-Chuyển quyền sử dụng đất nông nghiệp và các loại đất khác-Diện tích dưới 500m2 (I.6.5)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "FEE",
+          "value": 75000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tuyến-Chuyển quyền sử dụng đất nông nghiệp và các loại đất khác-Diện tích từ 500m2 trở lên (I.6.5)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "SERVICE_FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "nộp Trực tuyến miễn Lệ phí",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 18,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Cấp GCN theo quy hoạch xây dựng chi tiết hoặc điều chỉnh quy hoạch xây dựng chi tiết.Đối với các xã miền núi, vùng sâu, vùng xa, vùng có điều kiện kinh tế - xã hội khó khăn, vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 700,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tiếp-Chuyển quyền sở hữu tài sản gắn liền với đất đối với các tổ chức; hộ gia đình, cá nhân (I.6.4)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "FEE",
+          "value": 100000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tiếp-Chuyển quyền sử dụng đất nông nghiệp và các loại đất khác-Diện tích dưới 500m2 (I.6.5)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "FEE",
+          "value": 150000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tiếp-Chuyển quyền sử dụng đất nông nghiệp và các loại đất khác-Diện tích từ 500m2 trở lên (I.6.5)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "SERVICE_FEE",
+          "value": 14000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "LỆ PHÍ nộp Trực tiếp-Chứng nhận đăng ký biến động về đất đai-Cá nhân (II.4.3)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "SERVICE_FEE",
+          "value": 30000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "LỆ PHÍ nộp Trực tiếp-Chứng nhận đăng ký biến động về đất đai-Tổ chức (II.4.3)",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 18,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Cấp GCN theo quy hoạch xây dựng chi tiết hoặc điều chỉnh quy hoạch xây dựng chi tiết.Đối với các xã miền núi, vùng sâu, vùng xa, vùng có điều kiện kinh tế - xã hội khó khăn, vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 700,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tiếp-Chuyển quyền sở hữu tài sản gắn liền với đất đối với các tổ chức; hộ gia đình, cá nhân (I.6.4)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "FEE",
+          "value": 100000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tiếp-Chuyển quyền sử dụng đất nông nghiệp và các loại đất khác-Diện tích dưới 500m2 (I.6.5)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "FEE",
+          "value": 150000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tiếp-Chuyển quyền sử dụng đất nông nghiệp và các loại đất khác-Diện tích từ 500m2 trở lên (I.6.5)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "SERVICE_FEE",
+          "value": 14000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "LỆ PHÍ nộp Trực tiếp-Chứng nhận đăng ký biến động về đất đai-Cá nhân (II.4.3)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "SERVICE_FEE",
+          "value": 30000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "LỆ PHÍ nộp Trực tiếp-Chứng nhận đăng ký biến động về đất đai-Tổ chức (II.4.3)",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 18,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Cấp GCN theo quy hoạch xây dựng chi tiết hoặc điều chỉnh quy hoạch xây dựng chi tiết.Đối với các xã miền núi, vùng sâu, vùng xa, vùng có điều kiện kinh tế - xã hội khó khăn, vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 350,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tuyến-Chuyển quyền sở hữu tài sản gắn liền với đất đối với các tổ chức; hộ gia đình, cá nhân (I.6.4)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "FEE",
+          "value": 50000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tuyến-Chuyển quyền sử dụng đất nông nghiệp và các loại đất khác-Diện tích dưới 500m2 (I.6.5)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "FEE",
+          "value": 75000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "PHÍ nộp Trực tuyến-Chuyển quyền sử dụng đất nông nghiệp và các loại đất khác-Diện tích từ 500m2 trở lên (I.6.5)",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "SERVICE_FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "nộp Trực tuyến miễn Lệ phí",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    }
+  ],
+  "description": "Trường hợp thực hiện thủ tục dẫn đến tách thửa đất, hợp thửa đất thì phải đảm bảo điều kiện quy định tại Điều 220 Luật Đất đai, Nghị quyết số 254/2025/QH15 và Quy định của UBND tỉnh Bắc Ninh.",
+  "name": "Đăng ký biến động thay đổi quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất do chia, tách, hợp nhất, sáp nhập tổ chức hoặc chuyển đổi mô hình tổ chức, chuyển đổi loại hình doanh nghiệp theo quy định của pháp luật về doanh nghiệp; điều chỉnh quy hoạch xây dựng chi tiết; cấp Giấy chứng nhận cho từng thửa đất theo quy hoạch xây dựng chi tiết cho chủ đầu tư dự án có nhu cầu",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "a) Đối với trường hợp thay đổi quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất do chia, tách, hợp nhất, sáp nhập tổ chức hoặc chuyển đổi mô hình tổ chức, chuyển đổi loại hình doanh nghiệp theo quy định của pháp luật về doanh nghiệp:",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a277f3-ff2a-7759-912d-dc06cde57663",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Mảnh trích đo bản đồ địa chính thửa đất đối với trường hợp người sử dụng đất có nhu cầu đo đạc để xác định lại kích thước các cạnh, diện tích của thửa đất.",
+          "code": "TPHS.H05.0013",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a277f7-b7f5-760f-8ec1-8ce21403eaf5",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Đơn đăng ký biến động đất đai, tài sản gắn liền với đất theo Mẫu số 18 tại Phụ lục IV ban hành kèm theo Quyết định số 104/2026/QĐ-UBND do người nhận chuyển nhượng quyền sử dụng đất, quyền sở hữu nhà ở, công trình xây dựng, hạng mục công trình xây dựng kê khai.",
+          "code": "TPHS.H05.0028",
+          "attachments": [
+            {
+              "id": "01a27858-2c41-7714-b004-5a180746bc50",
+              "fileName": "Mẫu số 18 Đơn đăng ký biến động đất đai, tài sản gắn liền với đất.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a27858-2c41-7714-b004-5a180746bc50/Mẫu số 18 Đơn đăng ký biến động đất đai, tài sản gắn liền với đất.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a277f0-312a-71d1-b91d-aa37c8a8d24b",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Giấy chứng nhận đã cấp, trừ trường hợp thực hiện quyết định hoặc bản án của Toà án nhân dân, quyết định thi hành án của cơ quan thi hành án đã có hiệu lực thi hành hoặc trường hợp đấu giá, giao quyền sử dụng đất, tài sản gắn liền với đất theo yêu cầu của Toà án, cơ quan thi hành án mà không thu hồi được Giấy chứng nhận đã cấp.",
+          "code": "TPHS.H05.0007",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a277fc-40f0-75cb-9fad-d2aad62e4acf",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Giấy chứng nhận đăng ký doanh nghiệp hoặc văn bản về việc thành lập tổ chức sau khi thay đổi (trường hợp không khai thác được thông tin trên Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp).",
+          "code": "TPHS.H05.0047",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a277fc-99d2-72f6-9157-42f8ce05fae5",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Quyết định của cơ quan, tổ chức có thẩm quyền hoặc văn bản về việc chia, tách, hợp nhất, sáp nhập, chuyển đổi mô hình tổ chức, chuyển đổi loại hình doanh nghiệp theo quy định của pháp luật về doanh nghiệp phù hợp với quy định của pháp luật, trong đó phải xác định rõ tổ chức được sử dụng đất, sở hữu tài sản gắn liền với đất sau khi chia, tách, hợp nhất, sáp nhập, chuyển đổi mô hình tổ chức, chuyển đổi loại hình doanh nghiệp.",
+          "code": "TPHS.H05.0048",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a277fc-dbd2-751b-a0a2-fc13bd05e726",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Bản vẽ tách thửa đất, hợp thửa đất theo Mẫu số 22a tại Phụ lục IV ban hành kèm theo Quyết định đối với trường hợp phải tách thửa đất, hợp thửa đất.",
+          "code": "TPHS.H05.0049",
+          "attachments": [
+            {
+              "id": "01a27858-a539-753e-b8de-63d99ef332b5",
+              "fileName": "Mẫu số 22a Bản vẽ tách thửa đất, hợp thửa đất.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a27858-a539-753e-b8de-63d99ef332b5/Mẫu số 22a Bản vẽ tách thửa đất, hợp thửa đất.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a277f3-ff2a-7759-912d-dc06cde57663",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Mảnh trích đo bản đồ địa chính thửa đất đối với trường hợp người sử dụng đất có nhu cầu đo đạc để xác định lại kích thước các cạnh, diện tích của thửa đất.",
+          "code": "TPHS.H05.0013",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a277ee-b762-7628-9e19-6a4a2c4b4174",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Văn bản về việc đại diện theo quy định của pháp luật về dân sự đối với trường hợp thực hiện thủ tục đăng ký đất đai, tài sản gắn liền với đất thông qua người đại diện.",
+          "code": "TPHS.H05.0005",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "name": "b) Đối với trường hợp điều chỉnh quy hoạch xây dựng chi tiết",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a277f7-b7f5-760f-8ec1-8ce21403eaf5",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Đơn đăng ký biến động đất đai, tài sản gắn liền với đất theo Mẫu số 18 tại Phụ lục IV ban hành kèm theo Quyết định số 104/2026/QĐ-UBND do người nhận chuyển nhượng quyền sử dụng đất, quyền sở hữu nhà ở, công trình xây dựng, hạng mục công trình xây dựng kê khai.",
+          "code": "TPHS.H05.0028",
+          "attachments": [
+            {
+              "id": "01a27858-2c41-7714-b004-5a180746bc50",
+              "fileName": "Mẫu số 18 Đơn đăng ký biến động đất đai, tài sản gắn liền với đất.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a27858-2c41-7714-b004-5a180746bc50/Mẫu số 18 Đơn đăng ký biến động đất đai, tài sản gắn liền với đất.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a277f0-312a-71d1-b91d-aa37c8a8d24b",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Giấy chứng nhận đã cấp, trừ trường hợp thực hiện quyết định hoặc bản án của Toà án nhân dân, quyết định thi hành án của cơ quan thi hành án đã có hiệu lực thi hành hoặc trường hợp đấu giá, giao quyền sử dụng đất, tài sản gắn liền với đất theo yêu cầu của Toà án, cơ quan thi hành án mà không thu hồi được Giấy chứng nhận đã cấp.",
+          "code": "TPHS.H05.0007",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a2780c-a48d-776c-b1aa-a2da596b5ec8",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Quyết định phê duyệt điều chỉnh quy hoạch xây dựng chi tiết của cơ quan có thẩm quyền kèm theo bản đồ điều chỉnh quy hoạch xây dựng chi tiết và bản đồ địa chính hoặc mảnh trích đo bản đồ địa chính; trường hợp phải xác định lại giá đất thì nộp thêm giấy tờ chứng minh đã hoàn thành nghĩa vụ tài chính về đất đai.",
+          "code": "TPHS.H05.0050",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a277ee-b762-7628-9e19-6a4a2c4b4174",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Văn bản về việc đại diện theo quy định của pháp luật về dân sự đối với trường hợp thực hiện thủ tục đăng ký đất đai, tài sản gắn liền với đất thông qua người đại diện.",
+          "code": "TPHS.H05.0005",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "name": "c) Đối với trường hợp cấp Giấy chứng nhận cho từng thửa đất theo quy hoạch xây dựng chi tiết cho chủ đầu tư dự án có nhu cầu:",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a277f7-b7f5-760f-8ec1-8ce21403eaf5",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Đơn đăng ký biến động đất đai, tài sản gắn liền với đất theo Mẫu số 18 tại Phụ lục IV ban hành kèm theo Quyết định số 104/2026/QĐ-UBND do người nhận chuyển nhượng quyền sử dụng đất, quyền sở hữu nhà ở, công trình xây dựng, hạng mục công trình xây dựng kê khai.",
+          "code": "TPHS.H05.0028",
+          "attachments": [
+            {
+              "id": "01a27858-2c41-7714-b004-5a180746bc50",
+              "fileName": "Mẫu số 18 Đơn đăng ký biến động đất đai, tài sản gắn liền với đất.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a27858-2c41-7714-b004-5a180746bc50/Mẫu số 18 Đơn đăng ký biến động đất đai, tài sản gắn liền với đất.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a277f0-312a-71d1-b91d-aa37c8a8d24b",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Giấy chứng nhận đã cấp, trừ trường hợp thực hiện quyết định hoặc bản án của Toà án nhân dân, quyết định thi hành án của cơ quan thi hành án đã có hiệu lực thi hành hoặc trường hợp đấu giá, giao quyền sử dụng đất, tài sản gắn liền với đất theo yêu cầu của Toà án, cơ quan thi hành án mà không thu hồi được Giấy chứng nhận đã cấp.",
+          "code": "TPHS.H05.0007",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a2780c-d286-72f8-a68b-9504e57d6430",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Quyết định phê duyệt quy hoạch xây dựng chi tiết của cơ quan có thẩm quyền kèm theo bản đồ quy hoạch xây dựng chi tiết và bản đồ địa chính hoặc mảnh trích đo bản đồ địa chính.",
+          "code": "TPHS.H05.0051",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a277ee-b762-7628-9e19-6a4a2c4b4174",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Văn bản về việc đại diện theo quy định của pháp luật về dân sự đối với trường hợp thực hiện thủ tục đăng ký đất đai, tài sản gắn liền với đất thông qua người đại diện.",
+          "code": "TPHS.H05.0005",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "name": "* Hồ sơ khai nghĩa vụ tài chính (thực hiện theo cơ chế liên thông giải quyết TTHC):",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a278a5-7bea-769b-bbf6-7c33509bc96e",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Tờ khai lệ phí trước bạ nhà, đất (Mẫu số 01/LPTB) tại Phụ lục IV ban hành kèm theo Quyết định số 104/2026/QĐ-UBND.",
+          "code": "TPHS.H05.0176",
+          "attachments": [
+            {
+              "id": "01a2792b-7cec-737d-b85f-b31f83db2f9f",
+              "fileName": "TỜ KHAI LỆ PHÍ TRƯỚC BẠ.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a2792b-7cec-737d-b85f-b31f83db2f9f/TỜ KHAI LỆ PHÍ TRƯỚC BẠ.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a278a5-b0a4-701b-b917-db07d3b9f31b",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Tờ khai thuế sử dụng đất phi nông nghiệp (Mẫu số 01/TK-SDĐPNN đối với cá nhân hoặc Mẫu số 02/TK-SDĐPNN đối với tổ chức) tại Phụ lục IV ban hành kèm theo Quyết định số 104/2026/QĐ-UBND.",
+          "code": "TPHS.H05.0177",
+          "attachments": []
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "ASSIGNED_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": false,
+  "type": "SPECIFIC",
+  "isWard": false,
+  "isProvince": true,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": false,
+  "isSharedService": true,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "019d2bbb-69ee-7079-a6b3-02acce6471b7"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "019fa1e8-86a6-71df-9b88-c4f1e3d6e389",
+    "01a27280-d5ab-740e-b18d-2e14ccfc15ec"
+  ],
+  "resultIds": [
+    "01a2785c-35ae-763f-9c22-ea0b7ff6bb33"
+  ],
+  "subjectTypeIds": [
+    "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+    "019b6990-a906-76be-90f0-08d93db85329",
+    "01a272b1-58b2-73ed-a612-67eafe72c86a"
+  ],
+  "departmentExecutingIds": [
+    "019d2be3-6a84-779d-b3f1-c79233d97192"
+  ],
+  "departmentAuthorityIds": [
+    "019d2be3-6a84-779d-b3f1-c79233d97192"
+  ],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "019d2bbb-69ee-7079-a6b3-02acce6471b7",
+      "name": "Đất đai",
+      "code": "G13-TN02"
+    }
+  ],
+  "category": {
+    "id": "019d2bbb-69ee-7079-a6b3-02acce6471b7",
+    "name": "Đất đai",
+    "code": "G13-TN02"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [
+    {
+      "id": "019d2be3-6a84-779d-b3f1-c79233d97192",
+      "name": "Văn phòng đăng ký đất đai Bắc Ninh",
+      "code": "H05.34.44"
+    }
+  ],
+  "departmentsAuthority": [
+    {
+      "id": "019d2be3-6a84-779d-b3f1-c79233d97192",
+      "name": "Văn phòng đăng ký đất đai Bắc Ninh",
+      "code": "H05.34.44"
+    }
+  ],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [],
+  "unitGroupAuthorityIds": [],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [],
+  "unitGroupsAuthority": [],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "019fa1e8-86a6-71df-9b88-c4f1e3d6e389",
+      "name": "Nghị quyết số 86/2025/NQ-HĐND Quy định mức thu, miễn, giảm, thu, nộp, quản lý và sử dụng một số loại phí và lệ phí trên địa bàn tỉnh Bắc Ninh",
+      "code": "86/2025/NQ-HĐND"
+    },
+    {
+      "id": "01a27280-d5ab-740e-b18d-2e14ccfc15ec",
+      "name": "Về việc Ban hành Quy định về trình tự, thủ tục hành chính về đất đai áp dụng trên địa bàn thành phố Bắc Ninh",
+      "code": "104/2026/QĐ-UBND."
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a2785c-35ae-763f-9c22-ea0b7ff6bb33",
+      "name": "Giấy chứng nhận",
+      "code": "KQ.H05.0003"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "01a272b1-58b2-73ed-a612-67eafe72c86a",
+      "name": "Tổ chức, cá nhân.",
+      "code": "ĐT 22"
+    },
+    {
+      "id": "019b6990-a906-76be-90f0-08d93db85329",
+      "name": "Doanh nghiệp Việt Nam",
+      "code": "ĐT8"
+    },
+    {
+      "id": "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+      "name": "Doanh nghiệp",
+      "code": "ĐT2"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a84-779d-b3ed-9649c4f016cd",
+  "departmentPromulgateCode": "H05",
+  "departmentPromulgateName": "UBND thành phố Bắc Ninh",
+  "cases": [
+    {
+      "id": "01a28183-bea9-76cb-9a49-3c85c050dd29",
+      "name": "Đăng ký biến động thay đổi quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất do chia, tách, hợp nhất, sáp nhập tổ chức hoặc chuyển đổi mô hình tổ chức, chuyển đổi loại hình doanh nghiệp theo quy định của pháp luật về doanh nghiệp; điều chỉnh quy hoạch xây dựng chi tiết; cấp Giấy chứng nhận cho từng thửa đất theo quy hoạch xây dựng chi tiết cho chủ đầu tư dự án có nhu cầu",
+      "code": "1.117340.01",
+      "processingDay": {
+        "qty": 21,
+        "type": "WORKING_DAY"
+      },
+      "profileComponents": []
+    }
+  ],
+  "fees": [],
+  "createdAt": 1797411768464,
+  "updatedAt": 1797411768464,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "Văn phòng đăng ký đất đai Bắc Ninh",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "Thực hiện nộp hồ sơ không phụ thuộc vào địa giới hành chính bằng một trong các hình thức sau:\na) Nộp trực tiếp hoặc thông qua dịch vụ bưu chính công ích đến một trong các địa điểm: Trung tâm Phục vụ hành chính công thành phố (tầng 1-2 giữa tòa A, B Khu liên cơ quan, Quảng trường 3/2, phường Bắc Giang); Điểm tiếp nhận và trả kết quả phường Kinh Bắc (số 31 Kinh Dương Vương, phường Kinh Bắc); Trung tâm Phục vụ hành chính công cấp xã.\nb) Nộp trực tuyến (một phần) trên Cổng Dịch vụ công quốc gia, địa chỉ: https://dichvucong.gov.vn.",
+  "delegatedAgencies": "Văn phòng đăng ký đất đai Bắc Ninh",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "Trường hợp thực hiện thủ tục dẫn đến tách thửa đất, hợp thửa đất thì phải đảm bảo điều kiện quy định tại Điều 220 Luật Đất đai, Nghị quyết số 254/2025/QH15 và Quy định của UBND tỉnh Bắc Ninh.",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a27e0a-04f1-73bf-8615-c5f7e4b6511b",
+    "proposalNumber": "3311/QĐ-UBND",
+    "decisionDate": 1797181200000,
+    "decisionNumber": null,
+    "publicationDate": 1797411767009,
+    "issuingAgency": {
+      "id": "019d2be3-6a84-779d-b3ed-9649c4f016cd",
+      "name": "UBND thành phố Bắc Ninh"
+    },
+    "proposalType": "SPECIFIC"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": true,
+  "returningMethods": [
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE"
+      ]
+    },
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "id": "01a28839-990f-7549-ab57-b83acaa821fa",
+  "code": "6.006967",
+  "codeNotation": "6.006967",
+  "executionSteps": [
+    {
+      "name": "Bước 1",
+      "description": "Đơn vị chủ trì lập hồ sơ đề xuất Chương trình xúc tiến thương mại, gửi Sở Công Thương trước ngày 31 tháng 8 của năm trước năm kế hoạch."
+    },
+    {
+      "name": "Bước 2",
+      "description": "Trước ngày 30 tháng 9 của năm trước năm kế hoạch, Sở Công Thương chủ trì, phối hợp với Sở Tài chính, Văn phòng Ủy ban nhân dân thành phố và các cơ quan liên quan tổ chức thẩm định hồ sơ đề xuất thực hiện Chương trình của các đơn vị chủ trì."
+    },
+    {
+      "name": "Bước 3",
+      "description": "Trên cơ sở kết quả thẩm định, trước ngày 30 tháng 10 của năm trước năm kế hoạch, Sở Công Thương tổng hợp thành Chương trình xúc tiến thương mại hàng năm của thành phố, trình Ủy ban nhân dân thành phố phê duyệt."
+    },
+    {
+      "name": "Bước 4",
+      "description": "Ủy ban nhân dân thành phố xem xét, quyết định phê duyệt Chương trình xúc tiến thương mại hàng năm của thành phố."
+    },
+    {
+      "name": "Bước 5",
+      "description": "Trong thời hạn 07 ngày làm việc kể từ ngày nhận được Quyết định phê duyệt Chương trình của Ủy ban nhân dân thành phố, Sở Công Thương có trách nhiệm thông báo kết quả phê duyệt Chương trình đến các đơn vị chủ trì (Mẫu số 04) để tổ chức triển khai thực hiện theo quy định."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 67,
+      "processingTimeUnit": "DAY",
+      "description": "Gửi hồ sơ điện tử qua Hệ thống quản lý văn bản và điều hành của thành phố (địa chỉ: https://qlvbdh.bacninh.gov.vn).",
+      "fees": []
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 67,
+      "processingTimeUnit": "DAY",
+      "description": "Gửi hồ sơ điện tử qua Hệ thống quản lý văn bản và điều hành của thành phố (địa chỉ: https://qlvbdh.bacninh.gov.vn).",
+      "fees": []
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 67,
+      "processingTimeUnit": "DAY",
+      "description": "Gửi hồ sơ điện tử qua Hệ thống quản lý văn bản và điều hành của thành phố (địa chỉ: https://qlvbdh.bacninh.gov.vn).",
+      "fees": []
+    }
+  ],
+  "description": "a) Đơn vị chủ trì đáp ứng đủ các điều kiện: có tư cách pháp nhân; có chức năng, nhiệm vụ về xúc tiến thương mại; có khả năng huy động các nguồn lực để tổ chức thực hiện hoạt động xúc tiến thương mại; nắm rõ nhu cầu xúc tiến thương mại của doanh nghiệp; có kinh nghiệm, năng lực trong việc tổ chức các hoạt động xúc tiến thương mại; thực hiện hoạt động xúc tiến thương mại nhằm mang lại lợi ích cho xã hội, cộng đồng doanh nghiệp, không nhằm mục đích lợi nhuận.\nb) Nội dung Chương trình phù hợp với các quy hoạch, kế hoạch, đề án, chương trình xúc tiến thương mại, phát triển kinh tế - xã hội theo từng thời kỳ đã được Ủy ban nhân dân thành phố phê duyệt; phù hợp với nhu cầu thực tế của doanh nghiệp trên địa bàn thành phố; phù hợp với nội dung quy định tại Điều 4, Điều 5 Nghị quyết số 16/2026/NQ-HĐND ngày 16 tháng 7 năm 2026 của Hội đồng nhân dân tỉnh Bắc Ninh (nay là thành phố Bắc Ninh); đảm bảo nội dung, thời gian và tiến độ triển khai; đối với chương trình mà quá trình thực hiện kéo dài qua 02 năm tài chính, đơn vị chủ trì phải xây dựng nội dung và kinh phí cho từng năm.",
+  "name": "Thẩm định, phê duyệt chương trình xúc tiến thương mại hàng năm",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a28888-d114-763b-9346-73a77a2bd76e",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Công văn đề xuất (Mẫu số 01)",
+          "code": "TPHS.H05.0185",
+          "attachments": [
+            {
+              "id": "01a28888-bb99-76cc-9cae-ab3aa8e64d77",
+              "fileName": "Mẫu số 01.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a28888-bb99-76cc-9cae-ab3aa8e64d77/Mẫu số 01.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a28889-32a1-718f-abb0-a67a45c6a0c4",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Nội dung chi tiết Chương trình (Mẫu số 02)",
+          "code": "TPHS.H05.0186",
+          "attachments": [
+            {
+              "id": "01a28889-29a3-74a0-8f14-740c7a26c70e",
+              "fileName": "Mẫu số 02.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a28889-29a3-74a0-8f14-740c7a26c70e/Mẫu số 02.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a28889-87f0-769c-9393-3bd2dbe7664d",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Dự toán kinh phí chi tiết (Mẫu số 03)",
+          "code": "TPHS.H05.0187",
+          "attachments": [
+            {
+              "id": "01a28889-833b-7296-9f46-d8b614ddab4b",
+              "fileName": "Mẫu số 03.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a28889-833b-7296-9f46-d8b614ddab4b/Mẫu số 03.docx"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "LOCAL_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": true,
+  "type": "STANDARD_INTERNAL",
+  "isWard": false,
+  "isProvince": true,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": false,
+  "isSharedService": false,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "019d2bbb-69ee-7079-a6b1-618942ed888a"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "019f1153-379c-704d-bc23-28e186cbdc04",
+    "01a26414-0ab4-77ad-8318-7a86e3660bf0",
+    "01a26418-2ff1-7467-a8fb-7da8cab5f2d7"
+  ],
+  "resultIds": [
+    "01a2888b-ac5d-74b6-a031-8aa65980f986",
+    "01a2888b-f558-769d-97a3-b311e39202f5"
+  ],
+  "subjectTypeIds": [
+    "019b698e-91f0-7769-93ad-b9a2b156f5f7"
+  ],
+  "departmentExecutingIds": [
+    "019d2be3-6a85-74ec-a32e-aaa627094b57"
+  ],
+  "departmentAuthorityIds": [
+    "019d2be3-6a84-779d-b3ed-9649c4f016cd"
+  ],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [
+    "019d2be3-6a84-779d-b3ee-4e7eacbf95fd",
+    "019d2be3-6a84-779d-b3f0-acff534150f0"
+  ],
+  "categoriesDetails": [
+    {
+      "id": "019d2bbb-69ee-7079-a6b1-618942ed888a",
+      "name": "Xúc tiến thương mại",
+      "code": "G02-CT23"
+    }
+  ],
+  "category": {
+    "id": "019d2bbb-69ee-7079-a6b1-618942ed888a",
+    "name": "Xúc tiến thương mại",
+    "code": "G02-CT23"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [
+    {
+      "id": "019d2be3-6a85-74ec-a32e-aaa627094b57",
+      "name": "Sở Công thương thành phố Bắc Ninh",
+      "code": "H05.7"
+    }
+  ],
+  "departmentsAuthority": [
+    {
+      "id": "019d2be3-6a84-779d-b3ed-9649c4f016cd",
+      "name": "UBND thành phố Bắc Ninh",
+      "code": "H05"
+    }
+  ],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [
+    {
+      "id": "019d2be3-6a84-779d-b3ee-4e7eacbf95fd",
+      "name": "Sở Tài Chính thành phố Bắc Ninh",
+      "code": "H05.15"
+    },
+    {
+      "id": "019d2be3-6a84-779d-b3f0-acff534150f0",
+      "name": "Văn phòng UBND thành phố Bắc Ninh",
+      "code": "H05.32"
+    }
+  ],
+  "unitGroupExecutingIds": [],
+  "unitGroupAuthorityIds": [],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [
+    "019d2ef4-4db1-745c-94e3-4d0abb2c625f"
+  ],
+  "unitGroupsExecuting": [],
+  "unitGroupsAuthority": [],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [
+    {
+      "id": "019d2ef4-4db1-745c-94e3-4d0abb2c625f",
+      "name": "Cơ quan nhà nước có liên quan"
+    }
+  ],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "01a26414-0ab4-77ad-8318-7a86e3660bf0",
+      "name": "Về việc ban hành Quy chế xây dựng, quản lý và thực hiện hoạt động xúc tiến thương mại thành phố Bắc Ninh giai đoạn 2026-2030",
+      "code": "103/2026/QĐ-UBND"
+    },
+    {
+      "id": "019f1153-379c-704d-bc23-28e186cbdc04",
+      "name": "Nghị định số 230/2026/NĐ-CP ngày 25/6/2026 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 28/2018/NĐ-CP ngày 01/3/2018 của Chính phủ quy định chi tiết Luật quản lý ngoại thương về một số biện pháp phát triển ngoại thương đã được sửa đổi, bổ sung theo Nghị định số 14/2024/NĐ-CP ngày 07/02/2024 của Chính phủ;",
+      "code": "230/2026/NĐ-CP "
+    },
+    {
+      "id": "01a26418-2ff1-7467-a8fb-7da8cab5f2d7",
+      "name": "Quy định nội dung và mức hỗ trợ kinh phí thực hiện hoạt động xúc tiến thương mại tỉnh Bắc Ninh giai đoạn 2026 - 2030",
+      "code": "16/2026/NQ-HĐND.."
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a2888b-ac5d-74b6-a031-8aa65980f986",
+      "name": "Quyết định của Ủy ban nhân dân thành phố phê duyệt Chương trình xúc tiến thương mại hàng năm của thành phố",
+      "code": "KQ.H05.0027"
+    },
+    {
+      "id": "01a2888b-f558-769d-97a3-b311e39202f5",
+      "name": "Văn bản thông báo kết quả phê duyệt Chương trình của Sở Công Thương (Mẫu số 04)",
+      "code": "KQ.H05.0028"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+      "name": "Tổ chức (không bao gồm doanh nghiệp, HTX)",
+      "code": "ĐT9"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a84-779d-b3ed-9649c4f016cd",
+  "departmentPromulgateCode": "H05",
+  "departmentPromulgateName": "UBND thành phố Bắc Ninh",
+  "cases": [],
+  "fees": [],
+  "createdAt": 1797827852292,
+  "updatedAt": 1797827852292,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "Sở Công thương thành phố Bắc Ninh",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "Gửi hồ sơ điện tử qua Hệ thống quản lý văn bản và điều hành của thành phố (địa chỉ: https://qlvbdh.bacninh.gov.vn).",
+  "delegatedAgencies": "UBND thành phố Bắc Ninh",
+  "coordinatingAgencies": "Sở Tài Chính thành phố Bắc Ninh, Văn phòng UBND thành phố Bắc Ninh",
+  "requirementsAndConditions": "a) Đơn vị chủ trì đáp ứng đủ các điều kiện: có tư cách pháp nhân; có chức năng, nhiệm vụ về xúc tiến thương mại; có khả năng huy động các nguồn lực để tổ chức thực hiện hoạt động xúc tiến thương mại; nắm rõ nhu cầu xúc tiến thương mại của doanh nghiệp; có kinh nghiệm, năng lực trong việc tổ chức các hoạt động xúc tiến thương mại; thực hiện hoạt động xúc tiến thương mại nhằm mang lại lợi ích cho xã hội, cộng đồng doanh nghiệp, không nhằm mục đích lợi nhuận.\nb) Nội dung Chương trình phù hợp với các quy hoạch, kế hoạch, đề án, chương trình xúc tiến thương mại, phát triển kinh tế - xã hội theo từng thời kỳ đã được Ủy ban nhân dân thành phố phê duyệt; phù hợp với nhu cầu thực tế của doanh nghiệp trên địa bàn thành phố; phù hợp với nội dung quy định tại Điều 4, Điều 5 Nghị quyết số 16/2026/NQ-HĐND ngày 16 tháng 7 năm 2026 của Hội đồng nhân dân tỉnh Bắc Ninh (nay là thành phố Bắc Ninh); đảm bảo nội dung, thời gian và tiến độ triển khai; đối với chương trình mà quá trình thực hiện kéo dài qua 02 năm tài chính, đơn vị chủ trì phải xây dựng nội dung và kinh phí cho từng năm.",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a29647-55eb-73dc-96ae-4e5e71865ab2",
+    "proposalNumber": "3367/QĐ-UBND",
+    "decisionDate": 1797526800000,
+    "decisionNumber": null,
+    "publicationDate": 1797827852241,
+    "issuingAgency": {
+      "id": "019d2be3-6a84-779d-b3ed-9649c4f016cd",
+      "name": "UBND thành phố Bắc Ninh"
+    },
+    "proposalType": "INTERNAL"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": false,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "ONLINE",
+        "AT_HOME"
+      ]
+    }
+  ]
+}

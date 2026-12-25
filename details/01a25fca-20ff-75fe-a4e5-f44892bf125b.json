@@ -1,0 +1,290 @@
+{
+  "id": "01a25fca-20ff-75fe-a4e5-f44892bf125b",
+  "code": "1.117257",
+  "codeNotation": "1.117257",
+  "executionSteps": [
+    {
+      "name": "Bước 1: Nộp và tiếp nhận hồ sơ",
+      "description": "Căn cứ Nghị quyết của Hội đồng nhân dân cấp tỉnh thông qua danh mục công trình, dự án phải thu hồi đất theo quy định tại khoản 5 Điều 72 Luật Đất đai, tổ chức kinh tế có nhu cầu lựa chọn phương án thỏa thuận về nhận quyền sử dụng đất mà không đề xuất thu hồi đất nộp đơn đề nghị theo Mẫu số 31 ban hành kèm theo Quyết định số 123/2026/QĐ-UBND ngày 26/9/2026 của UBND tỉnh Tuyên Quang đến Trung tâm Phục vụ hành chính chính công tỉnh/cấp xã.\nCán bộ Một cửa tại Trung tâm Phục vụ hành chính chính công tỉnh/cấp xã tiếp nhận và chuyển đơn đề nghị đến cơ quan có chức năng quản lý đất đai cấp tỉnh để giải quyết theo quy định."
+    },
+    {
+      "name": "Bước 2: Kiểm tra, xem xét điều kiện và xử lý hồ sơ",
+      "description": "Trong thời hạn không quá 05 ngày làm việc kể từ ngày nhận được đơn đề nghị, cơ quan có chức năng quản lý đất đai cấp tỉnh xem xét điều kiện quy định tại điểm c khoản 1 Điều 127 Luật Đất đai và thực hiện như sau:\n- Trường hợp đáp ứng điều kiện: Trình cơ quan, người có thẩm quyền cấp tỉnh xem xét, có văn bản cho phép tổ chức kinh tế thực hiện phương án thỏa thuận về nhận quyền sử dụng đất mà không thực hiện thu hồi đất.\n- Trường hợp không đáp ứng điều kiện: Có văn bản trả lời tổ chức kinh tế theo quy định."
+    },
+    {
+      "name": "Bước 3: Xem xét, quyết định",
+      "description": "Trong thời hạn không quá 03 ngày làm việc kể từ ngày cơ quan có chức năng quản lý đất đai cấp tỉnh có văn bản trình, cơ quan, người có thẩm quyền cấp tỉnh xem xét, ban hành văn bản cho phép hoặc không cho phép tổ chức kinh tế thực hiện phương án thỏa thuận về nhận quyền sử dụng đất mà không thực hiện thu hồi đất."
+    },
+    {
+      "name": "Bước 4: Thực hiện phương án thỏa thuận",
+      "description": "Sau khi có văn bản cho phép thực hiện phương án thỏa thuận về nhận quyền sử dụng đất, tổ chức kinh tế thực hiện theo trình tự, thủ tục để nhận chuyển nhượng, thuê quyền sử dụng đất, nhận góp vốn bằng quyền sử dụng đất để thực hiện dự án đầu tư theo quy định của pháp luật."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 8,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Tổ chức kinh tế nộp hồ sơ trực tiếp đến Trung tâm Phục vụ hành chính công tỉnh hoặc Trung tâm Phục vụ hành chính công cấp xã.\nThời gian giải quyết: Không quá 08 ngày làm việc, trong đó:\n- Cơ quan có chức năng quản lý đất đai cấp tỉnh: Không quá 05 ngày làm việc.\n- Cơ quan, người có thẩm quyền cấp tỉnh: Không quá 03 ngày làm việc kể từ ngày cơ quan có chức năng quản lý đất đai cấp tỉnh có văn bản trình.\nĐối với các xã miền núi, vùng sâu, vùng xa, vùng có điều kiện kinh tế - xã hội khó khăn, vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn theo quy định tại khoản 5 Điều 3 Quyết định số 123/2026/QĐ-UBND ngày 26/9/2026 của Ủy ban nhân dân tỉnh Tuyên Quang, thời hạn giải quyết được tăng thêm 10 ngày làm việc, trừ các phường: Mỹ Lâm, Minh Xuân, An Tường, Bình Thuận, Nông Tiến, Hà Giang 1, Hà Giang 2.\nThời gian giải quyết được tính kể từ ngày nhận được hồ sơ đầy đủ, hợp lệ; không bao gồm các khoảng thời gian quy định tại khoản 3 Điều 3 Quyết định số 123/2026/QĐ-UBND ngày 26/9/2026 của Ủy ban nhân dân tỉnh Tuyên Quang.\n- Phí, lệ phí: Không quy định.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "Không quy định",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 8,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Tổ chức kinh tế truy cập Cổng Dịch vụ công quốc gia (http://dichvucong.gov.vn) và thực hiện đăng ký/đăng nhập tài khoản, xác thực định danh điện tử, chọn dịch vụ công, nộp hồ sơ trực tuyến theo hướng dẫn.\nThời hạn giải quyết: Không quá 08 ngày làm việc, trong đó:\n- Cơ quan có chức năng quản lý đất đai cấp tỉnh: Không quá 05 ngày làm việc.\n- Cơ quan, người có thẩm quyền cấp tỉnh: Không quá 03 ngày làm việc kể từ ngày cơ quan có chức năng quản lý đất đai cấp tỉnh có văn bản trình.\nĐối với các xã miền núi, vùng sâu, vùng xa, vùng có điều kiện kinh tế - xã hội khó khăn, vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn theo quy định tại khoản 5 Điều 3 Quyết định số 123/2026/QĐ-UBND ngày 26/9/2026 của Ủy ban nhân dân tỉnh Tuyên Quang, thời hạn giải quyết được tăng thêm 10 ngày làm việc, trừ các phường: Mỹ Lâm, Minh Xuân, An Tường, Bình Thuận, Nông Tiến, Hà Giang 1, Hà Giang 2.\nThời gian giải quyết được tính kể từ ngày nhận được hồ sơ đầy đủ, hợp lệ; không bao gồm các khoảng thời gian quy định tại khoản 3 Điều 3 Quyết định số 123/2026/QĐ-UBND ngày 26/9/2026 của Ủy ban nhân dân tỉnh Tuyên Quang.\n- Phí, lệ phí: Không quy định.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "Không quy định",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 8,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Tổ chức kinh tế gửi qua dịch vụ BCCI (bưu chính công ích) đến Trung tâm Phục vụ hành chính công tỉnh hoặc Trung tâm Phục vụ hành chính công cấp xã.\nThời hạn giải quyết: Không quá 08 ngày làm việc, trong đó:\n- Cơ quan có chức năng quản lý đất đai cấp tỉnh: Không quá 05 ngày làm việc.\n- Cơ quan, người có thẩm quyền cấp tỉnh: Không quá 03 ngày làm việc kể từ ngày cơ quan có chức năng quản lý đất đai cấp tỉnh có văn bản trình.\nĐối với các xã miền núi, vùng sâu, vùng xa, vùng có điều kiện kinh tế - xã hội khó khăn, vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn theo quy định tại khoản 5 Điều 3 Quyết định số 123/2026/QĐ-UBND ngày 26/9/2026 của Ủy ban nhân dân tỉnh Tuyên Quang, thời hạn giải quyết được tăng thêm 10 ngày làm việc, trừ các phường: Mỹ Lâm, Minh Xuân, An Tường, Bình Thuận, Nông Tiến, Hà Giang 1, Hà Giang 2.\nThời gian giải quyết được tính kể từ ngày nhận được hồ sơ đầy đủ, hợp lệ; không bao gồm các khoảng thời gian quy định tại khoản 3 Điều 3 Quyết định số 123/2026/QĐ-UBND ngày 26/9/2026 của Ủy ban nhân dân tỉnh Tuyên Quang.\n- Phí, lệ phí: Không quy định.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "không quy định",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    }
+  ],
+  "description": "Đáp ứng điều kiện quy định tại điểm c khoản 1 Điều 127 Luật Đất đai; việc lựa chọn phương án thỏa thuận về nhận quyền sử dụng đất mà không đề xuất thu hồi đất được thực hiện trên cơ sở Nghị quyết của Hội đồng nhân dân cấp tỉnh thông qua danh mục công trình, dự án phải thu hồi đất theo quy định tại khoản 5 Điều 72 Luật Đất đai.",
+  "name": "Tổ chức kinh tế lựa chọn nhận chuyển quyền sử dụng đất mà không đề xuất thu hồi đất theo điểm c khoản 1 Điều 127 Luật Đất đai",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a25e69-a11c-71f4-9632-c01297ffb8f9",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Văn bản đề nghị cho phép thực hiện phương án thỏa thuận về nhận quyền sử dụng đất mà không thực hiện thu hồi đất quy định tại điểm c khoản 1 Điều 127 Luật Đất đai",
+          "code": "H60.46.31",
+          "attachments": [
+            {
+              "id": "01a25e69-9c49-71e8-9db3-e0e39cf269f3",
+              "fileName": "Mẫu số 31. Văn bản đề nghị cho phép thực hiện phương án thỏa thuận về nhận quyền sử dụng đất mà không thực hiện thu hồi đất quy định tại điểm c khoản 1 Điều 127 Luật Đất đai.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a25e69-9c49-71e8-9db3-e0e39cf269f3/Mẫu số 31. Văn bản đề nghị cho phép thực hiện phương án thỏa thuận về nhận quyền sử dụng đất mà không thực hiện thu hồi đất quy định tại điểm c khoản 1 Điều 127 Luật Đất đai.docx"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "ASSIGNED_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": false,
+  "type": "SPECIFIC",
+  "isWard": false,
+  "isProvince": true,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": false,
+  "isSharedService": false,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "01a25e76-fea7-7351-9e63-4e38c6b596e6"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "019ed88c-73bf-73ed-a2c9-ebbe831f989d",
+    "01a08ac6-c63a-74bd-81ef-a293f1bed433",
+    "01a1e70a-adbf-7316-ba78-b35dbb5bbeac",
+    "01a239e4-bd0e-76ee-a971-dca92599e7d9",
+    "01a25e42-3b4c-77fd-bc17-eab6316d7d73"
+  ],
+  "resultIds": [
+    "01a26852-013e-7349-9f41-d6144ee2809c",
+    "01a26851-ae2e-7434-a793-3676cd3ffefe"
+  ],
+  "subjectTypeIds": [
+    "019b698e-91f0-7769-93ad-b9a2b156f5f7"
+  ],
+  "departmentExecutingIds": [],
+  "departmentAuthorityIds": [],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "01a25e76-fea7-7351-9e63-4e38c6b596e6",
+      "name": "Đất đai",
+      "code": "H60.46"
+    }
+  ],
+  "category": {
+    "id": "01a25e76-fea7-7351-9e63-4e38c6b596e6",
+    "name": "Đất đai",
+    "code": "H60.46"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [],
+  "departmentsAuthority": [],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [
+    "019d8a38-d4a7-713d-9573-1e39f9f5c04f"
+  ],
+  "unitGroupAuthorityIds": [
+    "019d9022-10f8-72ed-a697-2896a786f2b3"
+  ],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [
+    "019d2ef4-4db1-745c-94e3-4d0abb2c625f"
+  ],
+  "unitGroupsExecuting": [
+    {
+      "id": "019d8a38-d4a7-713d-9573-1e39f9f5c04f",
+      "name": "Sở Nông nghiệp và Môi trường"
+    }
+  ],
+  "unitGroupsAuthority": [
+    {
+      "id": "019d9022-10f8-72ed-a697-2896a786f2b3",
+      "name": "Ủy ban nhân dân cấp tỉnh"
+    }
+  ],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [
+    {
+      "id": "019d2ef4-4db1-745c-94e3-4d0abb2c625f",
+      "name": "Cơ quan nhà nước có liên quan"
+    }
+  ],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "019ed88c-73bf-73ed-a2c9-ebbe831f989d",
+      "name": "quy định chi tiết và hướng dẫn một số điều của Nghị quyết số 254/2025/QH15 của Quốc hội quy định một số cơ chế, chính sách tháo gỡ khó khăn vướng mắc trong tổ chức thi hành Luật Đất đai",
+      "code": "49/2026/NĐ-CP"
+    },
+    {
+      "id": "01a1e70a-adbf-7316-ba78-b35dbb5bbeac",
+      "name": "Luật Đất đai số 31/2024/QH15 ngày 18/01/2024 được sửa đổi bổ sung một số điều bởi Luật số 43/2024/QH15, Luật số 47/2024/QH15 và Luật số 58/2024/QH15 của Quốc hội",
+      "code": "Luật Đất đai số 31/2024/QH15"
+    },
+    {
+      "id": "01a08ac6-c63a-74bd-81ef-a293f1bed433",
+      "name": "Quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp, phân quyền, phân cấp trong lĩnh vực đất đai",
+      "code": "Nghị định số 151/2025/NĐ-CP"
+    },
+    {
+      "id": "01a239e4-bd0e-76ee-a971-dca92599e7d9",
+      "name": "Quy định một số cơ chế, chính sách tháo gỡ khó khăn, vướng mắc trong tổ chức thi hành Luật Đất đai",
+      "code": "254/2025/QH15 "
+    },
+    {
+      "id": "01a25e42-3b4c-77fd-bc17-eab6316d7d73",
+      "name": "Quy định trình tự, thủ tục hành chính về đất đai và quy trình luân chuyển hồ sơ xác định nghĩa vụ tài chính về đất đai trên địa bàn tỉnh Tuyên Quang;",
+      "code": "123/2026/QĐ-UBND"
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a26851-ae2e-7434-a793-3676cd3ffefe",
+      "name": "Văn bản cho phép hoặc không cho phép tổ chức kinh tế thực hiện phương án thỏa thuận về nhận quyền sử dụng đất mà không thực hiện thu hồi đất của cơ quan, người có thẩm quyền cấp tỉnh",
+      "code": "KQ.H60.46.03"
+    },
+    {
+      "id": "01a26852-013e-7349-9f41-d6144ee2809c",
+      "name": "Văn bản trả lời của cơ quan có chức năng quản lý đất đai cấp tỉnh đối với trường hợp không đáp ứng điều kiện quy định tại điểm c khoản 1 Điều 127 Luật Đất đai.",
+      "code": "KQ.H60.46.04"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+      "name": "Tổ chức (không bao gồm doanh nghiệp, HTX)",
+      "code": "ĐT9"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a89-70fe-8e60-6458eb08bfe1",
+  "departmentPromulgateCode": "H60",
+  "departmentPromulgateName": "UBND tỉnh Tuyên Quang",
+  "cases": [
+    {
+      "id": "01a2817a-9170-708c-8d6a-6251bf51c784",
+      "name": "Tổ chức kinh tế lựa chọn nhận chuyển quyền sử dụng đất mà không đề xuất thu hồi đất theo điểm c khoản 1 Điều 127 Luật Đất đai",
+      "code": "1.117257.01",
+      "processingDay": {
+        "qty": 8,
+        "type": "WORKING_DAY"
+      },
+      "profileComponents": []
+    }
+  ],
+  "fees": [],
+  "createdAt": 1797327380727,
+  "updatedAt": 1797327380727,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "Trung tâm Phục vụ hành chính công tỉnh hoặc Trung tâm Phục vụ hành chính công cấp xã",
+  "delegatedAgencies": "",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "Đáp ứng điều kiện quy định tại điểm c khoản 1 Điều 127 Luật Đất đai; việc lựa chọn phương án thỏa thuận về nhận quyền sử dụng đất mà không đề xuất thu hồi đất được thực hiện trên cơ sở Nghị quyết của Hội đồng nhân dân cấp tỉnh thông qua danh mục công trình, dự án phải thu hồi đất theo quy định tại khoản 5 Điều 72 Luật Đất đai.",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a2784d-bafb-70bb-abd5-04e48b4e957c",
+    "proposalNumber": "3080./QĐ-UBND",
+    "decisionDate": 1796749200000,
+    "decisionNumber": null,
+    "publicationDate": 1797327369426,
+    "issuingAgency": {
+      "id": "019d2be3-6a89-70fe-8e60-6458eb08bfe1",
+      "name": "UBND tỉnh Tuyên Quang"
+    },
+    "proposalType": "SPECIFIC"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": true,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    }
+  ]
+}

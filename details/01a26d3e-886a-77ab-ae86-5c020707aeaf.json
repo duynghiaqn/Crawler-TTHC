@@ -1,0 +1,225 @@
+{
+  "id": "01a26d3e-886a-77ab-ae86-5c020707aeaf",
+  "code": "1.117344",
+  "codeNotation": "1.117344",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "- Bước 1: trước khi cử người tham gia, tổ chức gửi hồ sơ đề nghị đến Bộ phận Một cửa.\n- Bước 2: Ủy ban nhân dân cấp tỉnh (cơ quan chuyên môn về dân tộc và tôn giáo) nơi người được cử cư trú và hoạt động tôn giáo tiếp nhận, kiểm tra.\n- Bước 3: trong 17 ngày làm việc, Ủy ban nhân dân cấp tỉnh trả lời bằng văn bản; không chấp thuận phải nêu rõ lý do."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 17,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Nộp trực tiếp tại Bộ phận Một cửa.",
+      "fees": []
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 17,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Nộp trực tuyến qua Cổng Dịch vụ công quốc gia.",
+      "fees": []
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 17,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Nộp qua dịch vụ bưu chính công ích.",
+      "fees": []
+    }
+  ],
+  "description": "Không.",
+  "name": "Thủ tục đề nghị cho chức sắc, chức việc, nhà tu hành, tín đồ tham gia hoạt động tôn giáo ở nước ngoài",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a26d3d-6d4b-71ea-81a6-1de268dcce35",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Văn bản đề nghị cho chức sắc, chức việc, nhà tu hành, tín đồ tham gia hoạt động tôn giáo ở nước ngoài (Mẫu MĐN18)",
+          "code": "TP.G21.000006",
+          "attachments": [
+            {
+              "id": "01a26d3d-654a-72da-8710-aa18ea084b58",
+              "fileName": "MĐN18 - Chức sắc chức việc nhà tu hành tín đồ tham gia hoạt động tôn giáo ở nước ngoài.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a26d3d-654a-72da-8710-aa18ea084b58/MĐN18 - Chức sắc chức việc nhà tu hành tín đồ tham gia hoạt động tôn giáo ở nước ngoài.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a26d3d-a8ee-71d8-bda3-3d98fd0b67de",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Giấy mời, văn bản chấp thuận hoặc chương trình tham gia hoạt động tôn giáo ở nước ngoài",
+          "code": "TP.G21.000007",
+          "attachments": []
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "ASSIGNED_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": false,
+  "type": "STANDARD",
+  "isWard": false,
+  "isProvince": true,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": false,
+  "isSharedService": false,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "019d2bbb-69ee-7079-a6b1-b7b3a3ae2ef2"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "01a26813-932d-77ce-aef9-0cee2379573f",
+    "01a268b1-2eb1-742f-bfa9-b8234a7bccb5"
+  ],
+  "resultIds": [
+    "01a26d3e-0461-7339-9aab-9f75efdf1dec",
+    "01a28095-f1c2-70e8-9879-730fae7fb947"
+  ],
+  "subjectTypeIds": [
+    "019b698e-91f0-7769-93ad-b9a2b156f5f7"
+  ],
+  "departmentExecutingIds": [],
+  "departmentAuthorityIds": [],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "019d2bbb-69ee-7079-a6b1-b7b3a3ae2ef2",
+      "name": "Tín ngưỡng, tôn giáo",
+      "code": "G21-DTTG02"
+    }
+  ],
+  "category": {
+    "id": "019d2bbb-69ee-7079-a6b1-b7b3a3ae2ef2",
+    "name": "Tín ngưỡng, tôn giáo",
+    "code": "G21-DTTG02"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [],
+  "departmentsAuthority": [],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [
+    "019d9022-10f8-72ed-a697-2896a786f2b3"
+  ],
+  "unitGroupAuthorityIds": [
+    "019d9022-10f8-72ed-a697-2896a786f2b3"
+  ],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [
+    {
+      "id": "019d9022-10f8-72ed-a697-2896a786f2b3",
+      "name": "Ủy ban nhân dân cấp tỉnh"
+    }
+  ],
+  "unitGroupsAuthority": [
+    {
+      "id": "019d9022-10f8-72ed-a697-2896a786f2b3",
+      "name": "Ủy ban nhân dân cấp tỉnh"
+    }
+  ],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "01a26813-932d-77ce-aef9-0cee2379573f",
+      "name": "Luật Tín ngưỡng, Tôn giáo",
+      "code": "07/2026/QH16"
+    },
+    {
+      "id": "01a268b1-2eb1-742f-bfa9-b8234a7bccb5",
+      "name": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Tín ngưỡng, tôn giáo",
+      "code": "414/2026/NĐ-CP"
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a26d3e-0461-7339-9aab-9f75efdf1dec",
+      "name": "Văn bản chấp thuận việc cho chức sắc, chức việc, nhà tu hành, tín đồ tham gia hoạt động tôn giáo ở nước ngoài",
+      "code": "KQ.G21.000234"
+    },
+    {
+      "id": "01a28095-f1c2-70e8-9879-730fae7fb947",
+      "name": "Văn bản không chấp thuận việc cho chức sắc, chức việc, nhà tu hành, tín đồ tham gia hoạt động tôn giáo ở nước ngoài",
+      "code": "KQ.G21.000266"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+      "name": "Tổ chức (không bao gồm doanh nghiệp, HTX)",
+      "code": "ĐT9"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a72-700f-a652-e0e44a89bb55",
+  "departmentPromulgateCode": "G21",
+  "departmentPromulgateName": "Bộ Dân tộc và Tôn giáo",
+  "cases": [],
+  "fees": [],
+  "createdAt": 1797527609615,
+  "updatedAt": 1797527609615,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "Bộ phận Một cửa",
+  "delegatedAgencies": "",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "Không.",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a26048-fb84-76f3-81e6-e7f54f3b40f2",
+    "proposalNumber": "1013/QĐ-BDTTG",
+    "decisionDate": 1796922000000,
+    "decisionNumber": null,
+    "publicationDate": 1797527609149,
+    "issuingAgency": {
+      "id": "019d2be3-6a72-700f-a652-e0e44a89bb55",
+      "name": "Bộ Dân tộc và Tôn giáo"
+    },
+    "proposalType": "STANDARD"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": false,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    }
+  ]
+}

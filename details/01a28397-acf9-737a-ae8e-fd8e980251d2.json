@@ -1,0 +1,237 @@
+{
+  "id": "01a28397-acf9-737a-ae8e-fd8e980251d2",
+  "code": "6.006984",
+  "codeNotation": "6.006984",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "- Bước 1: Phòng, đơn vị lập hồ sơ đề nghị Thủ trưởng cơ quan chuyên môn thuộc Ủy ban nhân dân tỉnh và tương đương, Chủ tịch Ủy ban nhân dân cấp xã xét tặng danh hiệu thi đua, hình thức khen thưởng qua phòng chuyên môn được giao tham mưu công tác thi đua, khen thưởng.\n- Bước 2: Phòng chuyên môn được giao tham mưu công tác thi đua, khen thưởng thẩm định hồ sơ, lấy ý kiến các cơ quan liên quan theo quy định (nếu có); báo cáo Hội đồng Thi đua, khen thưởng cơ quan, đơn vị; trình Thủ trưởng cơ quan chuyên môn thuộc Ủy ban nhân dân tỉnh và tương đương, Chủ tịch Ủy ban nhân dân cấp xã.\n- Bước 3: Thủ trưởng cơ quan chuyên môn thuộc Ủy ban nhân dân tỉnh và tương đương, Chủ tịch Ủy ban nhân dân cấp xã xem xét, quyết định tặng danh hiệu thi đua, hình thức khen thưởng."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 20,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Nộp trực tiếp, qua dịch vụ bưu chính hoặc qua Hệ thống quản lý văn bản và điều hành (VNPT iOffice) tại phòng chuyên môn được giao tham mưu công tác thi đua, khen thưởng.",
+      "fees": []
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 20,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Nộp trực tiếp, qua dịch vụ bưu chính hoặc qua Hệ thống quản lý văn bản và điều hành (VNPT iOffice) tại phòng chuyên môn được giao tham mưu công tác thi đua, khen thưởng.",
+      "fees": []
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 20,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Nộp trực tiếp, qua dịch vụ bưu chính hoặc qua Hệ thống quản lý văn bản và điều hành (VNPT iOffice) tại phòng chuyên môn được giao tham mưu công tác thi đua, khen thưởng.",
+      "fees": []
+    }
+  ],
+  "description": "Đạt tiêu chuẩn quy định tại Điều 3 Quy định ban hành kèm theo Quyết định số 96/2026/QĐ-UBND.\n“1. Danh hiệu “Lao động tiên tiến” để tặng hằng năm cho cán bộ, công chức, viên chức, người lao động đạt các tiêu chuẩn theo quy định tại khoản 1 Điều 24 Luật Thi đua, khen thưởng và đạt các tiêu chuẩn sau:\na) Gương mẫu chấp hành tốt chủ trương của Đảng, chính sách, pháp luật của Nhà nước; có đạo đức, lối sống lành mạnh;\nb) Tích cực học tập chính trị, văn hóa, chuyên môn, nghiệp vụ.\n2. Danh hiệu “Lao động tiên tiến” để tặng cho công nhân, nông dân, người lao động (không thuộc đối tượng quy định tại khoản 1 Điều này) đạt các tiêu chuẩn theo quy định tại khoản 3 Điều 24 Luật Thi đua, khen thưởng và đạt các tiêu chuẩn sau: \na) Áp dụng kỹ thuật tiến bộ trong lao động, sản xuất đạt hiệu quả; tích cực tham gia phong trào thi đua và hoạt động xã hội được suy tôn, công nhận;\nb) Hoàn thành tốt nhiệm vụ trở lên, được người đứng đầu doanh nghiệp, hợp tác xã, tổ chức kinh tế đánh giá (đối với công nhân, người lao động làm việc theo hợp đồng lao động tại doanh nghiệp, hợp tác xã, tổ chức kinh tế);\nc) Lao động, sản xuất có hiệu quả, có thu nhập ổn định, được thôn, bản, tiểu khu, tổ dân phố bình xét và được Ủy ban nhân dân cấp xã nơi cư trú xác nhận (đối với nông dân, người lao động khác).”.",
+  "name": "Thủ tục đề nghị xét tặng danh hiệu “Lao động tiên tiến”",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a27e60-6b1b-72ad-8f15-fc0cdb2af0ba",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "(1) Tờ trình đề nghị xét tặng danh hiệu thi đua; (2) Báo cáo thành tích của cá nhân đề nghị khen thưởng có xác nhận của phòng, đơn vị trình khen thưởng; (3) Biên bản họp xét danh hiệu thi đua, hình thức khen thưởng và kết quả bỏ phiếu của phòng, đơn vị đề nghị khen thưởng;",
+          "code": "TPHS.H52.27",
+          "attachments": [
+            {
+              "id": "01a2825f-58a6-72d8-a44c-57e82b1780ad",
+              "fileName": "II.03_Lao_dong_tien_tien_Mau_so_05_Bao_cao_thanh_tich.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a2825f-58a6-72d8-a44c-57e82b1780ad/II.03_Lao_dong_tien_tien_Mau_so_05_Bao_cao_thanh_tich.docx"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "LOCAL_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": true,
+  "type": "STANDARD_INTERNAL",
+  "isWard": true,
+  "isProvince": true,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": true,
+  "isSharedService": false,
+  "note": "",
+  "keywords": "Thủ tục đề nghị xét tặng danh hiệu “Lao động tiên tiến”",
+  "categoryIds": [
+    "01a27c87-c744-753e-b9c3-e5ba4e2ec9e2"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "01a0b3db-d59d-7129-90b4-dea934ba09d2",
+    "01a13ea9-0fc0-75cb-81c1-c04eaff872e3",
+    "01a27e2b-19a5-74df-97a3-b96d6990a3ee"
+  ],
+  "resultIds": [
+    "01a28397-46d6-7425-b8b5-6e40c6baad91"
+  ],
+  "subjectTypeIds": [
+    "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+    "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+    "019b6992-ebe9-706f-a8c8-b8938c4cb534"
+  ],
+  "departmentExecutingIds": [
+    "019d2be3-6a88-732b-8b23-c69e0687d554"
+  ],
+  "departmentAuthorityIds": [
+    "019d2be3-6a88-732b-8b23-90f0216d78e2"
+  ],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [
+    "019d2be3-6ada-753f-9ac7-34eb065d8883"
+  ],
+  "categoriesDetails": [
+    {
+      "id": "01a27c87-c744-753e-b9c3-e5ba4e2ec9e2",
+      "name": "Thi đua khen thưởng",
+      "code": "H52-KQ000407"
+    }
+  ],
+  "category": {
+    "id": "01a27c87-c744-753e-b9c3-e5ba4e2ec9e2",
+    "name": "Thi đua khen thưởng",
+    "code": "H52-KQ000407"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [
+    {
+      "id": "019d2be3-6a88-732b-8b23-c69e0687d554",
+      "name": "Sở Nội vụ tỉnh Sơn La",
+      "code": "H52.12"
+    }
+  ],
+  "departmentsAuthority": [
+    {
+      "id": "019d2be3-6a88-732b-8b23-90f0216d78e2",
+      "name": "UBND tỉnh Sơn La",
+      "code": "H52"
+    }
+  ],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [
+    {
+      "id": "019d2be3-6ada-753f-9ac7-34eb065d8883",
+      "name": "Các Sở, ngành và địa phương liên quan",
+      "code": "BTC-S"
+    }
+  ],
+  "unitGroupExecutingIds": [],
+  "unitGroupAuthorityIds": [],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [],
+  "unitGroupsAuthority": [],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "01a0b3db-d59d-7129-90b4-dea934ba09d2",
+      "name": "Luật sửa đổi, bổ sung một số điều của Luật Thi đua, khen thưởng số 06/2022/QH15",
+      "code": "Luật số: 06/2026/QH16"
+    },
+    {
+      "id": "01a13ea9-0fc0-75cb-81c1-c04eaff872e3",
+      "name": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thi đua, khen thưởng",
+      "code": "368/2026/NĐ-CP"
+    },
+    {
+      "id": "01a27e2b-19a5-74df-97a3-b96d6990a3ee",
+      "name": "Quy định chi tiết một số điều của Luật Thi đua,\nkhen thưởng trên địa bàn tỉnh Sơn La",
+      "code": "96/2026/QĐ-UBND"
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a28397-46d6-7425-b8b5-6e40c6baad91",
+      "name": "Quyết định về việc tặng danh hiệu “Lao động tiên tiến”",
+      "code": "KQ.H52.16"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+      "name": "Doanh nghiệp",
+      "code": "ĐT2"
+    },
+    {
+      "id": "019b6992-ebe9-706f-a8c8-b8938c4cb534",
+      "name": "Cán bộ, công chức, viên chức",
+      "code": "DT13"
+    },
+    {
+      "id": "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+      "name": "Tổ chức (không bao gồm doanh nghiệp, HTX)",
+      "code": "ĐT9"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a88-732b-8b23-90f0216d78e2",
+  "departmentPromulgateCode": "H52",
+  "departmentPromulgateName": "UBND tỉnh Sơn La",
+  "cases": [],
+  "fees": [],
+  "createdAt": 1797925928990,
+  "updatedAt": 1797925928990,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "Sở Nội vụ tỉnh Sơn La",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "Sở Nội vụ; UBND các xã",
+  "delegatedAgencies": "UBND tỉnh Sơn La",
+  "coordinatingAgencies": "Các Sở, ngành và địa phương liên quan",
+  "requirementsAndConditions": "Đạt tiêu chuẩn quy định tại Điều 3 Quy định ban hành kèm theo Quyết định số 96/2026/QĐ-UBND.\n“1. Danh hiệu “Lao động tiên tiến” để tặng hằng năm cho cán bộ, công chức, viên chức, người lao động đạt các tiêu chuẩn theo quy định tại khoản 1 Điều 24 Luật Thi đua, khen thưởng và đạt các tiêu chuẩn sau:\na) Gương mẫu chấp hành tốt chủ trương của Đảng, chính sách, pháp luật của Nhà nước; có đạo đức, lối sống lành mạnh;\nb) Tích cực học tập chính trị, văn hóa, chuyên môn, nghiệp vụ.\n2. Danh hiệu “Lao động tiên tiến” để tặng cho công nhân, nông dân, người lao động (không thuộc đối tượng quy định tại khoản 1 Điều này) đạt các tiêu chuẩn theo quy định tại khoản 3 Điều 24 Luật Thi đua, khen thưởng và đạt các tiêu chuẩn sau: \na) Áp dụng kỹ thuật tiến bộ trong lao động, sản xuất đạt hiệu quả; tích cực tham gia phong trào thi đua và hoạt động xã hội được suy tôn, công nhận;\nb) Hoàn thành tốt nhiệm vụ trở lên, được người đứng đầu doanh nghiệp, hợp tác xã, tổ chức kinh tế đánh giá (đối với công nhân, người lao động làm việc theo hợp đồng lao động tại doanh nghiệp, hợp tác xã, tổ chức kinh tế);\nc) Lao động, sản xuất có hiệu quả, có thu nhập ổn định, được thôn, bản, tiểu khu, tổ dân phố bình xét và được Ủy ban nhân dân cấp xã nơi cư trú xác nhận (đối với nông dân, người lao động khác).”.",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a27e41-6605-758a-aac8-607aed391ec3",
+    "proposalNumber": "3162/QĐ-UBND",
+    "decisionDate": 1797354000000,
+    "decisionNumber": null,
+    "publicationDate": 1797925928869,
+    "issuingAgency": {
+      "id": "019d2be3-6a88-732b-8b23-90f0216d78e2",
+      "name": "UBND tỉnh Sơn La"
+    },
+    "proposalType": "INTERNAL"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": true,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    }
+  ]
+}

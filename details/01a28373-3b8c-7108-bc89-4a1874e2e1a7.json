@@ -1,0 +1,267 @@
+{
+  "id": "01a28373-3b8c-7108-bc89-4a1874e2e1a7",
+  "code": "6.006979",
+  "codeNotation": "6.006979",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "- Bước 1: Cá nhân, tập thể, hộ gia đình có đơn (Mẫu số 20) hoặc văn bản (Mẫu số 19) đề nghị điều chỉnh thông tin gửi cơ quan, đơn vị đã trình Chủ tịch Ủy ban nhân dân tỉnh khen thưởng trước đây.\n- Bước 2: Cơ quan, đơn vị đã trình khen thưởng lập hồ sơ đề nghị điều chỉnh thông tin gửi Sở Nội vụ.\n- Bước 3: Sở Nội vụ thẩm định, đối chiếu với hồ sơ lưu trữ, trình Chủ tịch Ủy ban nhân dân tỉnh xem xét, quyết định việc điều chỉnh thông tin trong quyết định khen thưởng."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 15,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Nộp hồ sơ bản giấy (bản chính) trực tiếp hoặc qua dịch vụ bưu chính tại Sở Nội vụ; đồng thời gửi văn bản điện tử của hồ sơ qua Hệ thống quản lý văn bản và điều hành (VNPT iOffice). Hồ sơ chỉ được tiếp nhận khi Sở Nội vụ nhận được bản giấy (bản chính) và các tệp tin điện tử theo đúng quy định.",
+      "fees": []
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 15,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Nộp hồ sơ bản giấy (bản chính) trực tiếp hoặc qua dịch vụ bưu chính tại Sở Nội vụ; đồng thời gửi văn bản điện tử của hồ sơ qua Hệ thống quản lý văn bản và điều hành (VNPT iOffice). Hồ sơ chỉ được tiếp nhận khi Sở Nội vụ nhận được bản giấy (bản chính) và các tệp tin điện tử theo đúng quy định.",
+      "fees": []
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 15,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Nộp hồ sơ bản giấy (bản chính) trực tiếp hoặc qua dịch vụ bưu chính tại Sở Nội vụ; đồng thời gửi văn bản điện tử của hồ sơ qua Hệ thống quản lý văn bản và điều hành (VNPT iOffice). Hồ sơ chỉ được tiếp nhận khi Sở Nội vụ nhận được bản giấy (bản chính) và các tệp tin điện tử theo đúng quy định.",
+      "fees": []
+    }
+  ],
+  "description": "Quyết định khen thưởng có thông tin của cá nhân, tập thể, hộ gia đình bị sai, cần phải điều chỉnh.",
+  "name": "Thủ tục điều chỉnh thông tin quyết định khen thưởng",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a27e5c-a46b-72db-a47f-769acc715c11",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Tờ trình của cơ quan, đơn vị đã trình khen thưởng (Mẫu số 21) kèm theo danh sách đề nghị điều chỉnh (Mẫu số 22)",
+          "code": "TPHS.H52.23",
+          "attachments": [
+            {
+              "id": "01a28256-8a9f-770d-b9d4-e1c6a8dd14b0",
+              "fileName": "I.12_Dieu_chinh_thong_tin_QD_cap_tinh_Mau_so_21_To_trinh_dieu_chinh.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a28256-8a9f-770d-b9d4-e1c6a8dd14b0/I.12_Dieu_chinh_thong_tin_QD_cap_tinh_Mau_so_21_To_trinh_dieu_chinh.docx"
+            },
+            {
+              "id": "01a28256-8bcb-74bf-8e7b-e3b603d3bf29",
+              "fileName": "I.12_Dieu_chinh_thong_tin_QD_cap_tinh_Mau_so_22_Danh_sach_dieu_chinh.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a28256-8bcb-74bf-8e7b-e3b603d3bf29/I.12_Dieu_chinh_thong_tin_QD_cap_tinh_Mau_so_22_Danh_sach_dieu_chinh.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a27e5c-ea0f-74bc-a5e3-39f6c6e477f4",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Quyết định khen thưởng cho cá nhân, tập thể, hộ gia đình có thông tin khen thưởng cần điều chỉnh; kèm mẫu tờ khai: Mẫu số 19, 20, 21, 22",
+          "code": "TPHS.H52.24",
+          "attachments": [
+            {
+              "id": "01a28258-ee47-73ad-a13d-71a3608a7d6e",
+              "fileName": "I.12_Dieu_chinh_thong_tin_QD_cap_tinh_Mau_so_19_Cong_van_tap_the.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a28258-ee47-73ad-a13d-71a3608a7d6e/I.12_Dieu_chinh_thong_tin_QD_cap_tinh_Mau_so_19_Cong_van_tap_the.docx"
+            },
+            {
+              "id": "01a28258-ef80-7273-aae7-3e3d12fecaa5",
+              "fileName": "I.12_Dieu_chinh_thong_tin_QD_cap_tinh_Mau_so_20_Don_ca_nhan_ho_gia_dinh.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a28258-ef80-7273-aae7-3e3d12fecaa5/I.12_Dieu_chinh_thong_tin_QD_cap_tinh_Mau_so_20_Don_ca_nhan_ho_gia_dinh.docx"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "LOCAL_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": true,
+  "type": "STANDARD_INTERNAL",
+  "isWard": true,
+  "isProvince": true,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": true,
+  "isSharedService": false,
+  "note": "",
+  "keywords": "Thủ tục điều chỉnh thông tin quyết định khen thưởng",
+  "categoryIds": [
+    "01a27c87-c744-753e-b9c3-e5ba4e2ec9e2"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "01a0b3db-d59d-7129-90b4-dea934ba09d2",
+    "01a13ea9-0fc0-75cb-81c1-c04eaff872e3",
+    "01a27e2b-19a5-74df-97a3-b96d6990a3ee"
+  ],
+  "resultIds": [
+    "01a28372-733f-736c-ae04-420bae3c7af4"
+  ],
+  "subjectTypeIds": [
+    "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+    "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+    "019b6992-ebe9-706f-a8c8-b8938c4cb534"
+  ],
+  "departmentExecutingIds": [
+    "019d2be3-6a88-732b-8b23-c69e0687d554"
+  ],
+  "departmentAuthorityIds": [
+    "019d2be3-6a88-732b-8b23-90f0216d78e2"
+  ],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [
+    "019d2be3-6ada-753f-9ac7-34eb065d8883"
+  ],
+  "categoriesDetails": [
+    {
+      "id": "01a27c87-c744-753e-b9c3-e5ba4e2ec9e2",
+      "name": "Thi đua khen thưởng",
+      "code": "H52-KQ000407"
+    }
+  ],
+  "category": {
+    "id": "01a27c87-c744-753e-b9c3-e5ba4e2ec9e2",
+    "name": "Thi đua khen thưởng",
+    "code": "H52-KQ000407"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [
+    {
+      "id": "019d2be3-6a88-732b-8b23-c69e0687d554",
+      "name": "Sở Nội vụ tỉnh Sơn La",
+      "code": "H52.12"
+    }
+  ],
+  "departmentsAuthority": [
+    {
+      "id": "019d2be3-6a88-732b-8b23-90f0216d78e2",
+      "name": "UBND tỉnh Sơn La",
+      "code": "H52"
+    }
+  ],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [
+    {
+      "id": "019d2be3-6ada-753f-9ac7-34eb065d8883",
+      "name": "Các Sở, ngành và địa phương liên quan",
+      "code": "BTC-S"
+    }
+  ],
+  "unitGroupExecutingIds": [],
+  "unitGroupAuthorityIds": [],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [],
+  "unitGroupsAuthority": [],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "01a13ea9-0fc0-75cb-81c1-c04eaff872e3",
+      "name": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thi đua, khen thưởng",
+      "code": "368/2026/NĐ-CP"
+    },
+    {
+      "id": "01a27e2b-19a5-74df-97a3-b96d6990a3ee",
+      "name": "Quy định chi tiết một số điều của Luật Thi đua,\nkhen thưởng trên địa bàn tỉnh Sơn La",
+      "code": "96/2026/QĐ-UBND"
+    },
+    {
+      "id": "01a0b3db-d59d-7129-90b4-dea934ba09d2",
+      "name": "Luật sửa đổi, bổ sung một số điều của Luật Thi đua, khen thưởng số 06/2022/QH15",
+      "code": "Luật số: 06/2026/QH16"
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a28372-733f-736c-ae04-420bae3c7af4",
+      "name": "Quyết định về việc điều chỉnh thông tin trong Quyết định số ……/QĐ-UBND ngày …… tháng …… năm …… của Chủ tịch Ủy ban nhân dân tỉnh",
+      "code": "KQ.H52.12"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+      "name": "Tổ chức (không bao gồm doanh nghiệp, HTX)",
+      "code": "ĐT9"
+    },
+    {
+      "id": "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+      "name": "Doanh nghiệp",
+      "code": "ĐT2"
+    },
+    {
+      "id": "019b6992-ebe9-706f-a8c8-b8938c4cb534",
+      "name": "Cán bộ, công chức, viên chức",
+      "code": "DT13"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a88-732b-8b23-90f0216d78e2",
+  "departmentPromulgateCode": "H52",
+  "departmentPromulgateName": "UBND tỉnh Sơn La",
+  "cases": [],
+  "fees": [],
+  "createdAt": 1797925928997,
+  "updatedAt": 1797925928997,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "Sở Nội vụ tỉnh Sơn La",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "Sở Nội vụ",
+  "delegatedAgencies": "UBND tỉnh Sơn La",
+  "coordinatingAgencies": "Các Sở, ngành và địa phương liên quan",
+  "requirementsAndConditions": "Quyết định khen thưởng có thông tin của cá nhân, tập thể, hộ gia đình bị sai, cần phải điều chỉnh.",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a27e41-6605-758a-aac8-607aed391ec3",
+    "proposalNumber": "3162/QĐ-UBND",
+    "decisionDate": 1797354000000,
+    "decisionNumber": null,
+    "publicationDate": 1797925928869,
+    "issuingAgency": {
+      "id": "019d2be3-6a88-732b-8b23-90f0216d78e2",
+      "name": "UBND tỉnh Sơn La"
+    },
+    "proposalType": "INTERNAL"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": true,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    }
+  ]
+}

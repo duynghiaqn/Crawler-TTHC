@@ -1,0 +1,271 @@
+{
+  "id": "01a21adb-abb3-74fb-a28a-e8b609e04f12",
+  "code": "1.117160",
+  "codeNotation": "1.117160",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "Sau khi công trình chính của dự án đầu tư xây dựng đưa vào khai thác sử dụng, Chủ đầu tư công trình/dự án gửi các hồ sơ liên quan đến Ủy ban nhân dân cấp xã nơi có công trình tạm đề nghị chấp thuận về địa điểm, quy mô xây dựng công trình khi muốn tiếp tục khai thác sử dụng công trình xây dựng tạm.\nỦy ban nhân dân cấp xã có trách nhiệm tiếp nhận hồ sơ của chủ đầu tư.\nTrong thời hạn không quá 10 ngày làm việc kể từ ngày nhận được hồ sơ, \nỦy ban nhân dân cấp xã phải tổ chức thẩm định hồ sơ, kiểm tra thực địa và xem xét chấp thuận việc tiếp tục khai thác, sử dụng công trình xây dựng tạm phục vụ thi công công trình chính (theo quy định tại khoản 4 Điều 131 Luật Xây dựng số 50/2014/QH13 được sửa đổi bổ sung bởi khoản 49 Điều 1 Luật số 62/2020/QH14).\nKhi thẩm định hồ sơ, trường hợp hồ sơ không đúng theo quy định hoặc không đúng với thực tế, nội dung đề xuất không đảm bảo, Ủy ban nhân dân cấp xã thông báo một lần bằng văn bản cho chủ đầu tư bổ sung, hoàn chỉnh hồ sơ. Chủ đầu tư có trách nhiệm bổ sung, hoàn thiện hồ sơ theo văn bản thông báo. \nTrường hợp việc bổ sung hồ sơ vẫn không đáp ứng được các nội dung theothông báo, Ủy ban nhân dân cấp xã có trách nhiệm thông báo đến chủ đầu tư về lý do không chấp thuận."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 10,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "10 ngày làm việc, kể từ ngày nhận được đầy đủ hồ sơ theo quy định.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "",
+          "attachment": null,
+          "description": "Không quy định"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 10,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "10 ngày làm việc, kể từ ngày nhận được đầy đủ hồ sơ theo quy định.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "",
+          "attachment": null,
+          "description": "Không quy định"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 10,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "10 ngày làm việc, kể từ ngày nhận được đầy đủ hồ sơ theo quy định.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "",
+          "attachment": null,
+          "description": "Không quy định"
+        }
+      ]
+    }
+  ],
+  "description": "Không quy định",
+  "name": "Chấp thuận việc tiếp tục khai thác, sử dụng công trình xây dựng tạm phục vụ thi công công trình chính",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a2400a-e281-764a-893e-1b8555587a0e",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Văn bản đề nghị chấp thuận nêu rõ: địa điểm, vị trí xây dựng, quy mô xây dựng công trình, mục đích đầu tư, sử dụng",
+          "code": "1.117160.VBĐN",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a2400b-6de3-7649-a612-a8206f365342",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Cung cấp hồ sơ thiết kế xây dựng và ảnh chụp hiện trạng công trình tạm6 đã xây dựng; tài liệu chứng minh công trình đảm bảo các yêu cầu về an toàn chịu lực, phòng, chống cháy, nổ, bảo vệ môi trường và các quy định của pháp luật có liên quan",
+          "code": "1.117160.HSTK",
+          "attachments": []
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "ASSIGNED_REGULATION",
+  "state": "UPDATED",
+  "isInternal": false,
+  "type": "SPECIFIC",
+  "isWard": true,
+  "isProvince": false,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": true,
+  "isSharedService": false,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "019d2bbb-69ee-7079-a6b4-e39d8baa7b6e"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [],
+  "resultIds": [
+    "01a2400c-16f2-7565-ba54-06bd39ee9349"
+  ],
+  "subjectTypeIds": [
+    "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+    "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+    "019b6990-a906-76be-90f0-08d93db85329",
+    "019b6992-ebe9-706f-a8c8-b8938c4cb534"
+  ],
+  "departmentExecutingIds": [],
+  "departmentAuthorityIds": [
+    "019d2be3-6adc-74f3-b277-ce0ff2366b99"
+  ],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [
+    "019e4d63-7e81-76ee-98fb-0fa853b79176"
+  ],
+  "categoriesDetails": [
+    {
+      "id": "019d2bbb-69ee-7079-a6b4-e39d8baa7b6e",
+      "name": "Hoạt động xây dựng",
+      "code": "G17-XD11"
+    }
+  ],
+  "category": {
+    "id": "019d2bbb-69ee-7079-a6b4-e39d8baa7b6e",
+    "name": "Hoạt động xây dựng",
+    "code": "G17-XD11"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [],
+  "departmentsAuthority": [
+    {
+      "id": "019d2be3-6adc-74f3-b277-ce0ff2366b99",
+      "name": "Ủy ban nhân dân cấp xã",
+      "code": "UBNDX"
+    }
+  ],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [
+    {
+      "id": "019e4d63-7e81-76ee-98fb-0fa853b79176",
+      "name": "Cơ quan chuyên môn về Nông nghiệp và Môi trường thuộc UBND cấp xã",
+      "code": "CQCM-NNMT-CAPXA"
+    }
+  ],
+  "unitGroupExecutingIds": [
+    "019d9015-9d25-73eb-a102-a33e4fe610da"
+  ],
+  "unitGroupAuthorityIds": [],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [
+    {
+      "id": "019d9015-9d25-73eb-a102-a33e4fe610da",
+      "name": "Ủy ban nhân dân cấp xã"
+    }
+  ],
+  "unitGroupsAuthority": [],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [],
+  "resultsDetails": [
+    {
+      "id": "01a2400c-16f2-7565-ba54-06bd39ee9349",
+      "name": "Văn bản chấp thuận việc tiếp tục khai thác, sử dụng công trình xây dựng tạm bao gồm các nội dung: sự phù hợp vị trí của công trình tạm với quy hoạch xây dựng đã được phê duyệt, quy mô xây dựng công trình, mục đích đầu tư, sử dụng",
+      "code": "KQ.H32.117160"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+      "name": "Tổ chức (không bao gồm doanh nghiệp, HTX)",
+      "code": "ĐT9"
+    },
+    {
+      "id": "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+      "name": "Doanh nghiệp",
+      "code": "ĐT2"
+    },
+    {
+      "id": "019b6992-ebe9-706f-a8c8-b8938c4cb534",
+      "name": "Cán bộ, công chức, viên chức",
+      "code": "DT13"
+    },
+    {
+      "id": "019b6990-a906-76be-90f0-08d93db85329",
+      "name": "Doanh nghiệp Việt Nam",
+      "code": "ĐT8"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a88-732b-8b0b-eac587d5c164",
+  "departmentPromulgateCode": "H32",
+  "departmentPromulgateName": "UBND tỉnh Khánh Hòa",
+  "cases": [
+    {
+      "id": "01a21bff-06fe-736b-9bfa-0253e29fecc1",
+      "name": "* Tên thủ tục hành chính Chấp thuận việc tiếp tục khai thác, sử dụng công trình xây dựng tạm phục vụ thi công công trình chính",
+      "code": "1.117160.01",
+      "processingDay": {
+        "qty": 10,
+        "type": "WORKING_DAY"
+      },
+      "profileComponents": []
+    },
+    {
+      "id": "01a24062-3fb8-760e-ad1a-3fbdd454366a",
+      "name": "Chấp thuận việc tiếp tục khai thác, sử dụng công trình xây dựng tạm phục vụ thi công công trình chính",
+      "code": "1.117160.02",
+      "processingDay": {
+        "qty": 10,
+        "type": "WORKING_DAY"
+      },
+      "profileComponents": []
+    }
+  ],
+  "fees": [],
+  "createdAt": 1795747227313,
+  "updatedAt": 1796370929465,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "Nộp trực tuyến thông qua Cổng Dịch vụ công; nộp hồ sơ trực tiếp tại Bộ phận một cửa các cấp hoặc nộp qua dịch vụ bưu chính.",
+  "delegatedAgencies": "Ủy ban nhân dân cấp xã",
+  "coordinatingAgencies": "Cơ quan chuyên môn về Nông nghiệp và Môi trường thuộc UBND cấp xã",
+  "requirementsAndConditions": "Không quy định",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a24006-d2e9-7332-a182-cebccd1051a8",
+    "proposalNumber": "4215./QĐ-UBND",
+    "decisionDate": 1796317200000,
+    "decisionNumber": null,
+    "publicationDate": 1796370929400,
+    "issuingAgency": {
+      "id": "019d2be3-6a88-732b-8b0b-eac587d5c164",
+      "name": "UBND tỉnh Khánh Hòa"
+    },
+    "proposalType": "SPECIFIC"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": true,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    }
+  ]
+}

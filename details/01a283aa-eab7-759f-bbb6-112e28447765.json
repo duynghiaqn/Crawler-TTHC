@@ -1,0 +1,284 @@
+{
+  "id": "01a283aa-eab7-759f-bbb6-112e28447765",
+  "code": "6.006987",
+  "codeNotation": "6.006987",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "- Bước 1: Tập thể có công văn, cá nhân, hộ gia đình có đơn đề nghị cấp lại gửi cơ quan, tổ chức, đơn vị đã trình khen thưởng.\n- Bước 2: Cơ quan, tổ chức, đơn vị đối chiếu với hồ sơ lưu, xác nhận, tổng hợp và gửi công văn đề nghị cấp lại kèm theo danh sách đến cơ quan, tổ chức, đơn vị đã khen thưởng.\n- Bước 3: Phòng chuyên môn được giao tham mưu công tác thi đua, khen thưởng tra cứu, đối chiếu hồ sơ lưu trữ; trình Thủ trưởng cơ quan chuyên môn thuộc Ủy ban nhân dân tỉnh và tương đương, Chủ tịch Ủy ban nhân dân cấp xã quyết định cấp lại hiện vật khen thưởng."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 10,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Nộp trực tiếp, qua dịch vụ bưu chính hoặc qua Hệ thống quản lý văn bản và điều hành (VNPT iOffice) tại phòng chuyên môn được giao tham mưu công tác thi đua, khen thưởng.",
+      "fees": []
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 10,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Nộp trực tiếp, qua dịch vụ bưu chính hoặc qua Hệ thống quản lý văn bản và điều hành (VNPT iOffice) tại phòng chuyên môn được giao tham mưu công tác thi đua, khen thưởng.",
+      "fees": []
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 10,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Nộp trực tiếp, qua dịch vụ bưu chính hoặc qua Hệ thống quản lý văn bản và điều hành (VNPT iOffice) tại phòng chuyên môn được giao tham mưu công tác thi đua, khen thưởng.",
+      "fees": []
+    }
+  ],
+  "description": "Hiện vật khen thưởng bị thất lạc hoặc in sai.",
+  "name": "Thủ tục cấp lại hiện vật khen thưởng",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a27e62-ce7a-77ba-b732-deb40145fa10",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Tờ trình của phòng chuyên môn được giao tham mưu công tác thi đua, khen thưởng đã trình khen thưởng kèm theo danh sách đề nghị cấp lại (Mẫu số 15)",
+          "code": "TPHS.H52.31",
+          "attachments": [
+            {
+              "id": "01a28266-5052-7458-ab0f-df1ea9a674bf",
+              "fileName": "I.01_Co_thi_dua_UBND_tinh_Mau_so_01_To_trinh.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a28266-5052-7458-ab0f-df1ea9a674bf/I.01_Co_thi_dua_UBND_tinh_Mau_so_01_To_trinh.docx"
+            },
+            {
+              "id": "01a28266-7e7e-7621-941f-e93225a70155",
+              "fileName": "II.06_Cap_lai_hien_vat_so_xa_Mau_so_15_Danh_sach_cap_lai.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a28266-7e7e-7621-941f-e93225a70155/II.06_Cap_lai_hien_vat_so_xa_Mau_so_15_Danh_sach_cap_lai.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a27e63-019f-7537-9fac-c3bfc62e56c5",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Quyết định khen thưởng cho cá nhân, tập thể, hộ gia đình có thông tin đề nghị cấp lại; Các mẫu tờ khai số 12, 13, 15 Phụ lục ban hành kèm theo Quyết định số 96/2026/QĐ-UBND.",
+          "code": "TPHS.H52.32",
+          "attachments": [
+            {
+              "id": "01a28267-c45e-7037-85d7-1499d71f5d79",
+              "fileName": "II.06_Cap_lai_hien_vat_so_xa_Mau_so_12_Cong_van_tap_the.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a28267-c45e-7037-85d7-1499d71f5d79/II.06_Cap_lai_hien_vat_so_xa_Mau_so_12_Cong_van_tap_the.docx"
+            },
+            {
+              "id": "01a28267-c56c-727e-8cd6-3660cb03397f",
+              "fileName": "II.06_Cap_lai_hien_vat_so_xa_Mau_so_13_Don_ca_nhan_ho_gia_dinh.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a28267-c56c-727e-8cd6-3660cb03397f/II.06_Cap_lai_hien_vat_so_xa_Mau_so_13_Don_ca_nhan_ho_gia_dinh.docx"
+            },
+            {
+              "id": "01a28267-c68f-7310-81fd-7c420b5b6ff3",
+              "fileName": "II.06_Cap_lai_hien_vat_so_xa_Mau_so_15_Danh_sach_cap_lai.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a28267-c68f-7310-81fd-7c420b5b6ff3/II.06_Cap_lai_hien_vat_so_xa_Mau_so_15_Danh_sach_cap_lai.docx"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "LOCAL_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": true,
+  "type": "STANDARD_INTERNAL",
+  "isWard": true,
+  "isProvince": true,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": true,
+  "isSharedService": false,
+  "note": "",
+  "keywords": "Thủ tục cấp lại hiện vật khen thưởng",
+  "categoryIds": [
+    "01a27c87-c744-753e-b9c3-e5ba4e2ec9e2"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "01a0b3db-d59d-7129-90b4-dea934ba09d2",
+    "01a13ea9-0fc0-75cb-81c1-c04eaff872e3",
+    "01a27e2b-19a5-74df-97a3-b96d6990a3ee"
+  ],
+  "resultIds": [
+    "01a283aa-5887-7021-b666-046332584dcd"
+  ],
+  "subjectTypeIds": [
+    "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+    "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+    "019b6992-ebe9-706f-a8c8-b8938c4cb534"
+  ],
+  "departmentExecutingIds": [
+    "019d2be3-6a88-732b-8b23-c69e0687d554"
+  ],
+  "departmentAuthorityIds": [
+    "019d2be3-6a88-732b-8b23-90f0216d78e2"
+  ],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [
+    "019d2be3-6ada-753f-9ac7-34eb065d8883"
+  ],
+  "categoriesDetails": [
+    {
+      "id": "01a27c87-c744-753e-b9c3-e5ba4e2ec9e2",
+      "name": "Thi đua khen thưởng",
+      "code": "H52-KQ000407"
+    }
+  ],
+  "category": {
+    "id": "01a27c87-c744-753e-b9c3-e5ba4e2ec9e2",
+    "name": "Thi đua khen thưởng",
+    "code": "H52-KQ000407"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [
+    {
+      "id": "019d2be3-6a88-732b-8b23-c69e0687d554",
+      "name": "Sở Nội vụ tỉnh Sơn La",
+      "code": "H52.12"
+    }
+  ],
+  "departmentsAuthority": [
+    {
+      "id": "019d2be3-6a88-732b-8b23-90f0216d78e2",
+      "name": "UBND tỉnh Sơn La",
+      "code": "H52"
+    }
+  ],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [
+    {
+      "id": "019d2be3-6ada-753f-9ac7-34eb065d8883",
+      "name": "Các Sở, ngành và địa phương liên quan",
+      "code": "BTC-S"
+    }
+  ],
+  "unitGroupExecutingIds": [],
+  "unitGroupAuthorityIds": [],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [],
+  "unitGroupsAuthority": [],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "01a13ea9-0fc0-75cb-81c1-c04eaff872e3",
+      "name": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thi đua, khen thưởng",
+      "code": "368/2026/NĐ-CP"
+    },
+    {
+      "id": "01a0b3db-d59d-7129-90b4-dea934ba09d2",
+      "name": "Luật sửa đổi, bổ sung một số điều của Luật Thi đua, khen thưởng số 06/2022/QH15",
+      "code": "Luật số: 06/2026/QH16"
+    },
+    {
+      "id": "01a27e2b-19a5-74df-97a3-b96d6990a3ee",
+      "name": "Quy định chi tiết một số điều của Luật Thi đua,\nkhen thưởng trên địa bàn tỉnh Sơn La",
+      "code": "96/2026/QĐ-UBND"
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a283aa-5887-7021-b666-046332584dcd",
+      "name": "Quyết định về việc cấp lại hiện vật khen thưởng",
+      "code": "KQ.H52.19"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+      "name": "Tổ chức (không bao gồm doanh nghiệp, HTX)",
+      "code": "ĐT9"
+    },
+    {
+      "id": "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+      "name": "Doanh nghiệp",
+      "code": "ĐT2"
+    },
+    {
+      "id": "019b6992-ebe9-706f-a8c8-b8938c4cb534",
+      "name": "Cán bộ, công chức, viên chức",
+      "code": "DT13"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a88-732b-8b23-90f0216d78e2",
+  "departmentPromulgateCode": "H52",
+  "departmentPromulgateName": "UBND tỉnh Sơn La",
+  "cases": [
+    {
+      "id": "01a2ab62-cdd1-756f-a3e1-9559a590cf72",
+      "name": "Thủ tục cấp đổi hiện vật khen thưởng",
+      "code": "6.006987.01",
+      "processingDay": {
+        "qty": 15,
+        "type": "WORKING_DAY"
+      },
+      "profileComponents": []
+    }
+  ],
+  "fees": [],
+  "createdAt": 1797925930889,
+  "updatedAt": 1797925930889,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "Sở Nội vụ tỉnh Sơn La",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "Sở Nội vụ; UBND các xã",
+  "delegatedAgencies": "UBND tỉnh Sơn La",
+  "coordinatingAgencies": "Các Sở, ngành và địa phương liên quan",
+  "requirementsAndConditions": "Hiện vật khen thưởng bị thất lạc hoặc in sai.",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a27e41-6605-758a-aac8-607aed391ec3",
+    "proposalNumber": "3162/QĐ-UBND",
+    "decisionDate": 1797354000000,
+    "decisionNumber": null,
+    "publicationDate": 1797925928869,
+    "issuingAgency": {
+      "id": "019d2be3-6a88-732b-8b23-90f0216d78e2",
+      "name": "UBND tỉnh Sơn La"
+    },
+    "proposalType": "INTERNAL"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": true,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    }
+  ]
+}

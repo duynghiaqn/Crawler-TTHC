@@ -1,0 +1,211 @@
+{
+  "id": "01a28764-3402-727a-b251-d03f8ca873d0",
+  "code": "1.117363",
+  "codeNotation": "1.117363",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "Bước 1: Người nước ngoài đến cơ quan quản lý xuất nhập cảnh Công an cấp tỉnh đề nghị cấp tài khoản định danh điện tử.\nBước 2: Người nước ngoài xuất trình hộ chiếu hoặc giấy tờ có giá trị đi lại quốc tế; cung cấp đầy đủ, chính xác thông tin trên Phiếu đề nghị cấp tài khoản định danh điện tử; trong đó cung cấp rõ số thuê bao di động chính chủ, địa chỉ thư điện tử (nếu có) và thông tin khác đề nghị tích hợp vào Ứng dụng định danh quốc gia cho cán bộ tiếp nhận.\n Bước 3: Cán bộ tiếp nhận nhập thông tin người nước ngoài cung cấp vào hệ thống định danh và xác thực điện tử; thu nhận ảnh khuôn mặt, thu nhận vân tay của người nước ngoài đến để thực hiện xác thực với Cơ sở dữ liệu quốc gia về xuất nhập cảnh và khẳng định sự đồng ý đăng ký tạo lập tài khoản định danh điện tử; hướng dẫn người nước ngoài sử dụng thiết bị số tải và cài đặt Ứng dụng định danh quốc gia, kê khai các thông tin theo hướng dẫn trên Ứng dụng định danh quốc gia.\nBước 4: Cơ quan quản lý xuất nhập cảnh Công an cấp tỉnh gửi yêu cầu cấp tài khoản định danh điện tử tới Cơ quản quản lý, vận hành hệ thống định danh và xác thực điện tử.\nBước 5: Cơ quản quản lý, vận hành hệ thống định danh và xác thực điện tử thông báo kết quả đăng ký tài khoản qua Ứng dụng định danh quốc gia hoặc số thuê bao di động chính chủ hoặc địa chỉ thư điện tử;\nThời gian tiếp nhận hồ sơ: Giờ hành chính các ngày làm việc từ thứ 2 đến thứ 6 (trừ các ngày nghỉ lễ, tết theo quy định của pháp luật)."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 2,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Người nước ngoài trực tiếp đến cơ quan quản lý xuất nhập cảnh Công an cấp tỉnh để thực hiện đăng ký cấp tài khoản định danh điện tử.\nKhông quá 02 ngày làm việc với trường hợp cấp tài khoản định danh điện tử đã có thông tin về ảnh khuôn mặt, vân tay trong Cơ sở dữ liệu quốc gia về xuất nhập cảnh",
+      "fees": []
+    },
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 5,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Người nước ngoài trực tiếp đến cơ quan quản lý xuất nhập cảnh Công an cấp tỉnh để thực hiện đăng ký cấp tài khoản định danh điện tử.\nKhông quá 05 ngày làm việc với trường hợp cấp tài khoản định danh điện tử nhưng chưa có thông tin về ảnh khuôn mặt, vân tay trong Cơ sở dữ liệu quốc gia về xuất nhập cảnh",
+      "fees": []
+    }
+  ],
+  "description": "- Người nước ngoài nhập cảnh hợp pháp vào Việt Nam hoặc cư trú hợp pháp tại Việt Nam.\n- Người nước ngoài là người dưới 14 tuổi, người được giám hộ, người được đại diện cùng người đại diện hoặc người giám hộ của mình đến cơ quan quản lý xuất nhập cảnh Công an cấp tỉnh để làm thủ tục cấp tài khoản định danh điện tử.\n- Người đại diện, người giám hộ sử dụng số thuê bao di động chính chủ của mình để kê khai, đăng ký cấp tài khoản định danh điện tử cho người nước ngoài dưới 14 tuổi, người được giám hộ, người được đại diện.",
+  "name": "Cấp tài khoản định danh điện tử cho người nước ngoài",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "019d2bb8-7168-7766-84e0-56d4b32624da",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Người nước ngoài xuất trình hộ chiếu hoặc giấy tờ có giá trị đi lại quốc tế",
+          "code": "000.00.00.G01-KQ002963",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a28763-1a99-71eb-99a9-eba44847dc44",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Phiếu đề nghị cấp tài khoản định danh điện tử",
+          "code": "000.00.00.G01-KQ003746",
+          "attachments": []
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "ASSIGNED_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": false,
+  "type": "STANDARD",
+  "isWard": false,
+  "isProvince": true,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": false,
+  "isSharedService": false,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "019d2bbb-69ee-7079-a6b0-f17a22f95a8b"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "019d2bb3-5d7f-719e-b470-82002429a2fa",
+    "01a28751-65d8-712e-a58b-7349a8e36b0e"
+  ],
+  "resultIds": [
+    "01a28763-a0de-741c-9c9c-a7fa45f4c5a6"
+  ],
+  "subjectTypeIds": [
+    "019f1cb2-bc36-76ff-91f9-1ce58e50415c",
+    "019b698b-78ec-7719-b8ff-c85d1f3f433f",
+    "019b698d-d28c-74c8-8844-9ec8823d06ca"
+  ],
+  "departmentExecutingIds": [
+    "019d2be3-6a84-779d-b3e1-8de26b758e30"
+  ],
+  "departmentAuthorityIds": [
+    "019d2be3-6a80-747a-9d04-ac5c68d46b6e"
+  ],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "019d2bbb-69ee-7079-a6b0-f17a22f95a8b",
+      "name": "Định danh và xác thực điện tử",
+      "code": "G01-CA13"
+    }
+  ],
+  "category": {
+    "id": "019d2bbb-69ee-7079-a6b0-f17a22f95a8b",
+    "name": "Định danh và xác thực điện tử",
+    "code": "G01-CA13"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [
+    {
+      "id": "019d2be3-6a84-779d-b3e1-8de26b758e30",
+      "name": "Công an cấp Tỉnh",
+      "code": "BCA-CAT"
+    }
+  ],
+  "departmentsAuthority": [
+    {
+      "id": "019d2be3-6a80-747a-9d04-ac5c68d46b6e",
+      "name": "Cục Cảnh sát quản lý hành chính về trật tự xã hội",
+      "code": "G01.306.000"
+    }
+  ],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [],
+  "unitGroupAuthorityIds": [],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [],
+  "unitGroupsAuthority": [],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "01a28751-65d8-712e-a58b-7349a8e36b0e",
+      "name": "Thông tư số 145/2026/TT-BCA ngày 13/8/2026 của Bộ trưởng Bộ Công an quy định về quy trình cấp, quản lý tài khoản định danh điện tử; khóa, mở khóa căn cước điện tử, tài khoản định danh điện tử; kết nối với hệ thống định danh và xác thực điện tử.",
+      "code": "145/2026/TT-BCA "
+    },
+    {
+      "id": "019d2bb3-5d7f-719e-b470-82002429a2fa",
+      "name": "Nghị định số 69/2024/NĐ-CP của Chính phủ: Quy định về định danh và xác thực điện tử",
+      "code": "69/2024/NĐ-CP"
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a28763-a0de-741c-9c9c-a7fa45f4c5a6",
+      "name": "Thông báo kết quả đăng ký tài khoản qua Ứng dụng định danh quốc gia hoặc số thuê bao di động chính chủ hoặc địa chỉ thư điện tử",
+      "code": "KQ.G01.000462"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019f1cb2-bc36-76ff-91f9-1ce58e50415c",
+      "name": "Người nước ngoài đã cư trú tại Việt Nam",
+      "code": "ĐT15"
+    },
+    {
+      "id": "019b698d-d28c-74c8-8844-9ec8823d06ca",
+      "name": "Người nước ngoài",
+      "code": "ĐT4"
+    },
+    {
+      "id": "019b698b-78ec-7719-b8ff-c85d1f3f433f",
+      "name": "Người nước ngoài cư trú tại Việt Nam",
+      "code": "ĐT3"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a72-700f-a652-ac5169305ab5",
+  "departmentPromulgateCode": "G01",
+  "departmentPromulgateName": "Bộ Công an",
+  "cases": [],
+  "fees": [],
+  "createdAt": 1798681379241,
+  "updatedAt": 1798681379241,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "Công an cấp Tỉnh",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "",
+  "delegatedAgencies": "Cục Cảnh sát quản lý hành chính về trật tự xã hội",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "- Người nước ngoài nhập cảnh hợp pháp vào Việt Nam hoặc cư trú hợp pháp tại Việt Nam.\n- Người nước ngoài là người dưới 14 tuổi, người được giám hộ, người được đại diện cùng người đại diện hoặc người giám hộ của mình đến cơ quan quản lý xuất nhập cảnh Công an cấp tỉnh để làm thủ tục cấp tài khoản định danh điện tử.\n- Người đại diện, người giám hộ sử dụng số thuê bao di động chính chủ của mình để kê khai, đăng ký cấp tài khoản định danh điện tử cho người nước ngoài dưới 14 tuổi, người được giám hộ, người được đại diện.",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a28708-b40e-7721-983f-74f8a0f7f19a",
+    "proposalNumber": "6963/QĐ-BCA-C06",
+    "decisionDate": 1793206800000,
+    "decisionNumber": null,
+    "publicationDate": 1798681379092,
+    "issuingAgency": {
+      "id": "019d2be3-6a72-700f-a652-ac5169305ab5",
+      "name": "Bộ Công an"
+    },
+    "proposalType": "STANDARD"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": false,
+  "returningMethods": [
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE"
+      ]
+    }
+  ]
+}

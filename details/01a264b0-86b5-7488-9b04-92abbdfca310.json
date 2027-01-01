@@ -1,0 +1,257 @@
+{
+  "id": "01a264b0-86b5-7488-9b04-92abbdfca310",
+  "code": "1.117253",
+  "codeNotation": "1.117253",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "a) Nộp hồ sơ TTHC\nNgười đề nghị hỗ trợ nộp 01 bộ hồ sơ đến Bộ phận tiếp nhận và trả kết quả tại Trung tâm Phục vụ hành chính công của Ủy ban nhân dân cấp xã nơi người chết thường trú tại thời điểm chết hoặc nơi phát hiện người chết mà không xác định được nơi thường trú của người chết.\nb) Giải quyết TTHC\n- Trường hợp hồ sơ cần bổ sung, hoàn thiện, trong thời hạn 03 ngày làm việc kể từ ngày tiếp nhận hồ sơ, Ủy ban nhân dân cấp xã hướng dẫn người đề nghị bổ sung, hoàn thiện hồ sơ. Nội dung cần bổ sung, hoàn thiện phải được thông báo đầy đủ trong một lần.\n- Trong thời hạn 10 ngày làm việc kể từ ngày tiếp nhận đủ hồ sơ đúng quy định, Ủy ban nhân dân cấp xã thẩm định hồ sơ, ban hành quyết định phê duyệt hỗ trợ theo (Mẫu số 02) và gửi đến người đề nghị. Trường hợp không đủ điều kiện hỗ trợ, Ủy ban nhân dân cấp xã thông báo bằng văn bản và nêu rõ lý do trong cùng thời hạn."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 10,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Nộp trực tiếp tại Trung tâm Phục vụ hành chính công cấp xã, nộp trực tuyến qua Cổng Dịch vụ công quốc gia hoặc nộp qua dịch vụ bưu chính công ích.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "",
+          "attachment": null,
+          "description": "không"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 10,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Nộp trực tiếp tại Trung tâm Phục vụ hành chính công cấp xã, nộp trực tuyến qua Cổng Dịch vụ công quốc gia hoặc nộp qua dịch vụ bưu chính công ích.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "",
+          "attachment": null,
+          "description": "không"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 10,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Nộp trực tiếp tại Trung tâm Phục vụ hành chính công cấp xã, nộp trực tuyến qua Cổng Dịch vụ công quốc gia hoặc nộp qua dịch vụ bưu chính công ích.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "",
+          "attachment": null,
+          "description": "Không"
+        }
+      ]
+    }
+  ],
+  "description": "- Người chết có nơi thường trú tại thời điểm chết trên địa bàn tỉnh Sơn La hoặc được phát hiện đã chết trên địa bàn tỉnh Sơn La mà không xác định được nơi thường trú của người chết.\n- Thi hài đã được hỏa táng tại cơ sở hỏa táng được thành lập, hoạt động hợp pháp.\n- Chưa được hỗ trợ chi phí hỏa táng đối với cùng người chết theo Nghị quyết số 56/2026/NQ-HĐND hoặc quy định pháp luật khác có cùng nội dung hỗ tr",
+  "name": "Hỗ trợ chi phí hỏa táng trên địa bàn tỉnh Sơn La",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a264c8-7901-73ae-9fae-174ba6cbb8e7",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "- Đơn đề nghị hỗ trợ chi phí hỏa táng theo Mẫu số 01.",
+          "code": "H52-KQ000456",
+          "attachments": [
+            {
+              "id": "01a264c7-fa77-77c5-8b76-292afabce832",
+              "fileName": "Mẫu số 01.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a264c7-fa77-77c5-8b76-292afabce832/Mẫu số 01.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a27529-7496-7328-a0e0-15f33c954146",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "- Hợp đồng dịch vụ hỏa táng. - Hóa đơn hoặc chứng từ hợp pháp do cơ sở hỏa táng phát hành, thể hiện chi phí hỏa táng thi hài. - Giấy hỏa táng hoặc văn bản xác nhận đã thực hiện hỏa táng do cơ sở hỏa táng cấp.",
+          "code": "H52-KQ000457",
+          "attachments": []
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "ASSIGNED_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": false,
+  "type": "SPECIFIC",
+  "isWard": true,
+  "isProvince": false,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": true,
+  "isSharedService": true,
+  "note": "",
+  "keywords": "Hỏa táng",
+  "categoryIds": [
+    "01a2724b-e5cb-743b-80e6-fa41a9242b74"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "01a264d1-fd2f-75a5-8dc5-3bb7b73e405d"
+  ],
+  "resultIds": [
+    "01a264b0-7a14-77df-b443-81bf1ed3ad57"
+  ],
+  "subjectTypeIds": [
+    "019b698a-6087-75ab-84ce-69f9a05c4feb"
+  ],
+  "departmentExecutingIds": [],
+  "departmentAuthorityIds": [],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "01a2724b-e5cb-743b-80e6-fa41a9242b74",
+      "name": "Hạ tầng kỹ thuật",
+      "code": "H52-KQ000406"
+    }
+  ],
+  "category": {
+    "id": "01a2724b-e5cb-743b-80e6-fa41a9242b74",
+    "name": "Hạ tầng kỹ thuật",
+    "code": "H52-KQ000406"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [],
+  "departmentsAuthority": [],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [
+    "019d9015-9d25-73eb-a102-a33e4fe610da"
+  ],
+  "unitGroupAuthorityIds": [
+    "019d9015-9d25-73eb-a102-a33e4fe610da"
+  ],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [
+    {
+      "id": "019d9015-9d25-73eb-a102-a33e4fe610da",
+      "name": "Ủy ban nhân dân cấp xã"
+    }
+  ],
+  "unitGroupsAuthority": [
+    {
+      "id": "019d9015-9d25-73eb-a102-a33e4fe610da",
+      "name": "Ủy ban nhân dân cấp xã"
+    }
+  ],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "01a264d1-fd2f-75a5-8dc5-3bb7b73e405d",
+      "name": "Quy định chính sách hỗ trợ chi phí hỏa táng trên địa bàn tỉnh Sơn La",
+      "code": "56/2026/NQ-HĐND"
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a264b0-7a14-77df-b443-81bf1ed3ad57",
+      "name": "Quyết định phê duyệt hỗ trợ chi phí hỏa táng của Ủy ban nhân dân cấp xã theo Mẫu số 02.",
+      "code": "KQ.H52.00096"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698a-6087-75ab-84ce-69f9a05c4feb",
+      "name": "Công dân Việt Nam",
+      "code": "ĐT1"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a88-732b-8b23-90f0216d78e2",
+  "departmentPromulgateCode": "H52",
+  "departmentPromulgateName": "UBND tỉnh Sơn La",
+  "cases": [
+    {
+      "id": "01a27e20-4a68-75e4-b2fc-3954f506d373",
+      "name": "Hỗ trợ chi phí hỏa táng trên địa bàn tỉnh Sơn La",
+      "code": "1.117253.01",
+      "processingDay": {
+        "qty": 10,
+        "type": "WORKING_DAY"
+      },
+      "profileComponents": []
+    },
+    {
+      "id": "01a29296-215e-738b-9365-1876d5ea7879",
+      "name": "Đề xuất hỗ trợ hỗ trợ kinh tế lắp đặt điện mặt trời ở nhà tự sản xuất, tự tiêu thụ và hệ thống lưu trữ điện",
+      "code": "1.117253.02",
+      "processingDay": {
+        "qty": 10,
+        "type": "WORKING_DAY"
+      },
+      "profileComponents": []
+    }
+  ],
+  "fees": [],
+  "createdAt": 1797262485040,
+  "updatedAt": 1797262485040,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "Nộp trực tiếp tại Trung tâm Phục vụ hành chính công cấp xã, nộp trực tuyến qua Cổng Dịch vụ công quốc gia hoặc nộp qua dịch vụ bưu chính công ích",
+  "delegatedAgencies": "",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "- Người chết có nơi thường trú tại thời điểm chết trên địa bàn tỉnh Sơn La hoặc được phát hiện đã chết trên địa bàn tỉnh Sơn La mà không xác định được nơi thường trú của người chết.\n- Thi hài đã được hỏa táng tại cơ sở hỏa táng được thành lập, hoạt động hợp pháp.\n- Chưa được hỗ trợ chi phí hỏa táng đối với cùng người chết theo Nghị quyết số 56/2026/NQ-HĐND hoặc quy định pháp luật khác có cùng nội dung hỗ tr",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a264a0-ac6f-70c9-ba15-fe20715f51ef",
+    "proposalNumber": "3139/QĐ-UBND",
+    "decisionDate": 1797181200000,
+    "decisionNumber": null,
+    "publicationDate": 1797262485001,
+    "issuingAgency": {
+      "id": "019d2be3-6a88-732b-8b23-90f0216d78e2",
+      "name": "UBND tỉnh Sơn La"
+    },
+    "proposalType": "SPECIFIC"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": true,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "id": "01a2ab1d-32a5-745e-84c0-53ab936162bf",
+  "code": "6.007005",
+  "codeNotation": "6.007005",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "- Trưởng bản, Tổ trưởng tổ dân phố chủ trì, phối hợp với Trưởng ban Công tác Mặt trận và các tổ chức đoàn thể cùng cấp tổ chức họp, đánh giá mức độ đáp ứng các tiêu chuẩn của từng hộ gia đình trong phạm vi quản lý.\n- Trưởng bản, Tổ trưởng tổ dân phố tổng hợp danh sách các hộ gia đình đủ điều kiện đề nghị xét tặng và thông báo công khai trên bảng tin công cộng hoặc bằng hình thức phù hợp khác để lấy ý kiến người dân trong thời hạn 04 ngày.\n- Hết thời hạn lấy ý kiến, Trưởng bản, Tổ trưởng tổ dân phố tổng hợp, xử lý ý kiến của người dân, lập hồ sơ theo quy định, gửi Ủy ban nhân dân cấp xã (qua Phòng Văn hóa - Xã hội).\n- Phòng Văn hóa - Xã hội tiếp nhận, kiểm tra hồ sơ. Trong thời hạn 01 ngày kể từ ngày nhận được hồ sơ, trường hợp hồ sơ chưa bảo đảm yêu cầu, Phòng Văn hóa - Xã hội có trách nhiệm thông báo bằng văn bản, nêu rõ lý do và hướng dẫn bổ sung, hoàn thiện hồ sơ một lần, đầy đủ, chính xác.\n- Trong thời hạn 01 ngày kể từ ngày nhận đủ hồ sơ hợp lệ, Phòng Văn hóa - Xã hội thẩm định hồ sơ, trình Hội đồng Thi đua - Khen thưởng cấp xã xem xét.\n- Trong thời hạn 01 ngày kể từ ngày Hội đồng Thi đua - Khen thưởng cấp xã nhận được hồ sơ do Phòng Văn hóa - Xã hội trình, Hội đồng Thi đua - Khen thưởng cấp xã tổ chức họp xét danh hiệu; căn cứ kết quả họp, Phòng Văn hóa - Xã hội hoàn thiện hồ sơ, trình Chủ tịch Ủy ban nhân dân cấp xã xem xét, quyết định.\n- Trong thời hạn 03 ngày kể từ ngày nhận đủ hồ sơ do Phòng Văn hóa - Xã hội trình, Chủ tịch Ủy ban nhân dân cấp xã quyết định tặng danh hiệu “Gia đình văn hóa”."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 5,
+      "processingTimeUnit": "DAY",
+      "description": "05 ngày kể từ ngày nhận đủ hồ sơ hợp lệ.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "",
+          "attachment": null,
+          "description": "Không"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 5,
+      "processingTimeUnit": "DAY",
+      "description": "05 ngày kể từ ngày nhận đủ hồ sơ hợp lệ.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "",
+          "attachment": null,
+          "description": "Không"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 5,
+      "processingTimeUnit": "DAY",
+      "description": "05 ngày kể từ ngày nhận đủ hồ sơ hợp lệ.",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "",
+          "attachment": null,
+          "description": "Không"
+        }
+      ]
+    }
+  ],
+  "description": "a) Chi tiết tiêu chuẩn xét tặng danh hiệu “Gia đình văn hóa” thực hiện theo quy định tại Phụ lục I kèm theo Quyết định số 103/2026/QĐ-UBND ngày 21/12/2026 của UBND tỉnh Sơn La quy định chi tiết tiêu chuẩn, hồ sơ và thủ tục xét tặng danh hiệu “Gia đình văn hóa”, “Bản, tổ dân phố văn hóa”, “Xã, phường tiêu biểu” trên địa bàn tỉnh Sơn La.\nb) Hộ gia đình đáp ứng đầy đủ các tiêu chuẩn xét tặng quy định tại Phụ lục I kèm theo Quyết định số 103/2026/QĐ-UBND ngày 21/12/2026 của UBND tỉnh Sơn La quy định chi tiết tiêu chuẩn, hồ sơ và thủ tục xét tặng danh hiệu “Gia đình văn hóa”, “Bản, tổ dân phố văn hóa”, “Xã, phường tiêu biểu” trên địa bàn tỉnh Sơn La thì được xét tặng danh hiệu “Gia đình văn hóa”. \nc) Hộ gia đình thuộc một trong các trường hợp quy định tại khoản 4 Điều 6 Nghị định số 86/2023/NĐ-CP của Chính phủ thì không xét tặng danh hiệu “Gia đình văn hóa”.",
+  "name": "Thủ tục xét tặng danh hiệu “Gia đình văn hóa” (cấp xã)",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a2ab16-73d8-74a7-bb3d-fcdb4e98f4d2",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Văn bản đề nghị Xét tặng danh hiệu “Gia đình văn hóa” (Mẫu số 1)",
+          "code": "TPHS.H52.50",
+          "attachments": [
+            {
+              "id": "01a2ab15-c6d6-7038-bb96-4b28e36811d2",
+              "fileName": "Mẫu số 1.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a2ab15-c6d6-7038-bb96-4b28e36811d2/Mẫu số 1.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a2ab19-c37a-77a8-805c-1a8ab12c2d53",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "BẢNG TỔNG HỢP DANH SÁCH, KẾT QUẢ ĐÁNH GIÁ THÀNH TÍCH",
+          "code": "TPHS.H52.51",
+          "attachments": [
+            {
+              "id": "01a2ab17-f60a-7048-a926-bd98eebcd01d",
+              "fileName": "Mẫu số 02.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a2ab17-f60a-7048-a926-bd98eebcd01d/Mẫu số 02.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a2ab1b-4dc1-774f-9537-f27eb549d8b6",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "BIÊN BẢN  Họp Bản/Tổ dân phố  bình xét danh hiệu  “Gia đình văn hóa”",
+          "code": "TPHS.H52.52",
+          "attachments": [
+            {
+              "id": "01a2ab1a-5a62-7689-8217-678bceac5c89",
+              "fileName": "Mẫu số 03.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a2ab1a-5a62-7689-8217-678bceac5c89/Mẫu số 03.docx"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "LOCAL_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": true,
+  "type": "STANDARD_INTERNAL",
+  "isWard": true,
+  "isProvince": false,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": true,
+  "isSharedService": true,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "01a2ab5b-8e5f-725c-ae2f-c6c41a7f8d8a"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "019d2bb3-5d84-71c5-b671-4c4f0784f204",
+    "01a13ea9-0fc0-75cb-81c1-c04eaff872e3",
+    "01a2ab40-a54c-743e-a76b-adaf053a6cca"
+  ],
+  "resultIds": [
+    "01a2ab1c-c184-753d-b938-a7c18196174b"
+  ],
+  "subjectTypeIds": [
+    "019b6992-ebe9-706f-a8c8-b8938c4cb534"
+  ],
+  "departmentExecutingIds": [],
+  "departmentAuthorityIds": [
+    "019d2be3-6a90-761e-acd7-834542e7ef44"
+  ],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "01a2ab5b-8e5f-725c-ae2f-c6c41a7f8d8a",
+      "name": "Văn hóa",
+      "code": "H52-SVH52"
+    }
+  ],
+  "category": {
+    "id": "01a2ab5b-8e5f-725c-ae2f-c6c41a7f8d8a",
+    "name": "Văn hóa",
+    "code": "H52-SVH52"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [],
+  "departmentsAuthority": [
+    {
+      "id": "019d2be3-6a90-761e-acd7-834542e7ef44",
+      "name": "Chủ tịch UBND cấp xã",
+      "code": "CTUBNDXA"
+    }
+  ],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [
+    "019d9015-9d25-73eb-a102-a33e4fe610da"
+  ],
+  "unitGroupAuthorityIds": [],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [
+    {
+      "id": "019d9015-9d25-73eb-a102-a33e4fe610da",
+      "name": "Ủy ban nhân dân cấp xã"
+    }
+  ],
+  "unitGroupsAuthority": [],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "01a2ab40-a54c-743e-a76b-adaf053a6cca",
+      "name": "Quy định chi tiết tiêu chuẩn, hồ sơ và thủ tục xét tặng danh hiệu “Gia đình văn hóa”, “Bản, tổ dân phố văn hóa”, “Xã, phường tiêu biểu”\ntrên địa bàn tỉnh Sơn La",
+      "code": "103./2026/QĐ-UBND"
+    },
+    {
+      "id": "019d2bb3-5d84-71c5-b671-4c4f0784f204",
+      "name": "Luật Thi đua, khen thưởng",
+      "code": "06/2022/QH15"
+    },
+    {
+      "id": "01a13ea9-0fc0-75cb-81c1-c04eaff872e3",
+      "name": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thi đua, khen thưởng",
+      "code": "368/2026/NĐ-CP"
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a2ab1c-c184-753d-b938-a7c18196174b",
+      "name": "QUYẾT ĐỊNH Tặng danh hiệu “Gia đình văn hoá”",
+      "code": "KQ.H52.23"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b6992-ebe9-706f-a8c8-b8938c4cb534",
+      "name": "Cán bộ, công chức, viên chức",
+      "code": "DT13"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a88-732b-8b23-90f0216d78e2",
+  "departmentPromulgateCode": "H52",
+  "departmentPromulgateName": "UBND tỉnh Sơn La",
+  "cases": [],
+  "fees": [],
+  "createdAt": 1798340685724,
+  "updatedAt": 1798340685724,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "Ủy ban nhân dân cấp xã",
+  "delegatedAgencies": "Chủ tịch UBND cấp xã",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "a) Chi tiết tiêu chuẩn xét tặng danh hiệu “Gia đình văn hóa” thực hiện theo quy định tại Phụ lục I kèm theo Quyết định số 103/2026/QĐ-UBND ngày 21/12/2026 của UBND tỉnh Sơn La quy định chi tiết tiêu chuẩn, hồ sơ và thủ tục xét tặng danh hiệu “Gia đình văn hóa”, “Bản, tổ dân phố văn hóa”, “Xã, phường tiêu biểu” trên địa bàn tỉnh Sơn La.\nb) Hộ gia đình đáp ứng đầy đủ các tiêu chuẩn xét tặng quy định tại Phụ lục I kèm theo Quyết định số 103/2026/QĐ-UBND ngày 21/12/2026 của UBND tỉnh Sơn La quy định chi tiết tiêu chuẩn, hồ sơ và thủ tục xét tặng danh hiệu “Gia đình văn hóa”, “Bản, tổ dân phố văn hóa”, “Xã, phường tiêu biểu” trên địa bàn tỉnh Sơn La thì được xét tặng danh hiệu “Gia đình văn hóa”. \nc) Hộ gia đình thuộc một trong các trường hợp quy định tại khoản 4 Điều 6 Nghị định số 86/2023/NĐ-CP của Chính phủ thì không xét tặng danh hiệu “Gia đình văn hóa”.",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a2aaf3-da48-747f-b4a2-4240f4c48a0a",
+    "proposalNumber": "3259/QĐ-UBND",
+    "decisionDate": 1798218000000,
+    "decisionNumber": null,
+    "publicationDate": 1798340685673,
+    "issuingAgency": {
+      "id": "019d2be3-6a88-732b-8b23-90f0216d78e2",
+      "name": "UBND tỉnh Sơn La"
+    },
+    "proposalType": "INTERNAL"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": true,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "ONLINE",
+        "AT_SUBMISSION_PLACE",
+        "AT_HOME"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    }
+  ]
+}

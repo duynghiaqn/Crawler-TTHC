@@ -1,0 +1,297 @@
+{
+  "id": "01a2c025-53f7-7358-abd4-7ae0b9c6ac82",
+  "code": "3.000804",
+  "codeNotation": "3.000804",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "(1) Trưởng thôn, Tổ trưởng tổ dân phố chủ trì, phối hợp với Trưởng ban Công tác Mặt trận và các đoàn thể cùng cấp tổ chức họp, đánh giá theo Phụ lục II và điểm b khoản 2 Điều 3 Quyết định số 102/2026/QĐ-UBND ngày 27 tháng 12 năm 2026 của Ủy ban nhân dân tỉnh Điện Biên."
+    },
+    {
+      "name": "",
+      "description": "(2) Kết thúc cuộc họp, Trưởng thôn, Tổ trưởng tổ dân phố lập hồ sơ đề nghị xét tặng danh hiệu “Thôn, tổ dân phố văn hóa”, nộp đến Ủy ban nhân dân cấp xã nơi đề nghị xét tặng (qua Trung tâm Phục vụ hành chính công cấp xã hoặc trên Cổng Dịch vụ công quốc gia) để chuyển Phòng Văn hóa - Xã hội thẩm định."
+    },
+    {
+      "name": "",
+      "description": "(3) Phòng Văn hóa - Xã hội thẩm định hồ sơ, đồng thời công khai nội dung đề nghị xét tặng trên trang thông tin điện tử của đơn vị hoặc bằng các hình thức khác (nếu có) để lấy ý kiến người dân trong thời hạn 10 ngày và lưu hình ảnh hoặc tài liệu chứng minh việc công khai."
+    },
+    {
+      "name": "",
+      "description": "(4) Hết thời hạn lấy ý kiến, Phòng Văn hóa - Xã hội tổng hợp ý kiến, hoàn thiện hồ sơ, báo cáo Ủy ban nhân dân cấp xã để tổ chức bình xét."
+    },
+    {
+      "name": "",
+      "description": "(5) Trong thời hạn 10 ngày kể từ ngày nhận đủ hồ sơ do Phòng Văn hóa - Xã hội trình, Ủy ban nhân dân cấp xã tổ chức họp Hội đồng Thi đua - Khen thưởng cùng cấp để đánh giá, bình xét danh hiệu “Thôn, tổ dân phố văn hóa”. Chủ tịch Ủy ban nhân dân cấp xã quyết định tặng danh hiệu “Thôn, tổ dân phố văn hóa” (Mẫu số 11 Phụ lục IV ban hành kèm theo Quyết định số 102/2026/QĐ-UBND ngày 27 tháng 12 năm 2026 của Ủy ban nhân dân tỉnh Điện Biên) và cấp bằng chứng nhận “Thôn, tổ dân phố văn hóa”."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 20,
+      "processingTimeUnit": "DAY",
+      "description": "",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 20,
+      "processingTimeUnit": "DAY",
+      "description": "",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 20,
+      "processingTimeUnit": "DAY",
+      "description": "",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    }
+  ],
+  "description": "",
+  "name": "Thủ tục xét tặng danh hiệu “Thôn, tổ dân phố văn hóa”",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a2c01f-2248-747d-b4d0-dabdb722edc1",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "(1) Văn bản đề nghị của thôn/tổ dân phố đề nghị Ủy ban nhân dân xã/phường về việc xét tặng danh hiệu “Thôn, tổ dân phố văn hóa” (Mẫu số 04);",
+          "code": "H18.VBĐN01",
+          "attachments": [
+            {
+              "id": "01a2c024-7047-772b-8691-d0cbb9af5163",
+              "fileName": "Mau_04_De_nghi_xet_tang_Thon_to_dan_pho_van_hoa.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a2c024-7047-772b-8691-d0cbb9af5163/Mau_04_De_nghi_xet_tang_Thon_to_dan_pho_van_hoa.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a2c01f-6e8f-7728-a121-776a81762a69",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "(2) Báo cáo thành tích đề nghị xét tặng danh hiệu “Thôn, tổ dân phố văn hóa” của thôn/tổ dân phố (Mẫu số 05);",
+          "code": "H18.BCTT",
+          "attachments": [
+            {
+              "id": "01a2c024-b7ed-74d9-80f2-6f97dd9c6020",
+              "fileName": "Mau_05_Bao_cao_thanh_tich_Thon_to_dan_pho_van_hoa.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a2c024-b7ed-74d9-80f2-6f97dd9c6020/Mau_05_Bao_cao_thanh_tich_Thon_to_dan_pho_van_hoa.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a2c01f-cbbd-762f-b8d0-3d33416e8efb",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "(3) Biên bản họp thôn/tổ dân phố bình xét danh hiệu “Thôn, tổ dân phố văn hóa” (Mẫu số 06).",
+          "code": "H18.BBBX",
+          "attachments": [
+            {
+              "id": "01a2c024-d557-73db-8d5d-06f70202bf10",
+              "fileName": "Mau_06_Bien_ban_hop_binh_xet_Thon_to_dan_pho_van_hoa.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a2c024-d557-73db-8d5d-06f70202bf10/Mau_06_Bien_ban_hop_binh_xet_Thon_to_dan_pho_van_hoa.docx"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "OTHER",
+  "state": "ACTIVE",
+  "isInternal": false,
+  "type": "SPECIFIC",
+  "isWard": true,
+  "isProvince": false,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": false,
+  "isSharedService": false,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "01a2c6f5-2a32-7578-819e-793270706deb"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "019d2bb3-5d7f-719e-b472-2b0c8f3414cc",
+    "01a0b3db-d59d-7129-90b4-dea934ba09d2",
+    "01a2c015-feec-7435-8eb6-eaf36a38a43e"
+  ],
+  "resultIds": [
+    "01a2c0b8-1d0a-7054-81cd-182de495a1a5",
+    "01a2c0b9-6f66-70ad-bb3b-12dd836eb34a"
+  ],
+  "subjectTypeIds": [
+    "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+    "01a272b1-58b2-73ed-a612-67eafe72c86a"
+  ],
+  "departmentExecutingIds": [],
+  "departmentAuthorityIds": [],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "01a2c6f5-2a32-7578-819e-793270706deb",
+      "name": "Văn hóa",
+      "code": "H18.SVH18"
+    }
+  ],
+  "category": {
+    "id": "01a2c6f5-2a32-7578-819e-793270706deb",
+    "name": "Văn hóa",
+    "code": "H18.SVH18"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [],
+  "departmentsAuthority": [],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [
+    "019dd866-2b69-747e-b080-552cfee898eb"
+  ],
+  "unitGroupAuthorityIds": [],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [
+    {
+      "id": "019dd866-2b69-747e-b080-552cfee898eb",
+      "name": "UBND cấp  xã"
+    }
+  ],
+  "unitGroupsAuthority": [],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "019d2bb3-5d7f-719e-b472-2b0c8f3414cc",
+      "name": "Nghị định số 86/2023/NĐ-CP của Chính phủ: Quy định về khung tiêu chuẩn và trình tự, thủ tục, hồ sơ xét tặng danh hiệu \"Gia đình văn hóa\", \"Thôn, tổ dân phố văn hóa\", \"Xã, phường, thị trấn tiêu biểu\"",
+      "code": "86/2023/NĐ-CP"
+    },
+    {
+      "id": "01a0b3db-d59d-7129-90b4-dea934ba09d2",
+      "name": "Luật sửa đổi, bổ sung một số điều của Luật Thi đua, khen thưởng số 06/2022/QH15",
+      "code": "Luật số: 06/2026/QH16"
+    },
+    {
+      "id": "01a2c015-feec-7435-8eb6-eaf36a38a43e",
+      "name": "Quyết định số 102/2026/QĐ-UBND ngày 27 tháng 12 năm 2026 của Ủy ban nhân dân tỉnh Điện Biên quy định chi tiết tiêu chuẩn, hồ sơ, thủ tục đề nghị xét tặng danh hiệu “Gia đình văn hóa”, “Thôn, tổ dân phố văn hóa”, “Xã, phường tiêu biểu” trên địa bàn tỉnh Điện Biên.",
+      "code": "102/2026/QĐ-UBND "
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a2c0b8-1d0a-7054-81cd-182de495a1a5",
+      "name": "Quyết định tặng danh hiệu “Thôn, tổ dân phố văn hóa”",
+      "code": "KQ.H18.00003"
+    },
+    {
+      "id": "01a2c0b9-6f66-70ad-bb3b-12dd836eb34a",
+      "name": "Bằng chứng nhận “Thôn, tổ dân phố văn hóa”",
+      "code": "KQ.H18.00004"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+      "name": "Tổ chức (không bao gồm doanh nghiệp, HTX)",
+      "code": "ĐT9"
+    },
+    {
+      "id": "01a272b1-58b2-73ed-a612-67eafe72c86a",
+      "name": "Tổ chức, cá nhân.",
+      "code": "ĐT 22"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a85-74ec-a341-16615c474af4",
+  "departmentPromulgateCode": "H18",
+  "departmentPromulgateName": "UBND tỉnh Điện Biên",
+  "cases": [],
+  "fees": [],
+  "createdAt": 1798636519374,
+  "updatedAt": 1798636519374,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "Nộp hồ sơ trực tiếp hoặc qua dịch vụ bưu chính đến Trung tâm Phục vụ hành chính công cấp xã nơi đề nghị hoặc trực tuyến trên Cổng Dịch vụ công quốc gia.",
+  "delegatedAgencies": "",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a2c016-7622-70dc-bb13-a667267b8cf8",
+    "proposalNumber": "2883/QĐ-UBND",
+    "decisionDate": 1798390800000,
+    "decisionNumber": null,
+    "publicationDate": 1798636519330,
+    "issuingAgency": {
+      "id": "019d2be3-6a85-74ec-a341-16615c474af4",
+      "name": "UBND tỉnh Điện Biên"
+    },
+    "proposalType": "SPECIFIC"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": true,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE"
+      ]
+    }
+  ]
+}

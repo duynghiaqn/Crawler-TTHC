@@ -1,0 +1,235 @@
+{
+  "id": "01a2b0e0-a3cc-751a-a25c-8d1b44062c0b",
+  "code": "6.007002",
+  "codeNotation": "6.007002",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "Bước 1. Căn cứ kết luận của cơ quan có thẩm quyền xác định hành vi vi phạm, đơn vị lập hồ sơ đề nghị hủy bỏ quyết định gửi Phòng Văn hóa - Xã hội hoặc phòng chuyên môn phụ trách thi đua, khen thưởng.\nBước 2. Phòng chuyên môn tổng hợp, trình Thủ trưởng cơ quan, tổ chức, đơn vị, địa phương ban hành quyết định hủy bỏ và thu hồi hiện vật, tiền thưởng.\nBước 3. Tập thể, cá nhân, hộ gia đình nộp lại đầy đủ hiện vật khen thưởng và tiền thưởng đã nhận cho cơ quan, đơn vị đã trình khen.\nBước 4. Cơ quan, đơn vị thực hiện tiếp nhận, xử lý hiện vật thu hồi và nộp tiền thưởng vào ngân sách nhà nước hoặc quỹ thi đua, khen thưởng theo quy định."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 15,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "- Thẩm định hồ sơ khen thưởng và trình cấp có thẩm quyền trong thời hạn 15 ngày làm việc từ ngày nhận đủ hồ sơ theo quy định.\nSau khi nhận được quyết định khen thưởng, trong thời hạn 10 ngày làm việc, bộ phận tham mưu thông báo đến cơ aun, đơn vị liên quan.",
+      "fees": []
+    }
+  ],
+  "description": "",
+  "name": "Thủ tục hủy bỏ quyết định tặng danh hiệu thi đua, hình thức khen thưởng cấp cơ sở",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a2b09b-529d-733c-b420-4ed540a3b163",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Tờ trình đề nghị hủy bỏ quyết định khen thưởng",
+          "code": "H55-NV.25",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a2b097-8e97-7199-8232-2d7c7b038d6d",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Quyết định khen thưởng của cấp có thẩm quyền đã ban hành và tài liệu liên quan chứng minh căn cứ đề nghị hủy bỏ (bản sao hoặc bản điện tử)",
+          "code": "H55-NV.16",
+          "attachments": []
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "LOCAL_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": true,
+  "type": "STANDARD_INTERNAL",
+  "isWard": true,
+  "isProvince": true,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": false,
+  "isSharedService": false,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "019d2bbb-69ee-7079-a6b3-2b9f2bf4ac61"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "019d2bb3-5d84-71c5-b671-403696fffeb6",
+    "01a0b3db-d59d-7129-90b4-dea934ba09d2",
+    "01a13ea9-0fc0-75cb-81c1-c04eaff872e3",
+    "01a1bfd0-9e51-707d-b265-8e59294dc8dd",
+    "01a11971-9586-70e5-bea1-f4619969d436",
+    "01a2b081-eb2a-7230-ac8b-9f02dbf4b780"
+  ],
+  "resultIds": [
+    "01a2b0df-c911-73d8-9e13-db232b70038b"
+  ],
+  "subjectTypeIds": [
+    "019b6992-ebe9-706f-a8c8-b8938c4cb534",
+    "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+    "019b698e-91f0-7769-93ad-b9a2b156f5f7"
+  ],
+  "departmentExecutingIds": [
+    "019dd33a-8acf-76a0-930f-3c65a004d9fe",
+    "019d2be3-6a85-74ec-a337-7bc1cb3bbf8d"
+  ],
+  "departmentAuthorityIds": [],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "019d2bbb-69ee-7079-a6b3-2b9f2bf4ac61",
+      "name": "Thi đua - khen thưởng",
+      "code": "G09.17_TDKTTW"
+    }
+  ],
+  "category": {
+    "id": "019d2bbb-69ee-7079-a6b3-2b9f2bf4ac61",
+    "name": "Thi đua - khen thưởng",
+    "code": "G09.17_TDKTTW"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [
+    {
+      "id": "019dd33a-8acf-76a0-930f-3c65a004d9fe",
+      "name": "Phòng Thi đua - Khen thưởng",
+      "code": "H20.10.05"
+    },
+    {
+      "id": "019d2be3-6a85-74ec-a337-7bc1cb3bbf8d",
+      "name": "Ban Thi đua - Khen thưởng",
+      "code": "H12.01.01"
+    }
+  ],
+  "departmentsAuthority": [],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [],
+  "unitGroupAuthorityIds": [],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [],
+  "unitGroupsAuthority": [],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "01a13ea9-0fc0-75cb-81c1-c04eaff872e3",
+      "name": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thi đua, khen thưởng",
+      "code": "368/2026/NĐ-CP"
+    },
+    {
+      "id": "01a11971-9586-70e5-bea1-f4619969d436",
+      "name": "Quy định thi hành một số điều của Luật Thi đua, khen thưởng",
+      "code": "45/2026/QĐ-TTg"
+    },
+    {
+      "id": "01a1bfd0-9e51-707d-b265-8e59294dc8dd",
+      "name": "Của Bộ Nội vụ Quy định biện pháp để tổ chức, hướng dẫn thi hành Luật Thi đua, khen thưởng và Nghị định 368/2026/NĐ-CP ngày 25 tháng 9 năm 2026",
+      "code": "25/2026/TT-BNV"
+    },
+    {
+      "id": "019d2bb3-5d84-71c5-b671-403696fffeb6",
+      "name": "Luật Thi đua khen thưởng 2022",
+      "code": "Luật số 06/2022/QH15"
+    },
+    {
+      "id": "01a0b3db-d59d-7129-90b4-dea934ba09d2",
+      "name": "Luật sửa đổi, bổ sung một số điều của Luật Thi đua, khen thưởng số 06/2022/QH15",
+      "code": "Luật số: 06/2026/QH16"
+    },
+    {
+      "id": "01a2b081-eb2a-7230-ac8b-9f02dbf4b780",
+      "name": "Quyết định ban hành Quy định về thi đua, khen thưởng trên địa bàn tỉnh Thái Nguyên",
+      "code": "162//2026/QĐ-UBND"
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a2b0df-c911-73d8-9e13-db232b70038b",
+      "name": "Quyết định hủy bỏ quyết định tặng danh hiệu thi đua, hình thức khen thưởng của Thủ trưởng cơ quan, tổ chức, đơn vị, địa phương (bản điện tử).",
+      "code": "KQ.H55.00149"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+      "name": "Tổ chức (không bao gồm doanh nghiệp, HTX)",
+      "code": "ĐT9"
+    },
+    {
+      "id": "019b6992-ebe9-706f-a8c8-b8938c4cb534",
+      "name": "Cán bộ, công chức, viên chức",
+      "code": "DT13"
+    },
+    {
+      "id": "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+      "name": "Doanh nghiệp",
+      "code": "ĐT2"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a88-732b-8b25-68dfdcdcff0e",
+  "departmentPromulgateCode": "H55",
+  "departmentPromulgateName": "UBND tỉnh Thái Nguyên",
+  "cases": [],
+  "fees": [],
+  "createdAt": 1798282205437,
+  "updatedAt": 1798282205437,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "Phòng Thi đua - Khen thưởng, Ban Thi đua - Khen thưởng",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "Nộp hồ sơ (bản giấy) trực tiếp hoặc thông qua hệ thống bưu chính đến phòng chuyên môn phụ trách thi đua, khen thưởng, đồng thời nộp hồ sơ (bản điện tử) qua Hệ thống quản lý văn bản và điều hành của UBND tỉnh.",
+  "delegatedAgencies": "",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a2b05d-df8a-7503-8bb2-407e636d0868",
+    "proposalNumber": "4077/QĐ-UBND",
+    "decisionDate": 1798131600000,
+    "decisionNumber": null,
+    "publicationDate": 1798282205342,
+    "issuingAgency": {
+      "id": "019d2be3-6a88-732b-8b25-68dfdcdcff0e",
+      "name": "UBND tỉnh Thái Nguyên"
+    },
+    "proposalType": "INTERNAL"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": false,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "id": "01a2b0a3-63dd-7540-83f5-344f4c47a037",
+  "code": "6.006993",
+  "codeNotation": "6.006993",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "Bước 1. Cơ quan, tổ chức, đơn vị, địa phương lập hồ sơ đề nghị xét tặng danh hiệu “Tập thể lao động xuất sắc” gửi Sở Nội vụ (Ban Thi đua - Khen thưởng).\nBước 2. Ban Thi đua - Khen thưởng tiếp nhận, thẩm định hồ sơ, trình Giám đốc Sở Nội vụ đề nghị Chủ tịch UBND tỉnh xem xét, quyết định.\nBước 3. Khi có Quyết định của Chủ tịch UBND tỉnh, Ban Thi đua - Khen thưởng thông báo Quyết định, viết Bằng, đóng dấu và cấp phát hiện vật cho đơn vị trình khen.\nBước 4. Trường hợp không đủ điều kiện, tiêu chuẩn, hồ sơ, Ban Thi đua - Khen thưởng thông báo kết quả thẩm định đến cơ quan, tổ chức đề nghị.\n3.2. Cách thức thực hiện: Nộp hồ sơ (bản giấy) trực tiếp hoặc thông qua hệ thống bưu chính đến Văn thư Ban Thi đua - Khen thưởng, Sở Nội vụ, đồng thời nộp hồ sơ (bản điện tử) qua Hệ thống quản lý văn bản và điều hành của UBND tỉnh."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 30,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "- Thẩm định hồ sơ khen thưởng và trình cấp có thẩm quyền trong thời hạn 30 ngày làm việc từ ngày nhận đủ hồ sơ theo quy định.\nSau khi nhận được quyết định khen thưởng của Chủ tịch UBND tỉnh, trong thời hạn 10 ngày làm việc, bộ phận Văn thư, cấp phát hiện vật của Ban Thi đua - Khen thưởng thực hiện trả kết quả, hiện vật cho đơn vị trình khen thưởng.",
+      "fees": []
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 30,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "- Thẩm định hồ sơ khen thưởng và trình cấp có thẩm quyền trong thời hạn 30 ngày làm việc từ ngày nhận đủ hồ sơ theo quy định.\nSau khi nhận được quyết định khen thưởng của Chủ tịch UBND tỉnh, trong thời hạn 10 ngày làm việc, bộ phận Văn thư, cấp phát hiện vật của Ban Thi đua - Khen thưởng thực hiện trả kết quả, hiện vật cho đơn vị trình khen thưởng.",
+      "fees": []
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 30,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "- Thẩm định hồ sơ khen thưởng và trình cấp có thẩm quyền trong thời hạn 30 ngày làm việc từ ngày nhận đủ hồ sơ theo quy định.\nSau khi nhận được quyết định khen thưởng của Chủ tịch UBND tỉnh, trong thời hạn 10 ngày làm việc, bộ phận Văn thư, cấp phát hiện vật của Ban Thi đua - Khen thưởng thực hiện trả kết quả, hiện vật cho đơn vị trình khen thưởng.",
+      "fees": []
+    }
+  ],
+  "description": "",
+  "name": "Xét tặng danh hiệu “Tập thể lao động xuất sắc”",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a2b094-e994-73de-b498-08fe67390e5a",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Tờ trình đề nghị của cấp trình khen thưởng",
+          "code": "H55-NV.09",
+          "attachments": [
+            {
+              "id": "01a2b094-dc85-73f3-bb68-885363c71534",
+              "fileName": "Mau_01_To_trinh_de_nghi_khen_thuong.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a2b094-dc85-73f3-bb68-885363c71534/Mau_01_To_trinh_de_nghi_khen_thuong.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a2b096-7336-70ab-81d3-5d482d25dcad",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Báo cáo thành tích tập thể có xác nhận của cấp trình khen thưởng",
+          "code": "H55-NV.13",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a2b094-5a1b-7356-8bc8-29dd6755eba4",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Biên bản bình xét thi đua và kết quả bỏ phiếu kín của Hội đồng Thi đua - Khen thưởng cấp trình khen thưởng",
+          "code": "H55-NV.11",
+          "attachments": []
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "LOCAL_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": true,
+  "type": "STANDARD_INTERNAL",
+  "isWard": false,
+  "isProvince": true,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": false,
+  "isSharedService": false,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "019d2bbb-69ee-7079-a6b3-2b9f2bf4ac61"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "019d2bb3-5d84-71c5-b671-403696fffeb6",
+    "01a0b3db-d59d-7129-90b4-dea934ba09d2",
+    "01a11971-9586-70e5-bea1-f4619969d436",
+    "01a13ea9-0fc0-75cb-81c1-c04eaff872e3",
+    "01a1bfd0-9e51-707d-b265-8e59294dc8dd",
+    "01a2b081-eb2a-7230-ac8b-9f02dbf4b780"
+  ],
+  "resultIds": [
+    "01a2b0a3-494d-76de-9842-6fb639f94f69"
+  ],
+  "subjectTypeIds": [
+    "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+    "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+    "019b6992-ebe9-706f-a8c8-b8938c4cb534"
+  ],
+  "departmentExecutingIds": [
+    "019d2be3-6a85-74ec-a337-7bc1cb3bbf8d",
+    "019d2be3-6a88-732b-8b25-70d0201d65c8"
+  ],
+  "departmentAuthorityIds": [
+    "019d2be3-6a84-779d-b3e2-3bfbb2d55427"
+  ],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "019d2bbb-69ee-7079-a6b3-2b9f2bf4ac61",
+      "name": "Thi đua - khen thưởng",
+      "code": "G09.17_TDKTTW"
+    }
+  ],
+  "category": {
+    "id": "019d2bbb-69ee-7079-a6b3-2b9f2bf4ac61",
+    "name": "Thi đua - khen thưởng",
+    "code": "G09.17_TDKTTW"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [
+    {
+      "id": "019d2be3-6a85-74ec-a337-7bc1cb3bbf8d",
+      "name": "Ban Thi đua - Khen thưởng",
+      "code": "H12.01.01"
+    },
+    {
+      "id": "019d2be3-6a88-732b-8b25-70d0201d65c8",
+      "name": "Sở Nội vụ - tỉnh Thái Nguyên",
+      "code": "H55.02"
+    }
+  ],
+  "departmentsAuthority": [
+    {
+      "id": "019d2be3-6a84-779d-b3e2-3bfbb2d55427",
+      "name": "Chủ tịch ủy ban nhân dân cấp tỉnh",
+      "code": "CTUBNDT"
+    }
+  ],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [],
+  "unitGroupAuthorityIds": [],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [],
+  "unitGroupsAuthority": [],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "01a13ea9-0fc0-75cb-81c1-c04eaff872e3",
+      "name": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thi đua, khen thưởng",
+      "code": "368/2026/NĐ-CP"
+    },
+    {
+      "id": "01a11971-9586-70e5-bea1-f4619969d436",
+      "name": "Quy định thi hành một số điều của Luật Thi đua, khen thưởng",
+      "code": "45/2026/QĐ-TTg"
+    },
+    {
+      "id": "01a0b3db-d59d-7129-90b4-dea934ba09d2",
+      "name": "Luật sửa đổi, bổ sung một số điều của Luật Thi đua, khen thưởng số 06/2022/QH15",
+      "code": "Luật số: 06/2026/QH16"
+    },
+    {
+      "id": "019d2bb3-5d84-71c5-b671-403696fffeb6",
+      "name": "Luật Thi đua khen thưởng 2022",
+      "code": "Luật số 06/2022/QH15"
+    },
+    {
+      "id": "01a2b081-eb2a-7230-ac8b-9f02dbf4b780",
+      "name": "Quyết định ban hành Quy định về thi đua, khen thưởng trên địa bàn tỉnh Thái Nguyên",
+      "code": "162//2026/QĐ-UBND"
+    },
+    {
+      "id": "01a1bfd0-9e51-707d-b265-8e59294dc8dd",
+      "name": "Của Bộ Nội vụ Quy định biện pháp để tổ chức, hướng dẫn thi hành Luật Thi đua, khen thưởng và Nghị định 368/2026/NĐ-CP ngày 25 tháng 9 năm 2026",
+      "code": "25/2026/TT-BNV"
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a2b0a3-494d-76de-9842-6fb639f94f69",
+      "name": "Quyết định tặng danh hiệu “Tập thể lao động xuất sắc” của Chủ tịch UBND tỉnh kèm theo Bằng danh hiệu “Tập thể lao động xuất sắc”.",
+      "code": "KQ.H55.00140"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+      "name": "Tổ chức (không bao gồm doanh nghiệp, HTX)",
+      "code": "ĐT9"
+    },
+    {
+      "id": "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+      "name": "Doanh nghiệp",
+      "code": "ĐT2"
+    },
+    {
+      "id": "019b6992-ebe9-706f-a8c8-b8938c4cb534",
+      "name": "Cán bộ, công chức, viên chức",
+      "code": "DT13"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a88-732b-8b25-68dfdcdcff0e",
+  "departmentPromulgateCode": "H55",
+  "departmentPromulgateName": "UBND tỉnh Thái Nguyên",
+  "cases": [],
+  "fees": [],
+  "createdAt": 1798282205436,
+  "updatedAt": 1798282205436,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "Ban Thi đua - Khen thưởng, Sở Nội vụ - tỉnh Thái Nguyên",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "Nộp hồ sơ (bản giấy) trực tiếp hoặc thông qua hệ thống bưu chính đến Văn thư Ban Thi đua - Khen thưởng, Sở Nội vụ, đồng thời nộp hồ sơ (bản điện tử) qua Hệ thống quản lý văn bản và điều hành của UBND tỉnh.",
+  "delegatedAgencies": "Chủ tịch ủy ban nhân dân cấp tỉnh",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a2b05d-df8a-7503-8bb2-407e636d0868",
+    "proposalNumber": "4077/QĐ-UBND",
+    "decisionDate": 1798131600000,
+    "decisionNumber": null,
+    "publicationDate": 1798282205342,
+    "issuingAgency": {
+      "id": "019d2be3-6a88-732b-8b25-68dfdcdcff0e",
+      "name": "UBND tỉnh Thái Nguyên"
+    },
+    "proposalType": "INTERNAL"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": false,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    }
+  ]
+}

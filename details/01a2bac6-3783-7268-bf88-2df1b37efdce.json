@@ -1,0 +1,258 @@
+{
+  "id": "01a2bac6-3783-7268-bf88-2df1b37efdce",
+  "code": "1.117357",
+  "codeNotation": "1.117357",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "a. Trình tự thực hiện:\nBước 1: Hộ gia đình, cá nhân nộp văn bản thể hiện đề nghị tính hoặc tính\nlại tiền sử dụng đất theo quy định tại điểm a, b, c, d khoản 2 Điều 12 Nghị định\nsố 50/2026/NĐ-CP này chậm nhất trước ngày 01 tháng 01 năm 2027 đến Trung\ntâm Phục vụ hành chính công cấp tỉnh, cấp xã.\nBước 2: Sau khi tiếp nhận văn bản thể hiện đề nghị tính hoặc tính lại tiền\nsử dụng đất của hộ gia đình, cá nhân theo quy định tại điểm đ khoản 2 Điều 12\ncủa Nghị định số 50/2026/NĐ-CP, trong thời hạn không quá 01 ngày làm việc,\nTrung tâm Phục vụ hành chính công chuyển văn bản đến Ủy ban nhân dân cấp\nxã nơi có đất.\nBước 3: Trong thời hạn không quá 07 ngày làm việc, kể từ ngày tiếp nhận\nvăn bản từ Trung tâm Phục vụ hành chính công, Ủy ban nhân dân cấp xã có trách\nnhiệm thực hiện việc xác định hạn mức giao đất ở của thửa đất được lựa chọn để\ntính hoặc tính lại tiền sử dụng đất và giao Cơ quan có chức năng quản lý đất đai\ncấp xã lập, chuyển Phiếu chuyển thông tin đến Cơ quan thuế.\nBước 4: Trong thời hạn không quá 04 ngày làm việc, Cơ quan thuế thực\nhiện việc tính hoặc tính lại tiền sử dụng đất theo quy định; ban hành thông báo\nnộp tiền sử dụng đất hoặc thông báo điều chỉnh thông báo nộp tiền sử dụng đất\ngửi cho người sử dụng đất; đồng thời gửi thông tin đến Ủy ban nhân dân cấp xã."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 12,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Gửi trực tiếp, gửi qua dịch vụ bưu chính, gửi qua\nphương thức điện tử, gửi qua Cổng dịch vụ công trực tuyến hoặc gửi qua hình\nthức khác theo quy định của pháp luật về quản lý thuế.",
+      "fees": []
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 12,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Gửi trực tiếp, gửi qua dịch vụ bưu chính, gửi qua\nphương thức điện tử, gửi qua Cổng dịch vụ công trực tuyến hoặc gửi qua hình\nthức khác theo quy định của pháp luật về quản lý thuế.",
+      "fees": []
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 12,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Gửi trực tiếp, gửi qua dịch vụ bưu chính, gửi qua\nphương thức điện tử, gửi qua Cổng dịch vụ công trực tuyến hoặc gửi qua hình\nthức khác theo quy định của pháp luật về quản lý thuế.",
+      "fees": []
+    }
+  ],
+  "description": "Không",
+  "name": "Thủ tục tính hoặc tính lại tiền sử dụng đất theo quy định tại các điểm a, b, c và d khoản 2 Điều 12 Nghị định số 50/2026/NĐ-CP ngày 31/01/2026 của Chính phủ",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a2baa8-0117-702d-a4b2-f1ed5d61e90b",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Văn bản đề nghị tính hoặc tính lại tiền sử dụng đất (bản chính)",
+          "code": "TP.H31.0300001",
+          "attachments": [
+            {
+              "id": "01a2baa7-edc7-73fb-a71f-ce234711ac36",
+              "fileName": "01.12 - Mẫu đơn đề nghị.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a2baa7-edc7-73fb-a71f-ce234711ac36/01.12 - Mẫu đơn đề nghị.docx"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "ASSIGNED_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": false,
+  "type": "SPECIFIC",
+  "isWard": true,
+  "isProvince": false,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": false,
+  "isSharedService": false,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "01a2ba80-9c1e-7555-b163-a5b129388e08"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "01a277be-1b58-737d-8dda-c19e9c847488",
+    "01a2bac5-bf38-741d-ad13-1bc50b04cd89"
+  ],
+  "resultIds": [
+    "01a2baa9-4f10-70ef-9fa5-146d78762ce4"
+  ],
+  "subjectTypeIds": [
+    "01a277ce-f3ba-7649-a571-453a8614c51d",
+    "019b6992-adb1-70f9-bb02-c25b6fecc660",
+    "019b698a-6087-75ab-84ce-69f9a05c4feb",
+    "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+    "019b6990-a906-76be-90f0-08d93db85329",
+    "01a272b1-58b2-73ed-a612-67eafe72c86a"
+  ],
+  "departmentExecutingIds": [],
+  "departmentAuthorityIds": [],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "01a2ba80-9c1e-7555-b163-a5b129388e08",
+      "name": "Tài chính đất đai",
+      "code": "H31-STC03"
+    }
+  ],
+  "category": {
+    "id": "01a2ba80-9c1e-7555-b163-a5b129388e08",
+    "name": "Tài chính đất đai",
+    "code": "H31-STC03"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [],
+  "departmentsAuthority": [],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [
+    "019dd866-2b69-747e-b080-552cfee898eb",
+    "019e005b-c45a-7351-bdf2-f495ce849003"
+  ],
+  "unitGroupAuthorityIds": [
+    "019dd866-2b69-747e-b080-552cfee898eb",
+    "019e005b-c45a-7351-bdf2-f495ce849003"
+  ],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [
+    {
+      "id": "019dd866-2b69-747e-b080-552cfee898eb",
+      "name": "UBND cấp  xã"
+    },
+    {
+      "id": "019e005b-c45a-7351-bdf2-f495ce849003",
+      "name": "Thuế cơ sở"
+    }
+  ],
+  "unitGroupsAuthority": [
+    {
+      "id": "019dd866-2b69-747e-b080-552cfee898eb",
+      "name": "UBND cấp  xã"
+    },
+    {
+      "id": "019e005b-c45a-7351-bdf2-f495ce849003",
+      "name": "Thuế cơ sở"
+    }
+  ],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "01a277be-1b58-737d-8dda-c19e9c847488",
+      "name": "Nghị định số 50/2026/NĐ-CP ngày 31/01/2026 của Chính phủ quy định chi tiết một số điều của Nghị quyết số 254/2025/QH15 ngày 11 tháng 12 năm 2025 của Quốc hội quy định một số cơ chế, chính sách tháo gỡ khó khăn, vướng mắc trong tổ chức thi hành Luật Đất đai về tiền sử dụng đất, tiền thuê đất",
+      "code": "50/2026/NĐ-CP"
+    },
+    {
+      "id": "01a2bac5-bf38-741d-ad13-1bc50b04cd89",
+      "name": "Sửa đổi, bổ sung một số nội dung tại các Phụ lục ban hành kèm theo Quyết định số 31/2026/QĐ-UBND ngày 30/6/2026 của Ủy ban nhân dân tỉnh quy định về trình tự, thủ tục hành chính về đất đai áp dụng trên địa bàn tỉnh Hưng Yên",
+      "code": "69/2026/QĐ-UBND."
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a2baa9-4f10-70ef-9fa5-146d78762ce4",
+      "name": "Thông báo nộp tiền sử dụng đất hoặc thông báo điều chỉnh thông báo nộp tiền sử dụng đất gửi cho người sử dụng đất",
+      "code": "KQ.H31.0300001"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698a-6087-75ab-84ce-69f9a05c4feb",
+      "name": "Công dân Việt Nam",
+      "code": "ĐT1"
+    },
+    {
+      "id": "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+      "name": "Doanh nghiệp",
+      "code": "ĐT2"
+    },
+    {
+      "id": "019b6992-adb1-70f9-bb02-c25b6fecc660",
+      "name": "Người Việt Nam định cư ở nước ngoài",
+      "code": "DT12"
+    },
+    {
+      "id": "01a272b1-58b2-73ed-a612-67eafe72c86a",
+      "name": "Tổ chức, cá nhân.",
+      "code": "ĐT 22"
+    },
+    {
+      "id": "019b6990-a906-76be-90f0-08d93db85329",
+      "name": "Doanh nghiệp Việt Nam",
+      "code": "ĐT8"
+    },
+    {
+      "id": "01a277ce-f3ba-7649-a571-453a8614c51d",
+      "name": "Cá nhân, cộng đồng dân cư",
+      "code": "ĐT24"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a88-732b-8b0b-a4fad4f39fbc",
+  "departmentPromulgateCode": "H31",
+  "departmentPromulgateName": "UBND tỉnh Hưng Yên",
+  "cases": [
+    {
+      "id": "01a2bae7-d3e8-73d9-97cb-061a03439486",
+      "name": "Thủ tục tính hoặc tính lại tiền sử dụng đất theo quy định tại các điểm a, b, c và d khoản 2 Điều 12 Nghị định số 50/2026/NĐ-CP ngày 31/01/2026 của Chính phủ",
+      "code": "1.117357.01",
+      "processingDay": {
+        "qty": 12,
+        "type": "WORKING_DAY"
+      },
+      "profileComponents": []
+    }
+  ],
+  "fees": [],
+  "createdAt": 1798431679616,
+  "updatedAt": 1798431679616,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "a) Nộp trực tiếp tại Trung tâm Phục vụ hành chính công. b) Nộp thông qua dịch vụ bưu chính công ích. c) Nộp trực tuyến trên Cổng dịch vụ công",
+  "delegatedAgencies": "",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "Không",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a2bab0-0f50-7314-a278-24a00bd00fe9",
+    "proposalNumber": "4060/QĐ-UBND",
+    "decisionDate": 1798131600000,
+    "decisionNumber": null,
+    "publicationDate": 1798431679547,
+    "issuingAgency": {
+      "id": "019d2be3-6a88-732b-8b0b-a4fad4f39fbc",
+      "name": "UBND tỉnh Hưng Yên"
+    },
+    "proposalType": "SPECIFIC"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": false,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_SUBMISSION_PLACE",
+        "AT_HOME"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE"
+      ]
+    }
+  ]
+}

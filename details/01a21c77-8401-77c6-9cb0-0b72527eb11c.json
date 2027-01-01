@@ -1,0 +1,250 @@
+{
+  "id": "01a21c77-8401-77c6-9cb0-0b72527eb11c",
+  "code": "1.117165",
+  "codeNotation": "1.117165",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "Bước 1. Nộp hồ sơ\nTổ chức, cá nhân nộp 01 (một) bộ hồ sơ đề nghị chấp thuận xây dựng, lắp dựng công trình phục vụ trực tiếp sản xuất nông nghiệp, nông nghiệp sinh thái bằng một trong các hình thức sau: Nộp hồ sơ trực tiếp tại Điểm hỗ trợ dịch vụ công số - Trung tâm Phục vụ hành chính công thành phố Hà Nội, qua dịch vụ bưu chính hoặc trực tuyến trên Cổng Dịch vụ công quốc gia.\nBước 2: Tiếp nhận, tổ chức thẩm định hồ sơ\nSau khi tiếp nhận hồ sơ, Điểm hỗ trợ dịch vụ công số - Trung tâm Phục vụ hành chính công thành phố Hà Nội chuyển hồ sơ về phòng chuyên môn Ủy ban nhân dân cấp xã tổ chức thẩm định hồ sơ và kiểm tra thực địa:\n- Trường hợp hồ sơ chưa đủ điều kiện theo quy định: Trong thời gian 02 ngày làm việc kể từ ngày nhận được hồ sơ thông báo bằng văn bản yêu cầu tổ chức, cá nhân bổ sung hoàn thiện hoặc từ chối xử lý hồ sơ.\n- Trường hợp hồ sơ đủ điều kiện theo quy định: Không quá 05 ngày làm việc kể từ ngày nhận hồ sơ hợp lệ, Ủy ban nhân dân cấp xã xem xét, quyết định ban hành văn bản chấp thuận xây dựng, lắp dựng công trình phục vụ trực tiếp sản xuất nông nghiệp, nông nghiệp sinh thái đảm bảo theo thời gian quy định.\nBước 3. Trả kết quả giải quyết thủ tục hành chính\nỦy ban nhân dân cấp xã chuyển kết quả giải quyết thủ tục hành chính đến Điểm hỗ trợ dịch vụ công số - Trung tâm Phục vụ hành chính công thành phố Hà Nội để trả cho tổ chức, cá nhân theo hình thức đã đăng ký (trực tiếp, qua dịch vụ bưu chính hoặc trực tuyến theo quy định)."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 5,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Trường hợp hồ sơ hợp lệ và đủ điều kiện: 05 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ.",
+      "fees": []
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 5,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Trường hợp hồ sơ hợp lệ và đủ điều kiện: 05 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ.",
+      "fees": []
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 5,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Trường hợp hồ sơ hợp lệ và đủ điều kiện: 05 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ.",
+      "fees": []
+    }
+  ],
+  "description": "- Khu đất có diện tích từ 1.000m2 trở lên (bao gồm một thửa đất hoặc nhiều thửa đất liền kề của cùng một người sử dụng đất);\n- Vị trí xây dựng, lắp dựng công trình nằm ngoài phạm vi bảo vệ đê điều, thủy lợi; không thuộc khu vực sạt lở hoặc có nguy cơ sạt lở nguy hiểm; có cao độ tự nhiên tương đương mực nước lũ báo động I tại khu vực trở lên;\n- Diện tích công trình phục vụ trực tiếp sản xuất nông nghiệp:\n+ Tối đa 10 m2 đối với khu đất có quy mô từ 1.000 m2 đến 5.000 m2.\n+ Tối đa 15 m2 đối với khu đất có quy mô từ trên 5.000 m2 đến 10.000 m2.\n+ Tối đa 20 m2 đối với khu đất có quy mô trên 10.000 m2 trở lên.\n- Hình thức công trình: 01 tầng, chiều cao không quá 4,0 m, không có tầng hầm; kết cấu công trình bán kiên cố, dễ tháo dỡ, mái lợp vật liệu nhẹ.",
+  "name": "Chấp thuận xây dựng, lắp dựng công trình phục vụ trực tiếp sản xuất nông nghiệp, nông nghiệp sinh thái thuộc thẩm quyền giải quyết của Ủy ban nhân dân cấp xã",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a21c73-2d16-74c2-ace0-0b25bd4dc630",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Văn bản đề nghị xây dựng, lắp dựng công trình phục vụ trực tiếp sản xuất nông nghiệp (bản chính theo Mẫu 01 Phụ lục 02 ban hành kèm theo Nghị quyết số 37/2026/NQ-HĐND ngày 15/6/2026);",
+          "code": "1351.2026.07",
+          "attachments": [
+            {
+              "id": "01a22a56-2bd5-767a-a967-7d71a891c679",
+              "fileName": "Mẫu số 01.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a22a56-2bd5-767a-a967-7d71a891c679/Mẫu số 01.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a21c72-3604-75c2-991e-c66366885766",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Cam kết chấp hành các quy định (bản chính theo Mẫu số 04 Phụ lục 02 ban hành kèm theo Nghị quyết số 37/2026/NQ-HĐND ngày 15/6/2026).",
+          "code": "1351.2026.04",
+          "attachments": [
+            {
+              "id": "01a22a46-802c-72b6-9931-939b06afd746",
+              "fileName": "Mẫu số 04.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a22a46-802c-72b6-9931-939b06afd746/Mẫu số 04.docx"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "ASSIGNED_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": false,
+  "type": "SPECIFIC",
+  "isWard": true,
+  "isProvince": false,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": false,
+  "isSharedService": false,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "019d2c08-77b8-7437-8210-65a4a79991ed"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "019d2bb3-5d87-7195-a445-3789c9336cec",
+    "019f1160-be7f-70b8-a88d-afea0026d637",
+    "01a22a4d-9581-73f8-af1c-db851a4cec61"
+  ],
+  "resultIds": [
+    "01a21c77-2da5-757d-8398-aa9184a65d29"
+  ],
+  "subjectTypeIds": [
+    "019b698a-6087-75ab-84ce-69f9a05c4feb",
+    "019b698b-07d7-7768-b827-9fcf3b2cbfec"
+  ],
+  "departmentExecutingIds": [],
+  "departmentAuthorityIds": [],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "019d2c08-77b8-7437-8210-65a4a79991ed",
+      "name": "Nông nghiệp",
+      "code": "G10-NN16"
+    }
+  ],
+  "category": {
+    "id": "019d2c08-77b8-7437-8210-65a4a79991ed",
+    "name": "Nông nghiệp",
+    "code": "G10-NN16"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [],
+  "departmentsAuthority": [],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [
+    "019d9015-9d25-73eb-a102-a33e4fe610da"
+  ],
+  "unitGroupAuthorityIds": [
+    "019d9015-9d25-73eb-a102-a33e4fe610da"
+  ],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [
+    {
+      "id": "019d9015-9d25-73eb-a102-a33e4fe610da",
+      "name": "Ủy ban nhân dân cấp xã"
+    }
+  ],
+  "unitGroupsAuthority": [
+    {
+      "id": "019d9015-9d25-73eb-a102-a33e4fe610da",
+      "name": "Ủy ban nhân dân cấp xã"
+    }
+  ],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "019f1160-be7f-70b8-a88d-afea0026d637",
+      "name": "Luật Thủ đô",
+      "code": "02/2026/QH16"
+    },
+    {
+      "id": "019d2bb3-5d87-7195-a445-3789c9336cec",
+      "name": "Luật Tổ chức chính quyền địa phương",
+      "code": "72/2025/QH15"
+    },
+    {
+      "id": "01a22a4d-9581-73f8-af1c-db851a4cec61",
+      "name": "Nghị quyết số 37/2026/NQ-HĐND ngày 15/6/2026 của Hội đồng nhân dân thành phố Hà Nội quy định việc sử dụng, khai thác quỹ đất nông nghiệp tại bãi sông, bãi nổi ở tuyến sông có đê để sản xuất nông nghiệp, sản xuất nông nghiệp sinh thái, nông nghiệp kết hợp du lịch, giáo dục trải nghiệm trên địa bàn thành phố Hà Nội (Thực hiện điểm đ khoản 2 Điều 24 Luật Thủ đô)",
+      "code": "37/2026/NQ-HĐND"
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a21c77-2da5-757d-8398-aa9184a65d29",
+      "name": "Văn bản chấp thuận xây dựng, lắp dựng công trình phục vụ trực tiếp sản xuất nông nghiệp, nông nghiệp sinh thái tại bãi sông, bãi nổi ở tuyến sông có đê.",
+      "code": "KQ.H26.0000004"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698a-6087-75ab-84ce-69f9a05c4feb",
+      "name": "Công dân Việt Nam",
+      "code": "ĐT1"
+    },
+    {
+      "id": "019b698b-07d7-7768-b827-9fcf3b2cbfec",
+      "name": "Doanh nghiệp",
+      "code": "ĐT2"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a86-70a8-a0af-76e986804225",
+  "departmentPromulgateCode": "H26",
+  "departmentPromulgateName": "UBND Thành phố Hà Nội",
+  "cases": [
+    {
+      "id": "01a22a81-6e4b-74d2-9736-c4ed90c2add5",
+      "name": "Chấp thuận xây dựng, lắp dựng công trình phục vụ trực tiếp sản xuất nông nghiệp, nông nghiệp sinh thái thuộc thẩm quyền giải quyết của Ủy ban nhân dân cấp xã",
+      "code": "1.117165.01",
+      "processingDay": {
+        "qty": 5,
+        "type": "WORKING_DAY"
+      },
+      "profileComponents": []
+    }
+  ],
+  "fees": [],
+  "createdAt": 1796008380518,
+  "updatedAt": 1796008380518,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "",
+  "delegatedAgencies": "",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "- Khu đất có diện tích từ 1.000m2 trở lên (bao gồm một thửa đất hoặc nhiều thửa đất liền kề của cùng một người sử dụng đất);\n- Vị trí xây dựng, lắp dựng công trình nằm ngoài phạm vi bảo vệ đê điều, thủy lợi; không thuộc khu vực sạt lở hoặc có nguy cơ sạt lở nguy hiểm; có cao độ tự nhiên tương đương mực nước lũ báo động I tại khu vực trở lên;\n- Diện tích công trình phục vụ trực tiếp sản xuất nông nghiệp:\n+ Tối đa 10 m2 đối với khu đất có quy mô từ 1.000 m2 đến 5.000 m2.\n+ Tối đa 15 m2 đối với khu đất có quy mô từ trên 5.000 m2 đến 10.000 m2.\n+ Tối đa 20 m2 đối với khu đất có quy mô trên 10.000 m2 trở lên.\n- Hình thức công trình: 01 tầng, chiều cao không quá 4,0 m, không có tầng hầm; kết cấu công trình bán kiên cố, dễ tháo dỡ, mái lợp vật liệu nhẹ.",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a22a65-c6f3-7258-b169-d2a1fed0267a",
+    "proposalNumber": "1351/QĐ-TTPVHCC",
+    "decisionDate": 1795712400000,
+    "decisionNumber": null,
+    "publicationDate": 1796008380429,
+    "issuingAgency": {
+      "id": "019d2be3-6a86-70a8-a0af-76e986804225",
+      "name": "UBND Thành phố Hà Nội"
+    },
+    "proposalType": "SPECIFIC"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": false,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "id": "01a278c0-62b0-7066-b5d5-1ebcaa9872cc",
+  "code": "1.117322",
+  "codeNotation": "1.117322",
+  "executionSteps": [
+    {
+      "name": "Trường hợp 1: Thu hồi Giấy chứng nhận đã cấp không đúng quy định",
+      "description": "Bước 1. Nộp hồ sơ: Người yêu cầu đăng ký nộp hồ sơ đến một trong các cơ quan sau trên địa bàn thành phố: Trung tâm Phục vụ hành chính công hoặc Văn phòng đăng ký đất đai hoặc Chi nhánh Văn phòng đăng ký đất đai.\n\nBước 2. Thụ lý hồ sơ: \nSở Nông nghiệp và Môi trường thực hiện:\n- Thông báo cho Văn phòng đăng ký đất đai, chuyển hồ sơ cấp Giấy chứng nhận lần đầu để kiểm tra, xem xét.\n- Giao phòng Quản lý đất đai kiểm tra xem xét.\n- Phòng Quản lý đất đai trình Giám đốc sở quyết định thu hồi Giấy chứng nhận đã cấp không đúng quy định của pháp luật đất đai.\n- Giám đốc Sở Quyết định thu hồi Giấy chứng nhận;\n\nBước 3. Trả kết quả\nSở Nông nghiệp và Môi trường chuyển kết quả đến Bộ phận tiếp nhận và trả kết quả; chuyển hồ sơ đến Văn phòng đăng ký để cập nhật cơ sở dữ liệu"
+    },
+    {
+      "name": "Trường hợp 2: Thu hồi Giấy chứng nhận đã cấp không đúng quy định đồng thời cấp lại Giấy chứng nhận",
+      "description": "Bước 1. Nộp hồ sơ: Người yêu cầu đăng ký nộp hồ sơ đến một trong các cơ quan sau trên địa bàn thành phố: Trung tâm Phục vụ hành chính công hoặc Văn phòng đăng ký đất đai hoặc Chi nhánh Văn phòng đăng ký đất đai.\n\nBước 2. Thụ lý hồ sơ\n a. Sở Nông nghiệp và Môi trường thực hiện:\n- Thông báo cho Văn phòng đăng ký đất đai, chuyển hồ sơ cấp Giấy chứng nhận lần đầu để kiểm tra, xem xét.\n- Kiểm tra hồ sơ, xác định lại thông tin quy định tại điểm d khoản 2 Điều 152 Luật Đất đai theo đúng quy định của pháp luật đất đai tại thời điểm cấp Giấy chứng nhận.\n- Giao Văn phòng đăng ký đất đai cung cấp thông tin về cơ sở dữ liệu đất đai, lập trích lục bản đồ địa chính thửa đất đối với trường hợp khu đã có bản đồ địa chính mà trong hồ sơ không có (nếu cần); Hướng dẫn người nộp hồ sơ bổ sung trích đo địa chính, đo đạc chỉnh lý thửa đất đối với thửa đất tại nơi chưa có bản đồ địa chính hoặc thửa đất không phù hợp với bản đồ địa chính theo quy định.\n- Chủ trì, phối hợp với các sở, ngành có liên quan tổ chức thẩm định hồ sơ, kiểm tra thực tế sử dụng đất của tổ chức (nếu cần thiết);\nChuyển thông tin địa chính theo Mẫu số 19 tại Phụ lục IV ban hành kèm theo Quyết định số 104/2026/QĐ-UBND để xác định nghĩa vụ tài chính về đất đai đến cơ quan thuế \nb. Cơ quan Thuế\n- Ban hành thông báo về các nghĩa vụ tài chính có liên quan gửi cho người sử dụng đất.\nc. Người sử dụng đất nộp các nghĩa vụ tài chính theo thông báo của cơ quan thuế và thông báo của cơ quan tài chính (nếu có). \nd. Sở Nông nghiệp và Môi trường: Thu hồi Giấy chứng nhận đã cấp, Cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất sau khi có thông tin từ cơ sở dữ liệu được liên thông hoặc chứng từ hoặc giấy tờ chứng minh đã hoàn thành nghĩa vụ tài chính. Chuyển hồ sơ kèm theo bản sao Giấy chứng nhận đã cấp đến Văn phòng đăng ký đất đai để lập, cập nhật, chỉnh lý hồ sơ địa chính, cơ sở dữ liệu đất đai.\n\nBước 3. Trả kết quả\nChuyển Giấy chứng nhận đến cơ quan tiếp nhận hồ sơ để trao cho người được cấp."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 68,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Đối với các xã miền núi, vùng sâu, vùng xa, vùng có điều kiện kinh tế - xã hội khó khăn, vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn thì thời gian thực hiện thu hồi Giấy chứng nhận đã cấp là không quá 35 ngày làm việc; thời gian cấp lại Giấy chứng nhận sau thu hồi là không quá 33 ngày làm việc (trong đó thời gian của cơ quan Thuế để ra Thông báo nghĩa vụ tài chính là 03 ngày làm việc).",
+      "fees": []
+    },
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 68,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Đối với các xã miền núi, vùng sâu, vùng xa, vùng có điều kiện kinh tế - xã hội khó khăn, vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn",
+      "fees": [
+        {
+          "type": "SERVICE_FEE",
+          "value": 500000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "Cấp giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản gắn liền với đất: 500.000 đồng/giấy.",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "SERVICE_FEE",
+          "value": 100000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "Trường hợp giấy chứng nhận chỉ có quyền sử dụng đất (không có nhà và tài sản gắn liền với đất): 100.000 đồng/giấy.",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 68,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Đối với các xã miền núi, vùng sâu, vùng xa, vùng có điều kiện kinh tế - xã hội khó khăn, vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn",
+      "fees": [
+        {
+          "type": "SERVICE_FEE",
+          "value": 500000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "Cấp giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản gắn liền với đất: 500.000 đồng/giấy.",
+          "currencyName": "Việt Nam Đồng"
+        },
+        {
+          "type": "SERVICE_FEE",
+          "value": 100000,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "Trường hợp giấy chứng nhận chỉ có quyền sử dụng đất (không có nhà và tài sản gắn liền với đất): 100.000 đồng/giấy.",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    }
+  ],
+  "description": "Không quy định.",
+  "name": "Thu hồi Giấy chứng nhận đã cấp không đúng quy định của pháp luật đất đai do người sử dụng đất, chủ sở hữu tài sản gắn liền với đất phát hiện và cấp lại Giấy chứng nhận sau khi thu hồi",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "Trường hợp 1: Thu hồi Giấy chứng nhận đã cấp không đúng quy định",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a2784b-aaf2-76b7-9ab3-3c0fa5821dd4",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Văn bản kiến nghị việc cấp Giấy chứng nhận không đúng quy định của pháp luật đất đai (bản chính);",
+          "code": "TPHS.H05.0141",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a2784b-e456-70d8-b6c3-eed260738445",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Giấy chứng nhận đã cấp (bản gốc).",
+          "code": "TPHS.H05.0142",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "name": "Trường hợp 2: Thu hồi Giấy chứng nhận đã cấp không đúng quy định đồng thời cấp lại Giấy chứng nhận",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a2784b-aaf2-76b7-9ab3-3c0fa5821dd4",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Văn bản kiến nghị việc cấp Giấy chứng nhận không đúng quy định của pháp luật đất đai (bản chính);",
+          "code": "TPHS.H05.0141",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a2784b-e456-70d8-b6c3-eed260738445",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Giấy chứng nhận đã cấp (bản gốc).",
+          "code": "TPHS.H05.0142",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a27854-f1d2-7496-83f8-18686e01430d",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Giấy tờ có liên quan đến việc cấp lại Giấy chứng nhận;",
+          "code": "TPHS.H05.0174",
+          "attachments": []
+        },
+        {
+          "profileComponentId": "01a278a5-7bea-769b-bbf6-7c33509bc96e",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Tờ khai lệ phí trước bạ nhà, đất (Mẫu số 01/LPTB) tại Phụ lục IV ban hành kèm theo Quyết định số 104/2026/QĐ-UBND.",
+          "code": "TPHS.H05.0176",
+          "attachments": [
+            {
+              "id": "01a2792b-7cec-737d-b85f-b31f83db2f9f",
+              "fileName": "TỜ KHAI LỆ PHÍ TRƯỚC BẠ.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a2792b-7cec-737d-b85f-b31f83db2f9f/TỜ KHAI LỆ PHÍ TRƯỚC BẠ.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a27924-d1df-710c-a47b-d955d32c84a5",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": false,
+          "isProcessingResult": false,
+          "name": "Tờ khai thuế sử dụng đất phi nông nghiệp (Mẫu số 02/TK-SDĐPNN)tại Phụ lục IV ban hành kèm theo Quyết định số 104/2026/QĐ-UBND",
+          "code": "TPHS.H05.0179",
+          "attachments": [
+            {
+              "id": "01a27924-c914-7238-8ad8-1be49ec8c3b6",
+              "fileName": "Tờ khai thuế sử dụng đất phi nông nghiệp (áp dụng đối với tổ chức).docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a27924-c914-7238-8ad8-1be49ec8c3b6/Tờ khai thuế sử dụng đất phi nông nghiệp (áp dụng đối với tổ chức).docx"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "ASSIGNED_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": false,
+  "type": "SPECIFIC",
+  "isWard": false,
+  "isProvince": true,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": false,
+  "isSharedService": true,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "019d2bbb-69ee-7079-a6b3-02acce6471b7"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "019fa1e8-86a6-71df-9b88-c4f1e3d6e389",
+    "01a27280-d5ab-740e-b18d-2e14ccfc15ec"
+  ],
+  "resultIds": [
+    "01a2785c-35ae-763f-9c22-ea0b7ff6bb33",
+    "01a2785e-384f-7699-bb1d-f88494b59b4d"
+  ],
+  "subjectTypeIds": [
+    "01a272d0-56fe-737d-bfbf-c4739df96da9"
+  ],
+  "departmentExecutingIds": [
+    "019d2be3-6a84-779d-b3f1-1ead84740da9"
+  ],
+  "departmentAuthorityIds": [
+    "019d2be3-6a84-779d-b3f0-d370a2e0c928"
+  ],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [
+    "019d2be3-6a84-779d-b3f1-c79233d97192"
+  ],
+  "categoriesDetails": [
+    {
+      "id": "019d2bbb-69ee-7079-a6b3-02acce6471b7",
+      "name": "Đất đai",
+      "code": "G13-TN02"
+    }
+  ],
+  "category": {
+    "id": "019d2bbb-69ee-7079-a6b3-02acce6471b7",
+    "name": "Đất đai",
+    "code": "G13-TN02"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [
+    {
+      "id": "019d2be3-6a84-779d-b3f1-1ead84740da9",
+      "name": "Phòng Quản lý đất đai - Sở Nông nghiệp và Môi trường Bắc Ninh",
+      "code": "H05.34.19"
+    }
+  ],
+  "departmentsAuthority": [
+    {
+      "id": "019d2be3-6a84-779d-b3f0-d370a2e0c928",
+      "name": "Sở Nông nghiệp và Môi trường thành phố Bắc Ninh",
+      "code": "H05.34"
+    }
+  ],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [
+    {
+      "id": "019d2be3-6a84-779d-b3f1-c79233d97192",
+      "name": "Văn phòng đăng ký đất đai Bắc Ninh",
+      "code": "H05.34.44"
+    }
+  ],
+  "unitGroupExecutingIds": [],
+  "unitGroupAuthorityIds": [],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [
+    "019d9015-9d25-73eb-a102-a33e4fe610da"
+  ],
+  "unitGroupsExecuting": [],
+  "unitGroupsAuthority": [],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [
+    {
+      "id": "019d9015-9d25-73eb-a102-a33e4fe610da",
+      "name": "Ủy ban nhân dân cấp xã"
+    }
+  ],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "019fa1e8-86a6-71df-9b88-c4f1e3d6e389",
+      "name": "Nghị quyết số 86/2025/NQ-HĐND Quy định mức thu, miễn, giảm, thu, nộp, quản lý và sử dụng một số loại phí và lệ phí trên địa bàn tỉnh Bắc Ninh",
+      "code": "86/2025/NQ-HĐND"
+    },
+    {
+      "id": "01a27280-d5ab-740e-b18d-2e14ccfc15ec",
+      "name": "Về việc Ban hành Quy định về trình tự, thủ tục hành chính về đất đai áp dụng trên địa bàn thành phố Bắc Ninh",
+      "code": "104/2026/QĐ-UBND."
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a2785c-35ae-763f-9c22-ea0b7ff6bb33",
+      "name": "Giấy chứng nhận",
+      "code": "KQ.H05.0003"
+    },
+    {
+      "id": "01a2785e-384f-7699-bb1d-f88494b59b4d",
+      "name": "Quyết định thu hồi Giấy chứng nhận đã cấp sai quy định của pháp luật",
+      "code": "KQ.H05.0011"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "01a272d0-56fe-737d-bfbf-c4739df96da9",
+      "name": "Tổ chức trong nước, tổ chức tôn giáo, tổ chức tôn giáo trực thuộc, tổ chức nước ngoài có chức năng ngoại giao, tổ chức kinh tế có vốn đầu tư nước ngoài; tổ chức nước ngoài, cá nhân nước ngoài.",
+      "code": "ĐT23"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a84-779d-b3ed-9649c4f016cd",
+  "departmentPromulgateCode": "H05",
+  "departmentPromulgateName": "UBND thành phố Bắc Ninh",
+  "cases": [
+    {
+      "id": "01a2831c-c086-7311-86a6-96145c81f31e",
+      "name": "Thu hồi Giấy chứng nhận đã cấp không đúng quy định của pháp luật đất đai do người sử dụng đất, chủ sở hữu tài sản gắn liền với đất phát hiện và cấp lại Giấy chứng nhận sau khi thu hồi",
+      "code": "1.117322.01",
+      "processingDay": {
+        "qty": 68,
+        "type": "WORKING_DAY"
+      },
+      "profileComponents": []
+    }
+  ],
+  "fees": [],
+  "createdAt": 1797411768463,
+  "updatedAt": 1797579776020,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "Phòng Quản lý đất đai - Sở Nông nghiệp và Môi trường Bắc Ninh",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "Thực hiện nộp hồ sơ không phụ thuộc vào địa giới hành chính bằng một trong các hình thức sau:\na) Nộp trực tiếp hoặc thông qua dịch vụ bưu chính công ích đến một trong các địa điểm: Trung tâm Phục vụ hành chính công thành phố (tầng 1-2 giữa tòa A, B Khu liên cơ quan, Quảng trường 3/2, phường Bắc Giang); Điểm tiếp nhận và trả kết quả phường Kinh Bắc (số 31 Kinh Dương Vương, phường Kinh Bắc); Trung tâm Phục vụ hành chính công cấp xã.\nb) Nộp trực tuyến (một phần) trên Cổng Dịch vụ công quốc gia, địa chỉ: https://dichvucong.gov.vn.",
+  "delegatedAgencies": "Sở Nông nghiệp và Môi trường thành phố Bắc Ninh",
+  "coordinatingAgencies": "Văn phòng đăng ký đất đai Bắc Ninh",
+  "requirementsAndConditions": "Không quy định.",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a27e0a-04f1-73bf-8615-c5f7e4b6511b",
+    "proposalNumber": "3311/QĐ-UBND",
+    "decisionDate": 1797181200000,
+    "decisionNumber": null,
+    "publicationDate": 1797411767009,
+    "issuingAgency": {
+      "id": "019d2be3-6a84-779d-b3ed-9649c4f016cd",
+      "name": "UBND thành phố Bắc Ninh"
+    },
+    "proposalType": "SPECIFIC"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": true,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "id": "01a2c016-3072-72a9-b743-1ecc58b858e9",
+  "code": "3.000803",
+  "codeNotation": "3.000803",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "(1) Trưởng thôn, Tổ trưởng tổ dân phố chủ trì, phối hợp với Trưởng Ban Công tác Mặt trận, các tổ chức đoàn thể cùng cấp tổ chức họp, đánh giá mức độ đạt các tiêu chuẩn của từng hộ gia đình trong phạm vi quản lý theo Phụ lục I và điểm a khoản 2 Điều 3 Quyết định số 102/2026/QĐ-UBND ngày 27 tháng 12 năm 2026  của Ủy ban nhân dân tỉnh Điện Biên ."
+    },
+    {
+      "name": "",
+      "description": "(2) Trưởng thôn, Tổ trưởng tổ dân phố tổng hợp danh sách các hộ gia đình đủ điều kiện đề nghị xét tặng và thông báo công khai trên bảng tin công cộng hoặc các hình thức khác (nếu có) để lấy ý kiến người dân trong thời hạn 10 ngày và lưu hình ảnh hoặc tài liệu chứng minh việc công khai."
+    },
+    {
+      "name": "",
+      "description": "(3) Hết thời hạn lấy ý kiến, Trưởng thôn, Tổ trưởng tổ dân phố lập hồ sơ đề nghị xét tặng danh hiệu “Gia đình văn hóa”, nộp đến Ủy ban nhân dân cấp xã nơi đề nghị xét tặng (qua Trung tâm Phục vụ hành chính công cấp xã hoặc trên Cổng Dịch vụ công quốc gia) để Phòng Văn hóa - Xã hội thẩm định, trình Chủ tịch Ủy ban nhân dân cấp xã xem xét, quyết định."
+    },
+    {
+      "name": "",
+      "description": "(4) Trong thời hạn 10 ngày kể từ ngày nhận đủ hồ sơ theo quy định, Chủ tịch Ủy ban nhân dân cấp xã quyết định tặng danh hiệu “Gia đình văn hóa” (Mẫu số 10 Phụ lục IV ban hành kèm theo Quyết định số 102/2026/QĐ-UBND ngày 27 tháng 12 năm 2026 của Ủy ban nhân dân tỉnh Điện Biên)."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 10,
+      "processingTimeUnit": "DAY",
+      "description": "",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 10,
+      "processingTimeUnit": "DAY",
+      "description": "",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 10,
+      "processingTimeUnit": "DAY",
+      "description": "",
+      "fees": [
+        {
+          "type": "FEE",
+          "value": 0,
+          "currencyId": "019b3fb2-b5b8-70ac-85e2-9409ec1eaffa",
+          "attachment": null,
+          "description": "",
+          "currencyName": "Việt Nam Đồng"
+        }
+      ]
+    }
+  ],
+  "description": "",
+  "name": "Thủ tục xét tặng danh hiệu “Gia đình văn hóa”",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a2c013-07ef-70bd-ac2a-7bd34d40480b",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "(1) Văn bản đề nghị của thôn/tổ dân phố đề nghị Ủy ban nhân dân xã/phường về việc xét tặng danh hiệu “Gia đình văn hóa” (Mẫu số 01);",
+          "code": "H18.VBĐN",
+          "attachments": [
+            {
+              "id": "01a2c01a-9cca-7304-8349-8170d7d722a3",
+              "fileName": "Mau_01_De_nghi_xet_tang_Gia_dinh_van_hoa.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a2c01a-9cca-7304-8349-8170d7d722a3/Mau_01_De_nghi_xet_tang_Gia_dinh_van_hoa.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a2c013-6da3-7299-8ca0-9a761982c67a",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "(2) Bảng tổng hợp danh sách hộ gia đình và kết quả lấy ý kiến người dân của thôn/tổ dân phố (Mẫu số 02);",
+          "code": "H18.BTH",
+          "attachments": [
+            {
+              "id": "01a2c01a-bdc9-7298-9e9e-6d2b4e115e44",
+              "fileName": "Mau_02_Bang_tong_hop_danh_sach_Gia_dinh_van_hoa.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a2c01a-bdc9-7298-9e9e-6d2b4e115e44/Mau_02_Bang_tong_hop_danh_sach_Gia_dinh_van_hoa.docx"
+            }
+          ]
+        },
+        {
+          "profileComponentId": "01a2c013-f0ab-71c4-8f39-7cc475a2b6e0",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "(3) Biên bản họp thôn/tổ dân phố bình xét danh hiệu “Gia đình văn hóa” (Mẫu số 03).",
+          "code": "H18.BBHX",
+          "attachments": [
+            {
+              "id": "01a2c01a-e21e-75fe-977c-e846a855be65",
+              "fileName": "Mau_03_Bien_ban_hop_binh_xet_Gia_dinh_van_hoa.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a2c01a-e21e-75fe-977c-e846a855be65/Mau_03_Bien_ban_hop_binh_xet_Gia_dinh_van_hoa.docx"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "OTHER",
+  "state": "ACTIVE",
+  "isInternal": false,
+  "type": "SPECIFIC",
+  "isWard": true,
+  "isProvince": false,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": false,
+  "isSharedService": false,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "01a2c6f5-2a32-7578-819e-793270706deb"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "019d2bb3-5d7f-719e-b472-2b0c8f3414cc",
+    "01a0b3db-d59d-7129-90b4-dea934ba09d2",
+    "01a2c015-feec-7435-8eb6-eaf36a38a43e"
+  ],
+  "resultIds": [
+    "019d2bb2-1c79-762e-8b2c-50b9b3e23b55"
+  ],
+  "subjectTypeIds": [
+    "01a277ce-f3ba-7649-a571-453a8614c51d",
+    "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+    "019b6992-ebe9-706f-a8c8-b8938c4cb534",
+    "01a272b1-58b2-73ed-a612-67eafe72c86a"
+  ],
+  "departmentExecutingIds": [],
+  "departmentAuthorityIds": [],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "01a2c6f5-2a32-7578-819e-793270706deb",
+      "name": "Văn hóa",
+      "code": "H18.SVH18"
+    }
+  ],
+  "category": {
+    "id": "01a2c6f5-2a32-7578-819e-793270706deb",
+    "name": "Văn hóa",
+    "code": "H18.SVH18"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [],
+  "departmentsAuthority": [],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [
+    "019dd866-2b69-747e-b080-552cfee898eb"
+  ],
+  "unitGroupAuthorityIds": [],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [
+    {
+      "id": "019dd866-2b69-747e-b080-552cfee898eb",
+      "name": "UBND cấp  xã"
+    }
+  ],
+  "unitGroupsAuthority": [],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "019d2bb3-5d7f-719e-b472-2b0c8f3414cc",
+      "name": "Nghị định số 86/2023/NĐ-CP của Chính phủ: Quy định về khung tiêu chuẩn và trình tự, thủ tục, hồ sơ xét tặng danh hiệu \"Gia đình văn hóa\", \"Thôn, tổ dân phố văn hóa\", \"Xã, phường, thị trấn tiêu biểu\"",
+      "code": "86/2023/NĐ-CP"
+    },
+    {
+      "id": "01a2c015-feec-7435-8eb6-eaf36a38a43e",
+      "name": "Quyết định số 102/2026/QĐ-UBND ngày 27 tháng 12 năm 2026 của Ủy ban nhân dân tỉnh Điện Biên quy định chi tiết tiêu chuẩn, hồ sơ, thủ tục đề nghị xét tặng danh hiệu “Gia đình văn hóa”, “Thôn, tổ dân phố văn hóa”, “Xã, phường tiêu biểu” trên địa bàn tỉnh Điện Biên.",
+      "code": "102/2026/QĐ-UBND "
+    },
+    {
+      "id": "01a0b3db-d59d-7129-90b4-dea934ba09d2",
+      "name": "Luật sửa đổi, bổ sung một số điều của Luật Thi đua, khen thưởng số 06/2022/QH15",
+      "code": "Luật số: 06/2026/QH16"
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "019d2bb2-1c79-762e-8b2c-50b9b3e23b55",
+      "name": "Quyết định tặng danh hiệu “Gia đình văn hóa”.",
+      "code": "KQ.H18.00007"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+      "name": "Tổ chức (không bao gồm doanh nghiệp, HTX)",
+      "code": "ĐT9"
+    },
+    {
+      "id": "01a272b1-58b2-73ed-a612-67eafe72c86a",
+      "name": "Tổ chức, cá nhân.",
+      "code": "ĐT 22"
+    },
+    {
+      "id": "019b6992-ebe9-706f-a8c8-b8938c4cb534",
+      "name": "Cán bộ, công chức, viên chức",
+      "code": "DT13"
+    },
+    {
+      "id": "01a277ce-f3ba-7649-a571-453a8614c51d",
+      "name": "Cá nhân, cộng đồng dân cư",
+      "code": "ĐT24"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a85-74ec-a341-16615c474af4",
+  "departmentPromulgateCode": "H18",
+  "departmentPromulgateName": "UBND tỉnh Điện Biên",
+  "cases": [],
+  "fees": [],
+  "createdAt": 1798636519375,
+  "updatedAt": 1798636519375,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "Nộp hồ sơ trực tiếp hoặc qua dịch vụ bưu chính đến Trung tâm Phục vụ hành chính công cấp xã nơi đề nghị hoặc trực tuyến trên Cổng Dịch vụ công quốc gia.",
+  "delegatedAgencies": "",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a2c016-7622-70dc-bb13-a667267b8cf8",
+    "proposalNumber": "2883/QĐ-UBND",
+    "decisionDate": 1798390800000,
+    "decisionNumber": null,
+    "publicationDate": 1798636519330,
+    "issuingAgency": {
+      "id": "019d2be3-6a85-74ec-a341-16615c474af4",
+      "name": "UBND tỉnh Điện Biên"
+    },
+    "proposalType": "SPECIFIC"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": true,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE"
+      ]
+    }
+  ]
+}

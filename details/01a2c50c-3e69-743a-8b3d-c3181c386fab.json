@@ -1,0 +1,82 @@
+{
+  "id": "01a2c50c-3e69-743a-8b3d-c3181c386fab",
+  "so_quyet_dinh": "03",
+  "trich_yeu": "Quyết định bãi bỏ thủ tục hành chính ngành Giáo dục và Đào tạo",
+  "ngay_quyet_dinh": "2026-12-30",
+  "decision_date_ts": 1798563600000,
+  "ngay_cong_bo": "2026-12-30",
+  "publication_date_ts": 1798602391191,
+  "created_at_ts": 1798602243655,
+  "updated_at_ts": 1798602391191,
+  "co_quan_ban_hanh": "UBND tỉnh Tuyên Quang",
+  "ma_co_quan": "019d2be3-6a89-70fe-8e60-6458eb08bfe1",
+  "linh_vuc": [
+    "Giáo dục và Đào tạo thuộc hệ thống giáo dục quốc dân"
+  ],
+  "loai_quyet_dinh": "SPECIFIC",
+  "trang_thai": "PUBLICATION",
+  "tep_dinh_kem": [],
+  "url": "https://dichvucong.gov.vn/quyet-dinh-cong-bo/01a2c50c-3e69-743a-8b3d-c3181c386fab",
+  "source_updated_at_ts": 1798602391191,
+  "fetched_at": "2027-01-01T22:25:27.288Z",
+  "thong_tin_chi_tiet": {
+    "id": "01a2c50c-3e69-743a-8b3d-c3181c386fab",
+    "state": "PUBLICATION",
+    "proposalNumber": "03",
+    "proposalExcerpt": "Quyết định bãi bỏ thủ tục hành chính ngành Giáo dục và Đào tạo",
+    "completionDate": 1798602376930,
+    "issuingAgencyId": "019d2be3-6a89-70fe-8e60-6458eb08bfe1",
+    "categoryIds": [
+      "019d2bbb-69ee-7079-a6b1-e7cbc8a593ce"
+    ],
+    "note": null,
+    "proposalAttachmentFiles": [],
+    "decisionAttachmentFiles": [],
+    "decisionDate": 1798563600000,
+    "decisionNumber": null,
+    "publicationDate": 1798602391191,
+    "effectiveDate": 1798563600000,
+    "proposalType": "SPECIFIC",
+    "departmentId": "019d2be3-6a89-70fe-8e60-6458eb08bfe1",
+    "importBy": null,
+    "createdAt": 1798602243655,
+    "updatedAt": 1798602391191,
+    "department": {
+      "id": "019d2be3-6a89-70fe-8e60-6458eb08bfe1",
+      "name": "UBND tỉnh Tuyên Quang"
+    },
+    "categories": [
+      {
+        "id": "019d2bbb-69ee-7079-a6b1-e7cbc8a593ce",
+        "name": "Giáo dục và Đào tạo thuộc hệ thống giáo dục quốc dân"
+      }
+    ]
+  },
+  "tthc_kem_theo": {
+    "cong_khai_moi": {
+      "count": 0,
+      "items": []
+    },
+    "sua_doi_bo_sung": {
+      "count": 0,
+      "items": []
+    },
+    "bai_bo": {
+      "count": 1,
+      "items": [
+        {
+          "id": "019dc562-901d-73ca-9cbf-76f252e06d59",
+          "ma_tthc": "1.115067",
+          "ten_tthc": "Đề nghị miễn giảm học phí, hỗ trợ chi phí học tập, hỗ trợ tiền đóng học phí đối với người học tại các cơ sở giáo dục mầm non, giáo dục phổ thông, giáo dục thường xuyên, giáo dục nghề nghiệp và giáo dục đại học",
+          "linh_vuc": [
+            "Giáo dục và Đào tạo thuộc hệ thống giáo dục quốc dân"
+          ],
+          "ngay_hieu_luc": "2021-11-01",
+          "trang_thai": "INACTIVE",
+          "url": "https://dichvucong.gov.vn/thu-tuc-hanh-chinh/019dc562-901d-73ca-9cbf-76f252e06d59",
+          "url_nop_truc_tuyen": "https://dichvucong.gov.vn/tim-kiem-thu-tuc-hanh-chinh?formalityId=019dc562-901d-73ca-9cbf-76f252e06d59"
+        }
+      ]
+    }
+  }
+}

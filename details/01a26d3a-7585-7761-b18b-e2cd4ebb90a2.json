@@ -1,0 +1,214 @@
+{
+  "id": "01a26d3a-7585-7761-b18b-e2cd4ebb90a2",
+  "code": "1.117343",
+  "codeNotation": "1.117343",
+  "executionSteps": [
+    {
+      "name": "",
+      "description": "- Bước 1: trước khi tổ chức hoạt động tín ngưỡng, tổ chức hoặc cá nhân gửi văn bản đăng ký đến Bộ phận Một cửa.\n- Bước 2: Ủy ban nhân dân cấp xã nơi dự kiến tổ chức tiếp nhận, kiểm tra.\n- Bước 3: trong 12 ngày làm việc kể từ ngày nhận văn bản đăng ký hợp lệ, Ủy ban nhân dân cấp xã trả lời bằng văn bản; từ chối phải nêu rõ lý do."
+    }
+  ],
+  "executionMethods": [
+    {
+      "submissionMethod": "DIRECT",
+      "processingTime": 12,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Nộp trực tiếp tại Bộ phận Một cửa.",
+      "fees": []
+    },
+    {
+      "submissionMethod": "ONLINE",
+      "processingTime": 12,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Nộp trực tuyến qua Cổng Dịch vụ công quốc gia.",
+      "fees": []
+    },
+    {
+      "submissionMethod": "POSTAL",
+      "processingTime": 12,
+      "processingTimeUnit": "WORKING_DAY",
+      "description": "Nộp qua dịch vụ bưu chính công ích.",
+      "fees": []
+    }
+  ],
+  "description": "Hoạt động thuộc một trong các trường hợp: (1) có nhiều người tham gia có nguy cơ gây phức tạp về an ninh, trật tự, an toàn xã hội, trừ các hoạt động sau: thờ cúng tổ tiên trong phạm vi gia đình, dòng họ; các hoạt động quy định tại khoản 4 Điều 15, Điều 16 và Điều 17 của Luật Tín ngưỡng, tôn giáo; các hoạt động đã được quy định tại văn bản pháp luật liên quan; (2) có tổ chức, cá nhân nước ngoài tài trợ hoặc tham gia tổ chức, điều hành hoạt động tín ngưỡng; (3) sử dụng tài liệu, vật phẩm, thực hành lễ nghi khác với phong tục, tập quán, truyền thống văn hóa của địa phương; (4) có rước, diễu hành ở lòng đường, lề đường, quảng trường và các khu vực công cộng khác có ảnh hưởng đến an ninh, trật tự, an toàn xã hội (khoản 1 Điều 14 Nghị định số 414/2026/NĐ-CP). Người tổ chức đáp ứng điểm a, b, d khoản 2 Điều 14 Luật Tín ngưỡng, tôn giáo.",
+  "name": "Thủ tục đăng ký hoạt động tín ngưỡng ngoài cơ sở tín ngưỡng có quy mô tổ chức ở một xã, phường, đặc khu",
+  "decisionNo": "",
+  "executionCases": [
+    {
+      "name": "",
+      "profileComponents": [
+        {
+          "profileComponentId": "01a26d33-16dd-71ff-a279-08321e565e42",
+          "originalQty": 1,
+          "copyQty": 0,
+          "required": false,
+          "hasElectronicForm": true,
+          "isProcessingResult": false,
+          "name": "Văn bản đăng ký hoạt động tín ngưỡng ngoài cơ sở tín ngưỡng (Mẫu MĐK01) kèm các điều kiện về phòng chống cháy nổ, bảo đảm an ninh, trật tự, an toàn xã hội, vệ sinh môi trường",
+          "code": "TP.G21.000005",
+          "attachments": [
+            {
+              "id": "01a26d33-0275-74b4-9593-1ddad11ef6d5",
+              "fileName": "MĐK01 - Hoạt động tín ngưỡng ngoài cơ sở tín ngưỡng có tính chất phức tạp quy mô lớn.docx",
+              "bucketName": "dvc",
+              "filePath": "configuring/01a26d33-0275-74b4-9593-1ddad11ef6d5/MĐK01 - Hoạt động tín ngưỡng ngoài cơ sở tín ngưỡng có tính chất phức tạp quy mô lớn.docx"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "formalityTargetType": [],
+  "formalityType": "ASSIGNED_REGULATION",
+  "state": "ACTIVE",
+  "isInternal": false,
+  "type": "STANDARD",
+  "isWard": true,
+  "isProvince": false,
+  "isMinistry": false,
+  "isOtherAgency": false,
+  "isUndetermined": false,
+  "isVertical": false,
+  "isFullProcess": false,
+  "isSharedService": false,
+  "note": "",
+  "keywords": "",
+  "categoryIds": [
+    "019d2bbb-69ee-7079-a6b1-b7b3a3ae2ef2"
+  ],
+  "serviceGroupIds": [],
+  "legalBasisIds": [
+    "01a26813-932d-77ce-aef9-0cee2379573f",
+    "01a268b1-2eb1-742f-bfa9-b8234a7bccb5"
+  ],
+  "resultIds": [
+    "01a26d39-1f2f-7728-82ee-68c7c3c214b8",
+    "01a28098-8303-74f9-a881-1ea2dc87615a"
+  ],
+  "subjectTypeIds": [
+    "019b698e-91f0-7769-93ad-b9a2b156f5f7"
+  ],
+  "departmentExecutingIds": [],
+  "departmentAuthorityIds": [],
+  "departmentAuthorizedIds": [],
+  "departmentCoordinatingIds": [],
+  "categoriesDetails": [
+    {
+      "id": "019d2bbb-69ee-7079-a6b1-b7b3a3ae2ef2",
+      "name": "Tín ngưỡng, tôn giáo",
+      "code": "G21-DTTG02"
+    }
+  ],
+  "category": {
+    "id": "019d2bbb-69ee-7079-a6b1-b7b3a3ae2ef2",
+    "name": "Tín ngưỡng, tôn giáo",
+    "code": "G21-DTTG02"
+  },
+  "departmentDetails": [],
+  "departmentsExecuting": [],
+  "departmentsAuthority": [],
+  "departmentsAuthorized": [],
+  "departmentsCoordinating": [],
+  "unitGroupExecutingIds": [
+    "019d9015-9d25-73eb-a102-a33e4fe610da"
+  ],
+  "unitGroupAuthorityIds": [
+    "019d9015-9d25-73eb-a102-a33e4fe610da"
+  ],
+  "unitGroupAuthorizedIds": [],
+  "unitGroupCoordinatingIds": [],
+  "unitGroupsExecuting": [
+    {
+      "id": "019d9015-9d25-73eb-a102-a33e4fe610da",
+      "name": "Ủy ban nhân dân cấp xã"
+    }
+  ],
+  "unitGroupsAuthority": [
+    {
+      "id": "019d9015-9d25-73eb-a102-a33e4fe610da",
+      "name": "Ủy ban nhân dân cấp xã"
+    }
+  ],
+  "unitGroupsAuthorized": [],
+  "unitGroupsCoordinating": [],
+  "serviceGroupsDetails": [],
+  "legalBasisesDetails": [
+    {
+      "id": "01a26813-932d-77ce-aef9-0cee2379573f",
+      "name": "Luật Tín ngưỡng, Tôn giáo",
+      "code": "07/2026/QH16"
+    },
+    {
+      "id": "01a268b1-2eb1-742f-bfa9-b8234a7bccb5",
+      "name": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Tín ngưỡng, tôn giáo",
+      "code": "414/2026/NĐ-CP"
+    }
+  ],
+  "resultsDetails": [
+    {
+      "id": "01a26d39-1f2f-7728-82ee-68c7c3c214b8",
+      "name": "Văn bản chấp thuận việc đăng ký hoạt động tín ngưỡng ngoài cơ sở tín ngưỡng có quy mô tổ chức ở một xã, phường, đặc khu",
+      "code": "KQ.G21.000233"
+    },
+    {
+      "id": "01a28098-8303-74f9-a881-1ea2dc87615a",
+      "name": "Văn bản từ chối việc đăng ký hoạt động tín ngưỡng ngoài cơ sở tín ngưỡng có quy mô tổ chức ở một xã, phường, đặc khu",
+      "code": "KQ.G21.000292"
+    }
+  ],
+  "subjectTypesDetails": [
+    {
+      "id": "019b698e-91f0-7769-93ad-b9a2b156f5f7",
+      "name": "Tổ chức (không bao gồm doanh nghiệp, HTX)",
+      "code": "ĐT9"
+    }
+  ],
+  "departmentPromulgateId": "019d2be3-6a72-700f-a652-e0e44a89bb55",
+  "departmentPromulgateCode": "G21",
+  "departmentPromulgateName": "Bộ Dân tộc và Tôn giáo",
+  "cases": [],
+  "fees": [],
+  "createdAt": 1797527609614,
+  "updatedAt": 1797527609614,
+  "profileComponents": [],
+  "targetObjects": [],
+  "executingAgencies": "",
+  "authorizedAgencies": "",
+  "dossierReceivingAddresses": "Bộ phận Một cửa",
+  "delegatedAgencies": "",
+  "coordinatingAgencies": "",
+  "requirementsAndConditions": "Hoạt động thuộc một trong các trường hợp: (1) có nhiều người tham gia có nguy cơ gây phức tạp về an ninh, trật tự, an toàn xã hội, trừ các hoạt động sau: thờ cúng tổ tiên trong phạm vi gia đình, dòng họ; các hoạt động quy định tại khoản 4 Điều 15, Điều 16 và Điều 17 của Luật Tín ngưỡng, tôn giáo; các hoạt động đã được quy định tại văn bản pháp luật liên quan; (2) có tổ chức, cá nhân nước ngoài tài trợ hoặc tham gia tổ chức, điều hành hoạt động tín ngưỡng; (3) sử dụng tài liệu, vật phẩm, thực hành lễ nghi khác với phong tục, tập quán, truyền thống văn hóa của địa phương; (4) có rước, diễu hành ở lòng đường, lề đường, quảng trường và các khu vực công cộng khác có ảnh hưởng đến an ninh, trật tự, an toàn xã hội (khoản 1 Điều 14 Nghị định số 414/2026/NĐ-CP). Người tổ chức đáp ứng điểm a, b, d khoản 2 Điều 14 Luật Tín ngưỡng, tôn giáo.",
+  "procedureRelatedGroup": [],
+  "procedureProposal": {
+    "id": "01a26048-fb84-76f3-81e6-e7f54f3b40f2",
+    "proposalNumber": "1013/QĐ-BDTTG",
+    "decisionDate": 1796922000000,
+    "decisionNumber": null,
+    "publicationDate": 1797527609149,
+    "issuingAgency": {
+      "id": "019d2be3-6a72-700f-a652-e0e44a89bb55",
+      "name": "Bộ Dân tộc và Tôn giáo"
+    },
+    "proposalType": "STANDARD"
+  },
+  "isOfflineOnly": false,
+  "isNonTerritorial": false,
+  "returningMethods": [
+    {
+      "type": "ONLINE",
+      "value": [
+        "AT_HOME",
+        "ONLINE"
+      ]
+    },
+    {
+      "type": "OFFLINE",
+      "value": [
+        "AT_HOME",
+        "AT_SUBMISSION_PLACE",
+        "ONLINE"
+      ]
+    }
+  ]
+}
